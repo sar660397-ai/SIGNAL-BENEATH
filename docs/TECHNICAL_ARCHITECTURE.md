@@ -9,27 +9,29 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - `Public/Characters` and `Private/Characters` — third-person player character, camera, component composition, and data-driven character profile schema.
 - `Public/World` — data-driven district profile schema.
 - `Public/Interaction` and `Private/Interaction` — interactable interface and trace-based interaction component.
-- `Public/Dialogue` and `Private/Dialogue` — dialogue data assets, branching choices, and runtime dialogue component.
+- `Public/Dialogue` and `Private/Dialogue` — branching dialogue, choice consequences, and per-line performance metadata.
 - `Public/Missions` and `Private/Missions` — mission records, objective progression, and save-subsystem persistence hooks.
 - `Public/Save` and `Private/Save` — local save model, story flags, character relationship values, mission history, and save subsystem.
 - `Config/` — initial engine and transitional input defaults.
-- `docs/` — design, architecture, character bible, world art direction, cinematic presentation standard, roadmap, and vertical-slice definition.
+- `docs/` — design, architecture, character bible, world art direction, cinematic standard, voice workflow, Harbor asset plan, roadmap, and vertical-slice definition.
 
 ## Runtime system boundaries
 1. **Character:** movement, camera, interaction, dialogue, and mission component ownership.
 2. **Character data:** `USBCharacterProfile` provides editor-authored identity, visual, costume, palette, voice-direction, and performance metadata. It is a data schema; approved character Data Asset instances and final production models still need to be authored in Unreal Editor.
 3. **Interaction:** visibility-channel trace, interactable interface, contextual prompt retrieval, and interaction dispatch.
-4. **Dialogue:** data-driven nodes, choices, next-node routing, consequence identifiers, and Blueprint event dispatch.
-5. **Mission:** mission activation, objective completion, terminal states, update notifications, and persistence of the active mission record.
-6. **Story state:** integer story flags and character relationship values, exposed through the save subsystem for Blueprint and gameplay use.
-7. **Persistence:** local save object for chapter, current mission, mission history, story flags, character relationships, and save timestamp.
-8. **District data:** `USBDistrictProfile` provides editor-authored identity, layout, material, lighting, audio, navigation, and platform presentation notes. It does not itself create or stream a level.
-9. **World:** district streaming, world state, traffic, and pedestrian runtime systems remain planned.
-10. **Vehicle:** planned enter/exit, driving model, camera, and input mapping.
-11. **Mobile:** planned touch UI, scalable controls, quality profiles, and device-aware settings.
+4. **Dialogue:** data-driven nodes, choices, next-node routing, speaker identity, line performance direction, emotional intent, physical action, post-line hold, and Blueprint event dispatch.
+5. **Choice consequences:** each dialogue choice can write a story flag and/or adjust a character relationship through `USBSaveSubsystem`. Consequences are applied when the choice is selected. The presentation layer must still consume line performance metadata to drive facial/body animation, timing, and cinematic behavior.
+6. **Mission:** mission activation, objective completion, terminal states, update notifications, and persistence of the active mission record.
+7. **Story state:** integer story flags and character relationship values, exposed through the save subsystem for Blueprint and gameplay use.
+8. **Persistence:** local save object for chapter, current mission, mission history, story flags, character relationships, and save timestamp.
+9. **District data:** `USBDistrictProfile` provides editor-authored identity, layout, material, lighting, audio, navigation, and platform presentation notes. It does not itself create or stream a level.
+10. **World:** district streaming, world state, traffic, and pedestrian runtime systems remain planned.
+11. **Vehicle:** planned enter/exit, driving model, camera, and input mapping.
+12. **Mobile:** planned touch UI, scalable controls, quality profiles, and device-aware settings.
 
 ## Persistence behavior
 - Mission start, objective completion, and mission failure update the in-memory save model through `USBSaveSubsystem`.
+- Dialogue choices can update persistent story flags and character relationship values in the in-memory save model.
 - The game must still call `SaveProgress` at an appropriate checkpoint or save point to write the in-memory model to a slot.
 - Story flags use integer values so narrative branches can store simple states or compact consequence values.
 - Character relationship values are clamped to the range -100 through 100.
@@ -47,7 +49,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 ## Current limitations
 - No authored maps, meshes, animation assets, sound, UI widgets, or full mission content are included yet.
 - Character and district C++ Data Asset schemas exist, but editor-authored instances, final models, rigs, materials, animation, voice recordings, and levels do not yet exist in the repository.
-- Dialogue consequence identifiers are data hooks; dialogue choices are not yet automatically mapped to story flags or relationship changes.
+- Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
 - The save subsystem does not yet automatically write to disk after every state change; call `SaveProgress` at designed save points.
 - Initial keyboard mappings are transitional.
