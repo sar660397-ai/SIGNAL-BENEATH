@@ -7,6 +7,7 @@
 #include "Components/InputComponent.h"
 #include "Interaction/SBInteractionComponent.h"
 #include "Missions/SBMissionComponent.h"
+#include "Dialogue/SBDialogueComponent.h"
 
 ASBPlayerCharacter::ASBPlayerCharacter()
 {
@@ -37,6 +38,7 @@ ASBPlayerCharacter::ASBPlayerCharacter()
 
     InteractionComponent = CreateDefaultSubobject<USBInteractionComponent>(TEXT("InteractionComponent"));
     MissionComponent = CreateDefaultSubobject<USBMissionComponent>(TEXT("MissionComponent"));
+    DialogueComponent = CreateDefaultSubobject<USBDialogueComponent>(TEXT("DialogueComponent"));
 }
 
 void ASBPlayerCharacter::Tick(float DeltaSeconds)
