@@ -27,19 +27,30 @@ After a leak makes extraterrestrial contact public, Vespera Bay becomes the cent
 - Military Black Site
 - Conference Center
 
+## Production Quality Direction
+The project targets a premium, cinematic presentation through original character design, detailed performance direction, coherent environmental storytelling, deliberate cinematography, layered sound, and separate PC/Android quality profiles. Console-inspired quality is a target, not a claim of parity or completed implementation.
+
 ## Repository Structure
 - `Source/SignalBeneath` — runtime gameplay module
 - `Config` — Unreal project configuration
-- `docs` — game design, architecture, and production roadmap
+- `docs` — game design, technical architecture, character bible, world art direction, cinematic presentation standard, and production roadmap
 
 ## Development Principles
 1. Build a focused vertical slice before expanding the world.
-2. Keep characters, missions, locations, and assets original.
+2. Keep characters, missions, locations, props, and assets original.
 3. Share gameplay rules across PC and Android while using platform-specific performance profiles.
 4. Keep credentials and private service keys out of source control.
 5. Record asset provenance and licensing before integrating third-party content.
+6. Do not mark visual or technical milestones complete until their actual assets and review evidence exist.
 
 ## Current Scope
-Implemented foundations include a third-person player character, follow camera, contextual interaction interface, dialogue data structures, mission progression component, and local save subsystem. World content, animation, audio, and UI are still in development.
+Implemented foundations include a third-person player character, follow camera, contextual interaction interface, dialogue data structures, mission progression component, and local save subsystem. Story and mission persistence hooks have been added. Final character models, animation, audio, authored world environments, and UI are not yet included.
 
-See [Game Design](docs/GAME_DESIGN.md), [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md), and [Production Roadmap](docs/PRODUCTION_ROADMAP.md).
+## Production References
+- [Game Design](docs/GAME_DESIGN.md)
+- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
+- [Character Bible](docs/CHARACTER_BIBLE.md)
+- [World Art Direction](docs/WORLD_ART_DIRECTION.md)
+- [Cinematic Presentation Standard](docs/CINEMATIC_PRESENTATION_STANDARD.md)
+- [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
+- [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
