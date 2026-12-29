@@ -29,12 +29,15 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Build a compact Harbor blockout with final composition and readable traversal.
 - Create hero props, modular container yard, repair shed, customs gate, damaged container, and pursuit route.
 - Produce Rey and Juno representative final-quality assets; Vael first-contact presentation.
-- Implement dialogue performance, facial reactions, camera coverage, soundscape, and gameplay handoff.
+- Implement dialogue performance, facial reactions, camera coverage, soundscape, spatial audio routing, and gameplay handoff.
+- Author a short, readable cinematic action beat sequence with synchronized camera, performance, foley, ambience, and music cues.
 - Deliver the Harbor first-contact mission with persistent narrative choice consequences.
 - Define PC and Android visual/performance profiles from representative hardware.
 
 ## Phase 4 — Production quality pipeline
 - Character LODs, facial animation pipeline, retargeting, IK, locomotion, and cinematic animation workflow.
+- Audio bus routing, spatialization, attenuation, occlusion, reverb zones, dialogue ducking, dynamic-range presets, and headphone/stereo/supported surround mixes.
+- Dolby Atmos-compatible delivery investigation and platform/licensing verification before any Atmos support or certification claim.
 - Environment modular kits, material library, lighting presets, weather, ambience, and streaming rules.
 - Vehicle, pedestrian, crowd, traffic, and faction behavior systems.
 - Accessibility, subtitles, dialogue presentation, input remapping, and save reliability.
@@ -50,7 +53,7 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 ## Phase 6 — Platform optimization
 - Separate Windows PC and Android quality profiles.
 - Set device-tier budgets for memory, texture streaming, geometry, shadows, lighting, crowds, effects, and audio.
-- Profile frame pacing, loading, input latency, thermal behavior, and stability on representative devices.
+- Profile frame pacing, loading, input latency, thermal behavior, stability, and audio voice/memory budgets on representative devices.
 - Preserve art direction and character identity across quality tiers.
 - Do not publish performance claims until measured on target hardware.
 
