@@ -1,5 +1,7 @@
 #pragma once
+
 #include "CoreMinimal.h"
+#include "Missions/SBMissionTypes.h"
 #include "Subsystems/GameInstanceSubsystem.h"
 #include "SBSaveSubsystem.generated.h"
 
@@ -9,10 +11,38 @@ UCLASS()
 class SIGNALBENEATH_API USBSaveSubsystem : public UGameInstanceSubsystem
 {
     GENERATED_BODY()
+
 public:
-    UFUNCTION(BlueprintCallable, Category="Save") bool SaveProgress(const FString& SlotName = TEXT("SignalBeneath_Main"), int32 UserIndex = 0);
-    UFUNCTION(BlueprintCallable, Category="Save") bool LoadProgress(const FString& SlotName = TEXT("SignalBeneath_Main"), int32 UserIndex = 0);
-    UFUNCTION(BlueprintPure, Category="Save") USBSaveGame* GetCurrentSave() const { return CurrentSave; }
+    UFUNCTION(BlueprintCallable, Category="Save")
+    bool SaveProgress(const FString& SlotName = TEXT("SignalBeneath_Main"), int32 UserIndex = 0);
+
+    UFUNCTION(BlueprintCallable, Category="Save")
+    bool LoadProgress(const FString& SlotName = TEXT("SignalBeneath_Main"), int32 UserIndex = 0);
+
+    UFUNCTION(BlueprintPure, Category="Save")
+    USBSaveGame* GetCurrentSave() const { return CurrentSave; }
+
+    UFUNCTION(BlueprintCallable, Category="Story")
+    void SetStoryFlag(FName FlagId, int32 Value);
+
+    UFUNCTION(BlueprintPure, Category="Story")
+    int32 GetStoryFlag(FName FlagId, int32 DefaultValue = 0) const;
+
+    UFUNCTION(BlueprintCallable, Category="Story")
+    void AdjustCharacterRelationship(FName CharacterId, int32 Delta);
+
+    UFUNCTION(BlueprintPure, Category="Story")
+    int32 GetCharacterRelationship(FName CharacterId) const;
+
+    UFUNCTION(BlueprintCallable, Category="Save")
+    void SetStoryLocation(FName ChapterId, FName MissionId);
+
+    UFUNCTION(BlueprintCallable, Category="Save")
+    void RecordMission(const FSBMissionRecord& MissionRecord);
+
 protected:
-    UPROPERTY() TObjectPtr<USBSaveGame> CurrentSave;
+    UPROPERTY()
+    TObjectPtr<USBSaveGame> CurrentSave;
+
+    void EnsureSaveObject();
 };
