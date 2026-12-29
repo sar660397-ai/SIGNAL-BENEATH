@@ -6,6 +6,7 @@
 
 class USpringArmComponent;
 class UCameraComponent;
+class USBInteractionComponent;
 
 UCLASS()
 class SIGNALBENEATH_API ASBPlayerCharacter : public ACharacter
@@ -14,6 +15,7 @@ class SIGNALBENEATH_API ASBPlayerCharacter : public ACharacter
 
 public:
     ASBPlayerCharacter();
+    virtual void Tick(float DeltaSeconds) override;
 
 protected:
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
@@ -22,6 +24,9 @@ protected:
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
     TObjectPtr<UCameraComponent> FollowCamera;
 
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Interaction")
+    TObjectPtr<USBInteractionComponent> InteractionComponent;
+
     virtual void SetupPlayerInputComponent(UInputComponent* PlayerInputComponent) override;
 
 private:
@@ -29,4 +34,5 @@ private:
     void MoveRight(float Value);
     void Turn(float Value);
     void LookUp(float Value);
+    void PerformInteraction();
 };
