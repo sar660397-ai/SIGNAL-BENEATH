@@ -3,6 +3,7 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Character.h"
 #include "Missions/SBMissionComponent.h"
+#include "Dialogue/SBDialogueComponent.h"
 #include "SBPlayerCharacter.generated.h"
 
 class USpringArmComponent;
@@ -30,6 +31,9 @@ protected:
 
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Mission")
     TObjectPtr<USBMissionComponent> MissionComponent;
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Dialogue")
+    TObjectPtr<USBDialogueComponent> DialogueComponent;
 
     virtual void SetupPlayerInputComponent(UInputComponent* PlayerInputComponent) override;
 
