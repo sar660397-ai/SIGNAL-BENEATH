@@ -8,6 +8,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - `Source/SignalBeneath/` — runtime gameplay module.
 - `Public/Characters` and `Private/Characters` — third-person player character, camera, component composition, and data-driven character profile schema.
 - `Public/World` — data-driven district profile schema.
+- `Public/Audio` — data-driven audio mix profile schema for output intent, bus levels, dialogue priority, dynamic range, spatialization preferences, and accessibility fallbacks.
 - `Public/Interaction` and `Private/Interaction` — interactable interface and trace-based interaction component.
 - `Public/Dialogue` and `Private/Dialogue` — branching dialogue, choice consequences, and per-line performance metadata.
 - `Public/Missions` and `Private/Missions` — mission records, objective progression, and save-subsystem persistence hooks.
@@ -28,6 +29,8 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 10. **World:** district streaming, world state, traffic, and pedestrian runtime systems remain planned.
 11. **Vehicle:** planned enter/exit, driving model, camera, and input mapping.
 12. **Mobile:** planned touch UI, scalable controls, quality profiles, and device-aware settings.
+13. **Audio presentation:** `USBAudioMixProfile` defines editor-authored mix intent and output preferences. Actual submix routing, spatialization, attenuation, reverb, ducking, platform output configuration, and authored audio assets remain integration work.
+14. **Cinematic action:** the production standard defines camera coverage, readable choreography, synchronized sound beats, accessibility, and gameplay handoff. A runtime sequence player and authored cinematic assets are not yet implemented.
 
 ## Persistence behavior
 - Mission start, objective completion, and mission failure update the in-memory save model through `USBSaveSubsystem`.
@@ -47,7 +50,9 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Character identity and district art direction must follow the canonical production documents; do not improvise alternate faces, costume palettes, accents, or architectural styles without a reviewed change.
 
 ## Current limitations
-- No authored maps, meshes, animation assets, sound, UI widgets, or full mission content are included yet.
+- No authored maps, meshes, animation assets, sound recordings, final audio mixes, UI widgets, or full mission content are included yet.
+- `USBAudioMixProfile` is a data schema only. No Dolby Atmos certification or verified Atmos output path is claimed; actual format support depends on engine configuration, platform, device, licensing, and final verification.
+- Cinematic action standards are documented, but no final choreographed sequences, camera tracks, synchronized foley, or action animation assets are included yet.
 - Character and district C++ Data Asset schemas exist, but editor-authored instances, final models, rigs, materials, animation, voice recordings, and levels do not yet exist in the repository.
 - Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
