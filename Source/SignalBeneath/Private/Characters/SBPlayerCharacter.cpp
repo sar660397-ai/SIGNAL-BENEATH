@@ -6,6 +6,7 @@
 #include "Components/CapsuleComponent.h"
 #include "Components/InputComponent.h"
 #include "Interaction/SBInteractionComponent.h"
+#include "Missions/SBMissionComponent.h"
 
 ASBPlayerCharacter::ASBPlayerCharacter()
 {
@@ -35,6 +36,7 @@ ASBPlayerCharacter::ASBPlayerCharacter()
     FollowCamera->SetFieldOfView(58.0f);
 
     InteractionComponent = CreateDefaultSubobject<USBInteractionComponent>(TEXT("InteractionComponent"));
+    MissionComponent = CreateDefaultSubobject<USBMissionComponent>(TEXT("MissionComponent"));
 }
 
 void ASBPlayerCharacter::Tick(float DeltaSeconds)
