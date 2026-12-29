@@ -33,7 +33,7 @@ The project targets a premium, cinematic presentation through original character
 ## Repository Structure
 - `Source/SignalBeneath` — runtime gameplay module
 - `Config` — Unreal project configuration
-- `docs` — game design, technical architecture, character bible, world art direction, cinematic presentation standard, and production roadmap
+- `docs` — game design, technical architecture, character bible, world art direction, cinematic and voice standards, Harbor asset plan, and production roadmap
 
 ## Development Principles
 1. Build a focused vertical slice before expanding the world.
@@ -44,7 +44,7 @@ The project targets a premium, cinematic presentation through original character
 6. Do not mark visual or technical milestones complete until their actual assets and review evidence exist.
 
 ## Current Scope
-Implemented foundations include a third-person player character, follow camera, contextual interaction interface, dialogue data structures, mission progression component, and local save subsystem. Story and mission persistence hooks have been added. Final character models, animation, audio, authored world environments, and UI are not yet included.
+Implemented foundations include a third-person player character, follow camera, contextual interaction interface, dialogue data structures with persistent choice consequence hooks, mission progression component, character and district profile schemas, and local save subsystem. Final character models, animation, audio, authored world environments, and UI are still not included.
 
 ## Production References
 - [Game Design](docs/GAME_DESIGN.md)
@@ -52,5 +52,7 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Character Bible](docs/CHARACTER_BIBLE.md)
 - [World Art Direction](docs/WORLD_ART_DIRECTION.md)
 - [Cinematic Presentation Standard](docs/CINEMATIC_PRESENTATION_STANDARD.md)
+- [Voice and Performance Workflow](docs/VOICE_AND_PERFORMANCE_WORKFLOW.md)
+- [Harbor Environment Asset Plan](docs/HARBOR_ENVIRONMENT_ASSET_PLAN.md)
 - [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
