@@ -29,31 +29,31 @@ This document is the source of truth for character continuity. Every concept she
 **Role:** Courier; player character  
 **Narrative function:** An observant outsider who becomes an unwilling intermediary.  
 **Age presentation:** Early 30s.  
-**Build and silhouette:** Lean, wiry, practical build; slightly forward-set shoulders from years carrying delivery loads. Avoid superhero proportions.  
-**Height target:** 178 cm.  
+**Build and silhouette:** Powerful, broad-shouldered, heavily athletic build with dense functional musculature; strong chest, back, arms, and legs. He should look physically imposing and capable without becoming a superhero caricature. His strength comes from years of demanding courier work, lifting freight, climbing, and surviving a hard city.  
+**Height target:** 188 cm.  
 **Face:** Narrow oval face with a firm jaw softened by tired cheeks; straight nose with a subtle old deviation; medium-set deep hazel eyes; slightly uneven brows; faint under-eye fatigue. No glamour retouching.  
 **Hair:** Dark brown, short on the sides, longer and imperfect on top; usually pushed back by habit, not styled like a fashion shoot.  
 **Facial hair:** Light, uneven stubble, consistent across the opening chapter.  
 **Skin and detail:** Natural texture, mild sun exposure, small healed nick at the right eyebrow. Keep the nick subtle and fixed.  
 **Costume:** Weathered charcoal courier jacket with muted teal utility lining; dark practical shirt; reinforced work trousers; worn boots; cross-body delivery strap; compact wrist device. No large logos. Materials must show localized abrasion at cuffs, strap contact points, knees, and boot edges.  
 **Palette:** Charcoal, faded teal, asphalt grey, restrained warm accents.  
-**Posture and movement:** Economical movement, alert head turns, weight often resting on one leg. He scans exits and objects before committing. Sprint posture becomes less controlled under fatigue.  
+**Posture and movement:** Grounded, confident posture with controlled physical presence. His broad frame changes how he occupies doorways and crowds. Movement remains economical rather than showy; he scans exits and objects before committing. Heavy actions feel weighty, while traversal remains agile enough for a courier. Sprint posture becomes less controlled under fatigue.  
 **Facial baseline:** Guarded neutrality; eyes do more work than the mouth.  
 **Voice direction:** Mid-range, grounded, slightly dry texture. Conversational pace with clipped phrases when stressed. Understatement rather than constant sarcasm. Humor is a defense mechanism; never turn every line into a joke.  
 **Speech rhythm:** Short practical clauses; occasional pause before an emotionally risky answer.  
 **Emotional range:** Wry observation → suspicion → reluctant empathy → moral resolve.  
 **Performance rule:** Rey should sound like a person thinking while speaking, not a narrator delivering polished exposition.  
-**Animation signature:** Small eye shifts before head turns; brief jaw tension when withholding information; hands remain occupied or purposeful during idle dialogue.
+**Animation signature:** Small eye shifts before head turns; brief jaw tension when withholding information; shoulders and hands communicate contained strength. He handles heavy objects convincingly but never performs strength displays without narrative purpose.
 
 ## 3. Vael — visiting ambassador
 
 **Role:** Extraterrestrial diplomatic envoy  
-**Narrative function:** A precise observer whose unfamiliarity with human social rituals exposes their contradictions.  
-**Silhouette:** Tall, slender, long-limbed, upright but not rigid; elegant negative space between limbs.  
+**Narrative function:** A precise observer whose unfamiliarity with human social rituals exposes their contradictions. Vael can wear convincing human identities in public, moving through crowds without drawing attention, then deliberately reveal the same unmistakable non-human face.  
+**Silhouette:** Tall, slender, long-limbed, upright but not rigid; elegant negative space between limbs. Human disguises may vary in apparent age, gender presentation, build, clothing, and social role, but each disguise is a temporary presentation of the same individual.  
 **Height target:** 203 cm.  
-**Anatomy direction:** Clearly non-human while remaining emotionally legible. Elongated cranium and subtle facial planes; two primary eyes with a secondary translucent membrane; narrow nasal structure with non-human breathing cues; mouth capable of nuanced speech shapes. Avoid generic “grey alien” shorthand.  
+**Human disguise and reveal:** Vael can assume multiple ordinary human appearances among the public. The transition is intentional and readable: familiar human facial proportions subtly lose alignment, the skin and facial planes shift, and Vael's original anatomy resolves into view. Keep the transformation clean, controlled, uncanny, and non-graphic. Do not create separate alien characters for each disguise; all are Vael.\n\n**Anatomy direction:** Clearly non-human while remaining emotionally legible. Elongated cranium and subtle facial planes; two primary eyes with a secondary translucent membrane; narrow nasal structure with non-human breathing cues; mouth capable of nuanced speech shapes. Avoid generic “grey alien” shorthand.  
 **Skin:** Cool muted pearl-grey with very subtle opalescent undertones. Surface should read as living tissue, not chrome or plastic. Fine patterning appears only in close-up and must not resemble circuitry.  
-**Eyes:** Deep amber-gold irises with layered reflective structure; controlled pupil response. Eye contact is deliberate and culturally meaningful.  
+**Eyes:** Deep amber-gold irises with layered reflective structure; controlled pupil response. In human disguise, the eyes should appear ordinary until the reveal begins, when the original amber-gold structure becomes visible. Eye contact is deliberate and culturally meaningful.  
 **Costume:** Diplomatic mantle with layered matte mineral-fiber panels; restrained geometric seams; no familiar military medals or human national symbols.  
 **Palette:** Pearl, smoke, deep indigo, controlled amber highlights.  
 **Movement:** Low wasted motion; precise turns; hands move with measured intent. When confused, Vael pauses and studies the other person rather than performing broad comedy.  
@@ -65,17 +65,17 @@ This document is the source of truth for character continuity. Every concept she
 
 ## 4. Juno Pike — harbor mechanic
 
-**Role:** Mechanic and Rey's practical contact  
+**Role:** Male harbor mechanic and Rey's practical contact  
 **Narrative function:** A grounded local who knows the harbor's routines and recognizes when the official story does not add up.  
 **Age presentation:** Late 30s.  
-**Silhouette:** Compact, sturdy working build; grounded stance; strong forearms from mechanical work.  
+**Silhouette:** Male, sturdy medium-tall working build; broad hands, strong forearms, and a grounded stance shaped by years of mechanical work.  
 **Height target:** 168 cm.  
-**Face:** Broad cheek structure, square-soft jaw, slightly crooked nose, observant dark eyes, one eyebrow with a small break.  
-**Hair:** Dark auburn tied into a practical low knot; loose strands escape around the temples.  
+**Face:** Broad cheek structure, square jaw, slightly crooked nose, observant dark eyes, one eyebrow with a small break.  
+**Hair:** Dark brown, short and practical, slightly longer on top; often flattened or disordered by a cap and workshop work.  
 **Costume:** Oil-marked work jacket in faded rust and navy; utility trousers; heavy boots; mechanic gloves tucked into belt; small penlight. Wear must correspond to real work zones, not random grunge.  
 **Palette:** Rust, navy, oxidized metal, warm skin tones.  
 **Posture and movement:** Confident stance, quick hand gestures, weight shifts while listening; movements are efficient and occasionally impatient.  
-**Voice direction:** Contralto / low-mid register, textured and direct. Regional accent should be subtle and consistent; do not caricature a real-world community.  
+**Voice direction:** Low-mid masculine register, textured and direct. Regional accent should be subtle and consistent; do not caricature a real-world community.  
 **Speech rhythm:** Fast when explaining practical details; pauses to test whether someone is lying. Dry humor with warmth beneath it.  
 **Performance rule:** Juno's authority comes from competence, not shouting.  
 **Animation signature:** Uses tools and nearby objects naturally; maintains eye contact when challenging Rey.
