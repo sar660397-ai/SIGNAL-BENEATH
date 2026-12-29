@@ -5,11 +5,11 @@
 #include "GameFramework/SpringArmComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "Components/InputComponent.h"
+#include "Interaction/SBInteractionComponent.h"
 
 ASBPlayerCharacter::ASBPlayerCharacter()
 {
-    PrimaryActorTick.bCanEverTick = false;
-
+    PrimaryActorTick.bCanEverTick = true;
     GetCapsuleComponent()->InitCapsuleSize(42.0f, 96.0f);
 
     bUseControllerRotationPitch = false;
@@ -33,6 +33,17 @@ ASBPlayerCharacter::ASBPlayerCharacter()
     FollowCamera->SetupAttachment(CameraBoom, USpringArmComponent::SocketName);
     FollowCamera->bUsePawnControlRotation = false;
     FollowCamera->SetFieldOfView(58.0f);
+
+    InteractionComponent = CreateDefaultSubobject<USBInteractionComponent>(TEXT("InteractionComponent"));
+}
+
+void ASBPlayerCharacter::Tick(float DeltaSeconds)
+{
+    Super::Tick(DeltaSeconds);
+    if (InteractionComponent)
+    {
+        InteractionComponent->ScanForInteractable();
+    }
 }
 
 void ASBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
@@ -43,6 +54,7 @@ void ASBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputC
     PlayerInputComponent->BindAxis(TEXT("MoveRight"), this, &ASBPlayerCharacter::MoveRight);
     PlayerInputComponent->BindAxis(TEXT("Turn"), this, &ASBPlayerCharacter::Turn);
     PlayerInputComponent->BindAxis(TEXT("LookUp"), this, &ASBPlayerCharacter::LookUp);
+    PlayerInputComponent->BindAction(TEXT("Interact"), IE_Pressed, this, &ASBPlayerCharacter::PerformInteraction);
 }
 
 void ASBPlayerCharacter::MoveForward(float Value)
@@ -71,4 +83,12 @@ void ASBPlayerCharacter::Turn(float Value)
 void ASBPlayerCharacter::LookUp(float Value)
 {
     AddControllerPitchInput(Value);
+}
+
+void ASBPlayerCharacter::PerformInteraction()
+{
+    if (InteractionComponent)
+    {
+        InteractionComponent->Interact();
+    }
 }
