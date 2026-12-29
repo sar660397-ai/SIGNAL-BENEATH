@@ -1,5 +1,8 @@
 #include "Dialogue/SBDialogueComponent.h"
 
+#include "Engine/GameInstance.h"
+#include "Save/SBSaveSubsystem.h"
+
 USBDialogueComponent::USBDialogueComponent()
 {
     PrimaryComponentTick.bCanEverTick = false;
@@ -7,7 +10,11 @@ USBDialogueComponent::USBDialogueComponent()
 
 bool USBDialogueComponent::StartDialogue(USBDialogueAsset* Dialogue, FName StartNodeId)
 {
-    if (!IsValid(Dialogue) || StartNodeId.IsNone()) return false;
+    if (!IsValid(Dialogue) || StartNodeId.IsNone())
+    {
+        return false;
+    }
+
     ActiveDialogue = Dialogue;
     bDialogueActive = true;
 
@@ -16,6 +23,7 @@ bool USBDialogueComponent::StartDialogue(USBDialogueAsset* Dialogue, FName Start
         EndDialogue();
         return false;
     }
+
     return true;
 }
 
@@ -32,26 +40,53 @@ bool USBDialogueComponent::SetCurrentNode(FName NodeId)
 
 bool USBDialogueComponent::SelectChoice(int32 ChoiceIndex)
 {
-    if (!bDialogueActive || !CurrentNode.Choices.IsValidIndex(ChoiceIndex)) return false;
+    if (!bDialogueActive || !CurrentNode.Choices.IsValidIndex(ChoiceIndex))
+    {
+        return false;
+    }
 
-    const FName NextNodeId = CurrentNode.Choices[ChoiceIndex].NextNodeId;
-    if (NextNodeId.IsNone())
+    const FSBDialogueChoice SelectedChoice = CurrentNode.Choices[ChoiceIndex];
+
+    if (UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr)
+    {
+        if (USBSaveSubsystem* SaveSubsystem = GameInstance->GetSubsystem<USBSaveSubsystem>())
+        {
+            if (!SelectedChoice.StoryFlagId.IsNone())
+            {
+                SaveSubsystem->SetStoryFlag(SelectedChoice.StoryFlagId, SelectedChoice.StoryFlagValue);
+            }
+
+            if (!SelectedChoice.RelationshipCharacterId.IsNone() && SelectedChoice.RelationshipDelta != 0)
+            {
+                SaveSubsystem->AdjustCharacterRelationship(
+                    SelectedChoice.RelationshipCharacterId,
+                    SelectedChoice.RelationshipDelta);
+            }
+        }
+    }
+
+    if (SelectedChoice.NextNodeId.IsNone())
     {
         EndDialogue();
         return true;
     }
 
-    if (!SetCurrentNode(NextNodeId))
+    if (!SetCurrentNode(SelectedChoice.NextNodeId))
     {
         EndDialogue();
         return false;
     }
+
     return true;
 }
 
 void USBDialogueComponent::EndDialogue()
 {
-    if (!bDialogueActive) return;
+    if (!bDialogueActive)
+    {
+        return;
+    }
+
     bDialogueActive = false;
     ActiveDialogue = nullptr;
     CurrentNode = FSBDialogueNode();
