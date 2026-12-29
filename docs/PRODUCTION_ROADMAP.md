@@ -1,37 +1,70 @@
 # Production Roadmap
 
+## Production rule
+The target is a premium, cinematic game presentation on Windows PC and a deliberately optimized Android version. Every phase must produce reviewable assets and documented decisions. A written specification is not counted as a finished model, scene, animation, or playable feature.
+
 ## Phase 0 — Source foundation
 - Unreal project descriptor and runtime module.
 - Player character, third-person camera, basic movement bindings.
-- Design and architecture documentation.
+- Core design, architecture, and production documentation.
 - Repository hygiene and source-only version control.
 
-## Phase 1 — Core interaction
+## Phase 1 — Character and visual development
+- Approve the canonical character bible for Rey, Vael, Juno, Mara, and Halden.
+- Create front, profile, three-quarter, back, and silhouette concept sheets.
+- Approve facial expression sheets, costume turnarounds, material callouts, and prop continuity.
+- Define voice direction, pronunciation, emotional range, and line-performance sheets.
+- Establish character topology, facial rig, body rig, skin/hair/material standards, and animation requirements.
+- Create environment mood boards and modular asset specifications for all five districts.
+
+## Phase 2 — Core interaction and narrative systems
 - Enhanced Input actions and mapping contexts.
 - Player controller and interaction interface.
 - Context prompts and interaction framework.
-- Initial save-game data model.
-
-## Phase 2 — Narrative systems
-- Dialogue graph data model and choice outcomes.
-- Mission state machine and objective tracking.
+- Dialogue choice consequence routing to story flags and character relationships.
+- Mission state restoration and save migration.
 - Journal and evidence records.
-- Character relationship flags.
 
-## Phase 3 — Vertical slice: Harbor
-- Compact Harbor district blockout.
-- Rey's arrival and first contact with Vael.
-- One investigation, one dialogue branch, and one pursuit mission.
-- Representative PC and Android presentation targets.
+## Phase 3 — Cinematic vertical slice: Harbor
+- Build a compact Harbor blockout with final composition and readable traversal.
+- Create hero props, modular container yard, repair shed, customs gate, damaged container, and pursuit route.
+- Produce Rey and Juno representative final-quality assets; Vael first-contact presentation.
+- Implement dialogue performance, facial reactions, camera coverage, soundscape, and gameplay handoff.
+- Deliver the Harbor first-contact mission with persistent narrative choice consequences.
+- Define PC and Android visual/performance profiles from representative hardware.
 
-## Phase 4 — Expand the city
-- District streaming and traversal connections.
-- Vehicles, ambient population, faction behavior, mission chains.
-- Four-chapter narrative production.
+## Phase 4 — Production quality pipeline
+- Character LODs, facial animation pipeline, retargeting, IK, locomotion, and cinematic animation workflow.
+- Environment modular kits, material library, lighting presets, weather, ambience, and streaming rules.
+- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.
+- Accessibility, subtitles, dialogue presentation, input remapping, and save reliability.
+- Asset provenance, licensing, naming, source control, and review gates.
 
-## Phase 5 — Platform and release preparation
-- Separate PC and Android quality profiles.
-- Accessibility, localization, save migration, input customization.
-- Store assets, age ratings, privacy disclosures, licensing, release documentation.
+## Phase 5 — Full world and campaign
+- Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to the approved art standard.
+- Connect districts through streaming and authored traversal routes.
+- Produce four chapters and the planned 60-mission campaign in approved production batches.
+- Maintain character, costume, prop, location, and story continuity.
+- Add story-state-dependent world changes, crowd responses, radio/PA variations, and environmental staging.
 
-Each phase is a production gate. Review scope, performance, licensing, and device requirements before major expansion.
+## Phase 6 — Platform optimization
+- Separate Windows PC and Android quality profiles.
+- Set device-tier budgets for memory, texture streaming, geometry, shadows, lighting, crowds, effects, and audio.
+- Profile frame pacing, loading, input latency, thermal behavior, and stability on representative devices.
+- Preserve art direction and character identity across quality tiers.
+- Do not publish performance claims until measured on target hardware.
+
+## Phase 7 — Release preparation
+- Accessibility and localization review.
+- Ratings, privacy disclosures, licensing, credits, store assets, support process, and release documentation.
+- Save migration and recovery policy.
+- Final platform certification and release candidate review.
+
+## Production gates
+- **Gate A — Concept:** approved character sheets, district mood boards, voice references, and visual target.
+- **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, and collision.
+- **Gate C — Scene:** acting, cinematography, lighting, sound, gameplay transition, and narrative continuity.
+- **Gate D — Platform:** measured PC and Android performance and stability on representative hardware.
+- **Gate E — Release:** accessibility, localization, legal/licensing, ratings, store, and support readiness.
+
+A gate is complete only when its deliverables exist and have been reviewed. No phase is considered finished solely because its documentation is written.
