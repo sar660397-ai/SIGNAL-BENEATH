@@ -53,6 +53,7 @@ Implemented foundations include a third-person player character, follow camera, 
 - [World Art Direction](docs/WORLD_ART_DIRECTION.md)
 - [Cinematic Presentation Standard](docs/CINEMATIC_PRESENTATION_STANDARD.md)
 - [Voice and Performance Workflow](docs/VOICE_AND_PERFORMANCE_WORKFLOW.md)
+- [Spatial Audio and Cinematic Action Standard](docs/SPATIAL_AUDIO_AND_CINEMATIC_ACTION_STANDARD.md)
 - [Harbor Environment Asset Plan](docs/HARBOR_ENVIRONMENT_ASSET_PLAN.md)
 - [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
