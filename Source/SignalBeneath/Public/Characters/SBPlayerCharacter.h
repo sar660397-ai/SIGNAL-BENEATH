@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Character.h"
+#include "Missions/SBMissionComponent.h"
 #include "SBPlayerCharacter.generated.h"
 
 class USpringArmComponent;
@@ -26,6 +27,9 @@ protected:
 
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Interaction")
     TObjectPtr<USBInteractionComponent> InteractionComponent;
+
+    UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Mission")
+    TObjectPtr<USBMissionComponent> MissionComponent;
 
     virtual void SetupPlayerInputComponent(UInputComponent* PlayerInputComponent) override;
 
