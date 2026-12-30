@@ -58,3 +58,4 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
 - [Episode 01 — Silent Tremor](docs/STORY/CHAPTER_01_THE_LEAK/EPISODE_01_SILENT_TREMOR.md)
+- [Episode 02 — The Dam Break](docs/STORY/CHAPTER_01_THE_LEAK/EPISODE_02_THE_DAM_BREAK.md)
