@@ -114,7 +114,21 @@ This document is the source of truth for character continuity. Every concept she
 **Performance rule:** Halden believes procedure is a form of stability. Do not play him as a cartoon villain.  
 **Animation signature:** Small adjustments to cuff or earpiece; prolonged eye contact; expression changes are subtle and consequential.
 
-## 7. Voice and dialogue production standard
+## 7. Elara Quinn — infrastructure systems researcher
+
+**Role:** Infrastructure systems researcher; former professional colleague of Juno Pike  
+**Narrative function:** A technically disciplined investigator who can interpret infrastructure records while remaining careful about the limits of available evidence. Her shared history with Juno creates personal tension without making either character automatically right or wrong.  
+**Age presentation:** Early 30s.  
+**Visual identity:** Distinctive, practical silhouette suited to field research and technical review. Her clothing should read as professional fieldwear rather than a uniform: weather-resistant outer layer, functional trousers, durable shoes, and a compact document or tablet case. Avoid generic “scientist” costume shorthand.  
+**Face and expression:** Alert, observant features; a controlled expression that becomes more open when she is discussing a technical problem. Her reactions to Juno are restrained and specific, suggesting a history neither wants to explain in public.  
+**Movement:** Efficient and measured. She studies diagrams and physical evidence before speaking, and she does not approach restricted or hazardous equipment without authorization.  
+**Voice direction:** Clear, composed mid-range voice. Precise diction; measured pace when explaining evidence. Avoid an exposition-heavy or omniscient delivery.  
+**Speech rhythm:** Short technical observations followed by qualifications when evidence is incomplete.  
+**Performance rule:** Elara distinguishes what she has observed, what she infers, and what remains unknown. Her professional competence must not turn her into an all-purpose expert.  
+**Relationship continuity:** Elara and Juno previously worked together on municipal infrastructure projects. They separated after a disagreement about what should be reported. The details and responsibility for that disagreement remain unresolved until a later approved story beat.  
+**Animation signature:** Focused gaze shifts between people and technical displays; subtle pauses before answering Juno; hands organize notes and diagrams with practiced familiarity.
+
+## 8. Voice and dialogue production standard
 
 - Cast for performance range and consistency, not celebrity resemblance.
 - Record clean isolated dialogue, room tone, and separate effort/breath libraries.
