@@ -50,8 +50,8 @@ Implemented foundations include a third-person player character, follow camera, 
 
 ## Production References
 - [Game Design](docs/GAME_DESIGN.md)
-- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
-- [Character Bible](docs/CHARACTER_BIBLE.md)
+- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)\n- [Chapter 1 Timeline and Location Bible](docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md)\n- [Chapter 2 State Consumption Contract](docs/STORY/CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md)
+- [Character Bible](docs/CHARACTER_BIBLE.md)\n- [Canon Decision Register](docs/CANON_DECISION_REGISTER.md)
 - [World Art Direction](docs/WORLD_ART_DIRECTION.md)
 - [Cinematic Presentation Standard](docs/CINEMATIC_PRESENTATION_STANDARD.md)
 - [Voice and Performance Workflow](docs/VOICE_AND_PERFORMANCE_WORKFLOW.md)
