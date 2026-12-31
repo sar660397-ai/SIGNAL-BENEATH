@@ -4,25 +4,30 @@
 
 **Runtime:** 29–32 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Ardabil regional dialogue center; remote conference suite; Sabalan foothills civic research campus (fictional)  
-**Cast:** Rey, Parisa Mehr, Laleh Farzan, President Ward, Prime Minister Senda, Chancellor Adler, Arel, Vael, Mara, Elara, Kenji (remote only)  
+**Cast:** Rey, Presidents Eleanor Ward, Adrian Vale, Camille Laurent, Markus Adler, Lin Wei, Alexei Morozov, Anika Rao, Haruto Senda, Marina Costa, Darya Mehr, independent researchers Parisa Mehr and Laleh Farzan, Arel, Vael, Mara, Elara, Kenji (remote only)  
 **Learning objective:** Translate broad ethical principles into measurable, reviewable commitments.
 
 ## Premise
-The four-country research coalition—specific representatives from Iran, the United States, Japan, and Germany—meets in Ardabil to draft four enforceable guarantees: non-coercion, verifiable exchange, civilian protection, and shared oversight. The friendly visitor delegates endorse the principles but insist on independent review and separate consent. The team explicitly avoids presenting the four governments as politically uniform or claiming that the whole countries have entered a secret alliance. The document is a proposed framework open to public scrutiny.
+All ten Presidents join a formal drafting session in Ardabil, supported by independent researchers and civilian technical advisers. The session drafts four enforceable guarantees: non-coercion, verifiable exchange, civilian protection, and shared oversight. Each President speaks only for their own office and records individual reservations. Visitor observers endorse selected principles only under their own mandates; no visitor community is treated as a national or political bloc. The document is a proposed framework open to public scrutiny.
 
 ## State contract
 **Reads:** `CH4_FOUR_GUARANTEES_DRAFT`, `CH4_ESCROW_PROPOSAL`, `CH4_POLICY_COMPARISON`, `CH4_PARTNER_PAUSE`.  
-**Writes:** `CH4_GUARANTEE_1_NONCOERCION` = boolean; `CH4_GUARANTEE_2_VERIFIABLE_EXCHANGE` = boolean; `CH4_GUARANTEE_3_CIVILIAN_PROTECTION` = boolean; `CH4_GUARANTEE_4_SHARED_OVERSIGHT` = boolean; `CH4_FOUR_COUNTRY_DRAFT` = `complete | partial`; `CH4_VISITOR_ENDORSEMENT` = `principles_only | deferred`. Preserve prior state.  
+**Writes:** `CH4_GUARANTEE_1_NONCOERCION` = boolean; `CH4_GUARANTEE_2_VERIFIABLE_EXCHANGE` = boolean; `CH4_GUARANTEE_3_CIVILIAN_PROTECTION` = boolean; `CH4_GUARANTEE_4_SHARED_OVERSIGHT` = boolean; `CH4_PRESIDENTIAL_POSITIONS` = ten position records; `CH4_PRESIDENTIAL_RESERVATIONS` = list; `CH4_VISITOR_ENDORSEMENT` = `principles_only | deferred`. Preserve prior state.  
 **Downstream:** Episode 57 builds the consent-based witness network that can verify the guarantees.
 
-## S01 — "Four Seats, Separate Mandates" (4 min)
-Parisa opens the session.
-**PARISA:** We are four participating delegations, not one government. Each representative must carry the draft through their own lawful review.
-**WARD:** The United States delegation supports a framework, not an unchecked mandate.
-**SENDA:** Japan's contribution is reproducibility and independent technical review.
-**ADLER:** Germany's contribution is standards, audit, and measurable compliance.
-**PARISA:** Iran's contribution is originator participation and equal standing for regional researchers.
-**REY:** Then the record will preserve each mandate separately.
+## S01 — "Ten Presidents, Separate Mandates" (4 min)
+President Ward opens the session with all nine other Presidents present or connected by secure link.
+**WARD:** The United States supports a framework with limits that can be checked.
+**VALE:** The United Kingdom requires a review process for every restriction.
+**LAURENT:** France supports independent scientific review without diplomatic pressure.
+**ADLER:** Germany requires measurable standards and a correction process.
+**LIN:** China requires originator consent and reciprocal safeguards.
+**MOROZOV:** Russia requires verification to apply equally to every signatory.
+**RAO:** India requires civilian services and public remedies to remain protected.
+**SENDA:** Japan supports reproducibility and independent technical review.
+**COSTA:** Brazil requires affected communities to have a meaningful voice.
+**MEHR:** Iran requires the evidence to remain connected to the researchers and communities who gathered it.
+**REY:** Then the record will preserve each mandate separately. No President speaks for another country.
 
 ## S02 — "Guarantee One: Non-Coercion" (5 min)
 **AREL:** No community should be forced to disclose, join, or accept contact.
@@ -55,10 +60,10 @@ Arel endorses the principles but does not restart the paused data transfer.
 **End card:** EPISODE 56 COMPLETE.
 
 ## Continuity
-- Four guarantees are drafted by specific representatives from Iran, US, Japan, Germany.
+- Four guarantees are drafted in a session attended by all ten Presidents; technical advisers support but do not replace them.
 - Visitor delegates endorse principles only; independent review remains.
 - Partner pause remains respected.
-- No claim that all citizens or institutions share the alignment.
+- No country is assigned to a positive or negative faction. The Presidents' positions are individual and issue-specific.
 - Kenji remains remote-only.
 
 ## Production notes
