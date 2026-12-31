@@ -87,7 +87,11 @@ Never reset these values at chapter transition. The dam remains standing in ever
 | CIPHER_L1 | First cipher layer solved | Carry into mystery archive and gate later cipher interpretation only if authored | Do not reset |
 | ELARA_SUSPECT_SABOTAGE | Rey's interpretation of seismic event | Preserve as a hypothesis/character belief, not objective fact | Do not present as confirmed sabotage |
 | OBSERVATION_DIRECTION | north or east | Use as the origin of the E02 map/dialogue callback | Preserve exact direction |
-| HARM_MODE | nonlethal only | Compatibility/codex state | No alternate lethal value |\n| YARD_OUTCOME | direct, talk, or none | Derived E03 route summary; use only for dialogue/evidence-access context | Never reintroduce a lethal route |\n| MOTOR_LESSON_DONE | Motor lesson completed | Codex completion only | Learning archive |\n| BARRIER_DELAY | Entry delayed pending duty-supervisor review | Reflect the recorded access delay in the opening recap if relevant | Do not imply unauthorized entry |\n| GALLERY_DRAIN_RESTORED | Authorized confirmation that drainage returned to target operating range | Set dam-service status and interpret CHAPTER_1_OUTCOME correctly | Do not equate with complete dam safety or Anchor resolution |
+| HARM_MODE | nonlethal only | Compatibility/codex state | No alternate lethal value |
+| YARD_OUTCOME | direct, talk, or none | Derived E03 route summary; use only for dialogue/evidence-access context | Never reintroduce a lethal route |
+| MOTOR_LESSON_DONE | Motor lesson completed | Codex completion only | Learning archive |
+| BARRIER_DELAY | Entry delayed pending duty-supervisor review | Reflect the recorded access delay in the opening recap if relevant | Do not imply unauthorized entry |
+| GALLERY_DRAIN_RESTORED | Authorized confirmation that drainage returned to target operating range | Set dam-service status and interpret CHAPTER_1_OUTCOME correctly | Do not equate with complete dam safety or Anchor resolution |
 
 ## 3. State integrity and save migration
 
