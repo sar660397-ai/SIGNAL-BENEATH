@@ -4,16 +4,16 @@
 
 **Runtime:** 28–32 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Conference Center; civic records annex; Harbor public archive desk  
-**Cast:** Rey, Juno, Mara, Elara, Halden, Parisa, Imani, Ward, Adler, Senda, Keth, opposing advisers, Kenji (remote only)  
+**Cast:** Rey, Juno, Mara, Elara, Halden, Parisa, Imani, Presidents Eleanor Ward, Adrian Vale, Camille Laurent, Markus Adler, Lin Wei, Alexei Morozov, Anika Rao, Haruto Senda, Marina Costa, Darya Mehr, Keth, unidentified Controlled-Disclosure advisers, Kenji (remote only)  
 **Learning objective:** Understand institutional access, public-record procedures, and how to build a lawful alternative when one party controls a bottleneck.
 
 ## Premise
-The opposing movement uses its influence over several institutional archives to delay the limited audit. It does not destroy evidence; it slows access through procedural objections and fragmented custody. Rey and the team map which records are independently held, request review through public channels, and propose a neutral escrow copy with originator consent. The opposing side gains temporary leverage, but the team develops a lawful counterproposal. The episode ends with the four-country research group agreeing to draft enforceable guarantees in Ardabil.
+The Controlled-Disclosure Network uses its influence over several institutional archives to delay the limited audit. It does not destroy evidence; it slows access through procedural objections and fragmented custody. Rey and the team map which records are independently held, request review through public channels, and propose a neutral escrow copy with originator consent. The network gains temporary leverage, but the team develops a lawful counterproposal. The episode ends with all ten Presidents agreeing to convene a drafting session in Ardabil; independent researchers and civilian advisers provide technical support.
 
 ## State contract
-**Reads:** `CH4_MEDIATION`, `CH4_OPPOSING_CONCESSION`, `CH4_PARTNER_PAUSE`, `CH4_AUDIT_GAP`.  
-**Writes:** `CH4_RECORD_ACCESS` = `delayed | partial`; `CH4_BOTTLENECK_MAP` = `complete`; `CH4_ESCROW_PROPOSAL` = `accepted_for_draft | rejected`; `CH4_FOUR_GUARANTEES_DRAFT` = boolean. Preserve prior state.  
-**Downstream:** Episode 56 drafts the four guarantees with Iran, US, Japan, and Germany.
+**Reads:** `CH4_MEDIATION`, `CH4_CONTROLLED_DISCLOSURE_CONCESSION`, `CH4_PARTNER_PAUSE`, `CH4_AUDIT_GAP`.  
+**Writes:** `CH4_RECORD_ACCESS` = `delayed | partial`; `CH4_BOTTLENECK_MAP` = `complete`; `CH4_ESCROW_PROPOSAL` = `accepted_for_draft | rejected`; `CH4_FOUR_GUARANTEES_DRAFT` = boolean; `CH4_PRESIDENTIAL_DRAFT_SESSION` = `scheduled | deferred`. Preserve prior state.  
+**Downstream:** Episode 56 drafts the four guarantees with all ten Presidents; technical advisers support the session but do not replace national leaders.
 
 ## S01 — "The Delay" (4 min)
 **IMANI:** The records are preserved, but access is delayed by separate review requests.
@@ -30,14 +30,14 @@ Elara finds that one custodian controls the release schedule for multiple relate
 ## S03 — "The Lawful Route" (5 min)
 Parisa proposes a neutral escrow copy with originator consent, audit logging, and a review panel.
 **PARISA:** No one loses ownership. No one gains unilateral control.
-**ADLER:** We can verify access without publishing sensitive contents.
+**PRESIDENT ADLER:** We can verify access without publishing sensitive contents.
 **Interaction:** Assemble escrow safeguards.
 
 ## S04 — "The Objection" (5 min)
 Keth argues that escrow could still expose sensitive knowledge.
 **KETH:** A copy is a new risk.
-**SENDA:** Then minimize what is copied and record every access.
-**WARD:** Reciprocal review applies to everyone.
+**PRESIDENT SENDA:** Then minimize what is copied and record every access.
+**PRESIDENT WARD:** Reciprocal review applies to everyone.
 **Interaction:** Add scope limitation, independent custodian, access log, and sunset review.
 
 ## S05 — "Temporary Leverage" (4 min)
@@ -46,14 +46,14 @@ The opposing side wins a delay, but the proposal receives enough support to move
 **MARA:** That distinction belongs in the public record.
 
 ## S06 — "Ardabil" (4 min)
-Parisa invites Ward, Senda, and Adler to a regional dialogue center in Ardabil to draft the four guarantees. Arel's community is invited separately and may decline.
+All ten Presidents confirm the Ardabil drafting session, with secure live-link participation available if travel is not possible. Arel's community is invited separately and may decline.
 **REY:** This is the next step. Not a victory speech—a draft.
 **End card:** MOVEMENT IV COMPLETE.
 
 ## Continuity
-- Opposing side gains temporary leverage through information access.
+- The Controlled-Disclosure Network gains temporary leverage through information access.
 - Team uses lawful requests and independent custody, never unauthorized access.
-- Four-country group moves to draft guarantees.
+- All ten Presidents move to draft the guarantees; no country is assigned to either concealed network.
 - Friendly partner pause remains respected.
 - Kenji remains remote-only.
 
