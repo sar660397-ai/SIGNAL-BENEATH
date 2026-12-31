@@ -17,16 +17,16 @@ All ten Presidents join a formal drafting session in Ardabil, supported by indep
 
 ## S01 — "Ten Presidents, Separate Mandates" (4 min)
 President Ward opens the session with all nine other Presidents present or connected by secure link.
-**WARD:** The United States supports a framework with limits that can be checked.
-**VALE:** The United Kingdom requires a review process for every restriction.
-**LAURENT:** France supports independent scientific review without diplomatic pressure.
-**ADLER:** Germany requires measurable standards and a correction process.
-**LIN:** China requires originator consent and reciprocal safeguards.
-**MOROZOV:** Russia requires verification to apply equally to every signatory.
-**RAO:** India requires civilian services and public remedies to remain protected.
-**SENDA:** Japan supports reproducibility and independent technical review.
-**COSTA:** Brazil requires affected communities to have a meaningful voice.
-**MEHR:** Iran requires the evidence to remain connected to the researchers and communities who gathered it.
+**PRESIDENT WARD:** The United States supports a framework with limits that can be checked.
+**PRESIDENT VALE:** The United Kingdom requires a review process for every restriction.
+**PRESIDENT LAURENT:** France supports independent scientific review without diplomatic pressure.
+**PRESIDENT ADLER:** Germany requires measurable standards and a correction process.
+**PRESIDENT LIN:** China requires originator consent and reciprocal safeguards.
+**PRESIDENT MOROZOV:** Russia requires verification to apply equally to every signatory.
+**PRESIDENT RAO:** India requires civilian services and public remedies to remain protected.
+**PRESIDENT SENDA:** Japan supports reproducibility and independent technical review.
+**PRESIDENT COSTA:** Brazil requires affected communities to have a meaningful voice.
+**PRESIDENT MEHR:** Iran requires the evidence to remain connected to the researchers and communities who gathered it.
 **REY:** Then the record will preserve each mandate separately. No President speaks for another country.
 
 ## S02 — "Guarantee One: Non-Coercion" (5 min)
@@ -36,9 +36,9 @@ President Ward opens the session with all nine other Presidents present or conne
 **Interaction:** Draft no-coercion, no-recruitment, and withdrawal clauses.
 
 ## S03 — "Guarantee Two: Verifiable Exchange" (5 min)
-**SENDA:** Every shared result needs provenance and a reproducible method where possible.
+**PRESIDENT SENDA:** Every shared result needs provenance and a reproducible method where possible.
 **LALEH:** A claim may remain uncertain. The agreement must allow that.
-**WARD:** Independent reviewers must have access under agreed safeguards.
+**PRESIDENT WARD:** Independent reviewers must have access under agreed safeguards.
 **Interaction:** Add versioned records, independent replication, method disclosure by consent, and explicit uncertainty labels.
 
 ## S04 — "Guarantee Three: Civilian Protection" (5 min)
@@ -48,7 +48,7 @@ President Ward opens the session with all nine other Presidents present or conne
 **Interaction:** Assemble protections and identify a responsible review body.
 
 ## S05 — "Guarantee Four: Shared Oversight" (5 min)
-**ADLER:** No single state, visitor group, or company controls the registry.
+**PRESIDENT ADLER:** No single state, visitor group, or company controls the registry.
 **ELARA:** Oversight must include independent reviewers and public reporting.
 **MARA:** With redactions explained and reviewed later.
 **Interaction:** Create a multi-party board, rotating custody, audit logs, and a public annual report.
