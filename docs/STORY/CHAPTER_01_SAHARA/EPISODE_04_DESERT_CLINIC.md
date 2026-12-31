@@ -50,7 +50,7 @@ All episode-local Boolean flags begin false unless a route explicitly sets them.
 
 ### Roster precedence
 
-1. If `VIKTOR_SOLO = true`, Viktor is absent from the field party regardless of `VIKTOR_LEADS). He remains on his independent search for Dmitri.
+1. If `VIKTOR_SOLO = true`, Viktor is absent from the field party regardless of `VIKTOR_LEADS`. He remains on his independent search for Dmitri.
 2. If `VIKTOR_SOLO = false` and `VIKTOR_LEADS = true`, Viktor may accompany Rey.
 3. If neither condition places Viktor in the party, Elara accompanies Rey.
 4. If Viktor is present, Rey drives and Viktor rides as passenger.
@@ -379,7 +379,7 @@ A silent point of light crosses the sky, slower than before, and hovers briefly 
 - `YARD_TALK` may enable the rail-yard contact; it does not guarantee that the contact is available or willing.
 - `INFORMANT_ALIVE = false` means unavailable or unconfirmed, not dead.
 - Keep `SAMIR_ARRESTED` and `WAREHOUSE_LEAD` independent.
-- Episode 5 consumes `INFORMANT_ALIVE` and `WAREHOUSE_LEAD`; Episode 6 consumes `SAMIR_ARRESTED` and `WAREHOUSE_LEAD); Chapter 2 consumes `DISTRIBUTION`.
+- Episode 5 consumes `INFORMANT_ALIVE` and `WAREHOUSE_LEAD`; Episode 6 consumes `SAMIR_ARRESTED` and `WAREHOUSE_LEAD`; Chapter 2 consumes `DISTRIBUTION`.
 
 ### Medical and historical accuracy
 
