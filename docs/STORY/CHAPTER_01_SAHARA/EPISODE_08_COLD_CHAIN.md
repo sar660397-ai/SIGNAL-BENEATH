@@ -43,7 +43,7 @@
 - `DEPOT_RAID` is true if the unauthorized dispatch is stopped or documented sufficiently for authorities to intervene.
 - `DRIVER_CHOICE` must be set in every route through Scene 5.
 - `WAREHOUSE_9_ROUTE` is true only when the inventory or dispatch record names Port Warehouse 9.
-- Episode 9 reads `DRIVER_CHOICE`, `WAREHOUSE_9_ROUTE`, `COLD_STOCK_SAVED`, and `BRANNOCK_ESCAPED).
+- Episode 9 reads `DRIVER_CHOICE`, `WAREHOUSE_9_ROUTE`, `COLD_STOCK_SAVED`, and `BRANNOCK_ESCAPED`.
 
 ---
 
