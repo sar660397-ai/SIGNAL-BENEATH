@@ -20,6 +20,8 @@
   - `recruit`: Tariq is available to assist with the repair from the public, supervised side of the work area.
   - `release`: Tariq has left town; his phone and testimony are unavailable.
 - `WAREHOUSE_9_ROUTE` (E08): If true, the team already has the port supply-line lead and the Ashen safehouse is marked on its map. If false, the safehouse must be located through the hooded courier in S04.
+- `WELL_MARK_FOUND` (E05): If true, the three-line mark documented at the old well provides a second corroborating route clue in S04. If false, the team relies on the courier or other verified records.
+- `BRANNOCK_CAPTURED` (E05): If true, Brannock is already in local-authority custody and cannot appear physically in the safehouse. Preserve this state; do not reset it to false merely because the records-only variant is used.
 - `COLD_STOCK_SAVED` (E08): Numeric count of viable vials. At 5 or more, the clinic can offer a documented stock-for-parts exchange to the water authority in S06. This does not imply that medical stock is casually traded; Dr. Amina approves only a lawful, clinically safe surplus arrangement.
 - `BRANNOCK_ESCAPED` (E05): If true, Brannock is believed to be operating from the safehouse and his associates are watching the pump network. If false, the safehouse may still contain records or an intermediary, but Brannock is not assumed to be there.
 - `FEED_SOURCE` (E07): If `lockdown`, the town's water system is temporarily supported by a backup generator during the opening hour. This is a service-continuity measure, not a second sabotage event.
@@ -189,7 +191,7 @@ The puzzle represents a maintenance diagnostic, not a real-world wiring procedur
 
 **Graphics notes:** Tiles use a repeating pattern with a light wear map. Maps use a flat texture with labels large enough to read on a phone.
 
-**CAMERA:** Wide shot. An intermediary stands at the far side of the table, hands visible. If `BRANNOCK_ESCAPED=true`, Brannock (50s), in his gray suit, sits in the shadows. If false, Brannock is absent; the intermediary and the records carry the scene.
+**CAMERA:** Wide shot. An intermediary stands at the far side of the table, hands visible. Brannock appears only if `BRANNOCK_ESCAPED=true` and `BRANNOCK_CAPTURED=false`. If `BRANNOCK_CAPTURED=true`, custody records establish that he is elsewhere. If both flags are false, his location is unconfirmed; the intermediary and records carry the scene.
 
 **AUDIO:**
 - The courtyard echoes faintly.
@@ -233,8 +235,7 @@ Rey allows Brannock to leave while the team records his route through an already
 - `SECOND_MOTOR_KNOWN=false`
 
 **D. Secure the records (if Brannock is absent).**  
-The team preserves the ledger and map for the authorities.  
-- `BRANNOCK_CAPTURED=false`
+The team preserves the ledger and map for the authorities. Preserve the incoming `BRANNOCK_CAPTURED` value: it remains true if E05 established custody, and remains false if Brannock's whereabouts are unconfirmed.  
 - `SECOND_MOTOR_KNOWN=false` unless already established elsewhere.
 - `TRACKER_PLANTED=false` unless already established elsewhere.
 
@@ -302,7 +303,7 @@ A low vibration passes through the roof. Mara looks toward the dam. The sound fa
 
 - **Names:** Rey Calder, Mara Voss, Elara Quinn, Viktor Kane (if present), Kenji Ashford (remote), Thalen, Dr. Amina Ouedraogo, Fatima Nouri, Hesketh Brannock (conditional), Tariq Belkhir (conditional), Hamid Saleh (referenced).
 - **Kenji:** Remote support only. He reads sensors, logs, and available network records from the clinic laptop. He does not enter the pump house, safehouse, or square.
-- **Flags read:** `DRIVER_CHOICE`, `WAREHOUSE_9_ROUTE`, `COLD_STOCK_SAVED`, `BRANNOCK_ESCAPED`, `FEED_SOURCE`, `HAMID_HELPED`, `ELARA_TRUST`, `VIKTOR_LEADS`, `VIKTOR_SOLO`.
+- **Flags read:** `DRIVER_CHOICE`, `WAREHOUSE_9_ROUTE`, `WELL_MARK_FOUND`, `COLD_STOCK_SAVED`, `BRANNOCK_ESCAPED`, `BRANNOCK_CAPTURED` (carried from E05 when true), `FEED_SOURCE`, `HAMID_HELPED`, `ELARA_TRUST`, `VIKTOR_LEADS`, `VIKTOR_SOLO`.
 - **Flags set:** `PUMP_2_REPAIRED`, `SAFEHOUSE_MAP`, `BRANNOCK_CAPTURED`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, `WATER_PRICING`, `MOTOR_LESSON_DONE`.
 - **Historical accuracy:** Faraday demonstrated electromagnetic rotation in 1821. Tesla presented key induction-motor work in 1888. The in-game phase-order puzzle is a conceptual simplification and is not a real electrical maintenance guide.
 - **Episode 10 connections:** `SECOND_MOTOR_KNOWN` and `TRACKER_PLANTED` are read in Episode 10. `SAFEHOUSE_MAP` and `BRANNOCK_CAPTURED` can also inform the finale's evidence and encounter setup. `PUMP_2_REPAIRED` and `WATER_PRICING` carry into Chapter 2.
