@@ -53,6 +53,15 @@ A public contract index shows that several Green Engine infrastructure agreement
 **REY:** Then we follow the contracts, not assumptions.
 **End card:** EPISODE 41 COMPLETE.
 
+
+## Playable sequence — Guarantee Cost Model (6 min)
+
+**Objective:** Assemble a fair funding and breach-review model for the proposed guarantees.  
+**Player actions:** Compare three fictional audit scenarios, distribute the review burden across a pooled fund, and test whether a small originating community can still request an audit.  
+**Choice:** Use a pooled review fund, reciprocal in-kind contributions, or mark the funding model unresolved.  
+**Recovery:** The model displays who would be excluded by an unbalanced option and allows a revised allocation before submission.  
+**Consequence:** Cost-sharing and breach-review states reflect the selected safeguards. No President's country is treated as inherently more responsible or more capable.
+
 ## Continuity
 - The guarantees are a draft, not yet the final Accord.
 - No national bloc is publicly identified.
