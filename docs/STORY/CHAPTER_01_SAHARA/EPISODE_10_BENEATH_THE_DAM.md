@@ -302,13 +302,13 @@ The team authorizes the surface engineers to isolate the Anchor from the dam's s
 The team chooses a monitored containment state while the surface engineers maintain the dam's ordinary safety systems. The Anchor remains intact but dormant under observation.  
 - If `GALLERY_DRAIN_RESTORED=true`: `CHAPTER_1_OUTCOME=partial`; the dam is stable under restrictions, and the chamber remains sealed.
 - If `GALLERY_DRAIN_RESTORED=false`: `CHAPTER_1_OUTCOME=flooded`; water enters the lower service areas and the town begins a controlled evacuation. The main dam does not vanish or collapse on-screen; the emergency has serious consequences for Chapter 2.
-- `DMITRI_INJURED=false) if he has been transferred to the rescue team.
+- `DMITRI_INJURED=false` if he has been transferred to the rescue team.
 
 **C. Seraphine's path (`ANCHOR_STATE=seraphine_path`).**  
 Seraphine offers to take responsibility for the Anchor and remove it from the dam's system. The player decides whether to trust her based on evidence gathered in earlier episodes and the team's dialogue.  
-- If trusted: Seraphine takes the Anchor into a sealed transit field. The surface engineers confirm the dam's ordinary systems are isolated. `CHAPTER_1_OUTCOME=stable) if `GALLERY_DRAIN_RESTORED=true`; otherwise `partial`.
-- If not trusted: the team declines the transfer. Seraphine remains behind a sealed barrier while the Anchor is placed in monitored containment. `CHAPTER_1_OUTCOME=partial). No character is killed or trapped in a collapsing chamber.
-- `DMITRI_INJURED=false) if he has been transferred to the rescue team.
+- If trusted: Seraphine takes the Anchor into a sealed transit field. The surface engineers confirm the dam's ordinary systems are isolated. `CHAPTER_1_OUTCOME=stable` if `GALLERY_DRAIN_RESTORED=true`; otherwise `partial`.
+- If not trusted: the team declines the transfer. Seraphine remains behind a sealed barrier while the Anchor is placed in monitored containment. `CHAPTER_1_OUTCOME=partial`. No character is killed or trapped in a collapsing chamber.
+- `DMITRI_INJURED=false` if he has been transferred to the rescue team.
 
 **Evidence consequence of NADIR_TESTIFIES:** If true, the authority receives independent corroboration of the Ashen plan, strengthening the case for a formal investigation and preserving the team's access to the dam records. If false, the same safety choices remain available, but the investigation begins with a weaker attribution record. Nadir's testimony never determines whether residents receive an evacuation warning.
 
@@ -360,5 +360,5 @@ Seraphine offers to take responsibility for the Anchor and remove it from the da
 - **Brannock continuity:** A captured Brannock cannot appear physically in the chamber. If he is not captured, he appears only when the earlier escape state and route support his presence. His role remains that of Ashen logistics/communications manager, not the organization's ultimate leader.
 - **Historical accuracy:** Seepage, uplift pressure, grout curtains, drainage galleries, and piezometric monitoring are real dam-engineering concepts. The Anchor, Warden, and Sirani technology are fictional. The game teaches concepts only and does not provide real-world dam intervention instructions.
 - **Episode 9 connections:** `PUMP_2_REPAIRED`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, and `BRANNOCK_CAPTURED` are integrated into the finale.
-- **Chapter 2 connections:** `ANCHOR_STATE), `CHAPTER_1_OUTCOME), `DMITRI_RESCUED), `DMITRI_INJURED), and `NADIR_TESTIFIES) should be read by the Chapter 2 opening where relevant. The exact Chapter 2 state table should be maintained in its own continuity document.
+- **Chapter 2 connections:** `ANCHOR_STATE`, `CHAPTER_1_OUTCOME`, `DMITRI_RESCUED`, `DMITRI_INJURED`, and `NADIR_TESTIFIES` should be read by the Chapter 2 opening where relevant. The exact Chapter 2 state table should be maintained in its own continuity document.
 - **Production review note:** Audio, performance, accessibility, and store-classification notes are requirements for later production review. No QA, build, or execution checks are claimed in this revision.
