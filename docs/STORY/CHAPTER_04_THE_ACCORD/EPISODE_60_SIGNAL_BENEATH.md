@@ -6,12 +6,12 @@
 **Runtime:** 32–36 minutes  
 **Platforms:** Windows PC and Android  
 **Primary locations:** Vespera Bay; Conference Center; Harbor public archive; final epilogue in the Sabalan foothills, Iran  
-**Cast:** Rey Calder, Juno Pike, Mara Voss, Elara Quinn, Director Halden, Dr. Parisa Mehr, Professor Laleh Farzan, President Ward, Prime Minister Senda, Chancellor Adler, Arel, Vael, Keth, Sirani, Kenji Ashford (remote support only), civic witnesses and independent observers  
+**Cast:** Rey Calder, Juno Pike, Mara Voss, Elara Quinn, Director Halden, Dr. Parisa Mehr, Professor Laleh Farzan, Presidents Eleanor Ward, Adrian Vale, Camille Laurent, Markus Adler, Lin Wei, Alexei Morozov, Anika Rao, Haruto Senda, Marina Costa, Darya Mehr, Arel, Vael, Keth, Sirani, Kenji Ashford (remote support only), civic witnesses and independent observers  
 **Learning objective:** Understand how transparent governance, independent verification, and consent-based cooperation turn a negotiated agreement into accountable practice.  
 **Tone:** Hopeful, earned resolution, restrained wonder, open-ended continuation.
 
 ## Dramatic premise
-The Accord enters force. Iran, the United States, Japan, and Germany publicly confirm the four guarantees alongside peaceful visitor representatives. Their coalition succeeds in establishing verifiable scientific cooperation, civilian protections, and independent oversight. The opposing movement loses its monopoly on secrecy but is not erased; its members must choose how to respond under the new monitored framework. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
+The Accord enters force after all ten Presidents publicly confirm the four guarantees, with individual reservations and review dates preserved. Their shared framework establishes verifiable scientific cooperation, civilian protections, and independent oversight without assigning any country to a faction. The two concealed human networks lose the ability to control the process outside independent review, but their members are not erased or attributed to national populations. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
 
 The main conflict is resolved through enforceable commitments, public records, and shared oversight—not military victory or forced unity. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not undo the Accord or reopen the resolved conflict; it opens a new story.
 
@@ -32,7 +32,7 @@ The independent custodian publishes the first audit summary. It confirms that th
 
 ## Scene S02 — "The Four Guarantees in Practice" (6 min)
 **Location:** Conference Center public chamber.
-The four-country coalition announces implementation milestones.
+All ten Presidents announce the implementation milestones, each confirming the obligations accepted by their own office.
 
 **MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
 **WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
@@ -45,14 +45,14 @@ The four-country coalition announces implementation milestones.
 
 ## Scene S03 — "The Other Table" (5 min)
 **Location:** Conference Center dialogue room.
-The opposing delegates respond. Some accept monitored participation; others choose to remain outside the Accord. No one is forcibly removed.
+Individuals associated with the Controlled-Disclosure Network respond. Some accept monitored participation under the Accord; others choose to remain outside it. Their decisions are recorded individually and are not attributed to any country. No one is forcibly removed.
 
 **KETH:** We no longer control the only channel through which information can pass. We will decide whether to participate under the review rules.
-**VALE:** We accept monitored transparency provisions, with our reservations recorded.
-**LAURENT:** We will continue to challenge the disclosure timetable through the review process.
-**LIN:** Sovereignty remains part of our position, but it cannot cancel reciprocal commitments already accepted.
-**RAO:** Civilian service continuity will be measured, not assumed.
-**COSTA:** Communities will retain the right to question implementation.
+**CONTROLLED-DISCLOSURE PARTICIPANT A:** We accept monitored transparency provisions, with our reservations recorded.
+**CONTROLLED-DISCLOSURE PARTICIPANT B:** We will continue to challenge the disclosure timetable through the review process.
+**CONTROLLED-DISCLOSURE PARTICIPANT C:** Sovereignty remains a valid concern, but it cannot cancel reciprocal commitments already accepted.
+**CONTROLLED-DISCLOSURE PARTICIPANT D:** Civilian service continuity will be measured, not assumed.
+**CONTROLLED-DISCLOSURE PARTICIPANT E:** Communities will retain the right to question implementation.
 
 **REY:** The old monopoly is over. What replaces it is a choice under rules.
 **Interaction:** Record which delegates enter monitored participation and which remain external. Both paths preserve the Accord's core operation.
@@ -103,8 +103,8 @@ The camera holds on the Sabalan foothills as the new signal repeats once. Cut to
 ## Final branch and continuity resolution
 - The main conflict over secrecy monopoly and unaccountable control is resolved.
 - The four guarantees are active: non-coercion, verifiable exchange, civilian protection, and shared oversight.
-- Iran, the United States, Japan, and Germany publicly confirm the coalition's commitments alongside peaceful visitor representatives.
-- The opposing movement loses its monopoly on secrecy but is not destroyed; members choose monitored participation or external status.
+- All ten Presidents confirm the core Accord, with individual reservations and implementation duties preserved.
+- The two concealed networks can no longer control disclosure outside the independent review framework; their members choose monitored participation or external status as individuals, not as national blocs.
 - Independent civilizations retain autonomy and are not forced into the Accord.
 - Scientific uncertainty remains where evidence is incomplete; the new signal's origin is unknown.
 - The Sabalan epilogue is a fictional research setting in a real landscape. No real Iranian institution is represented as having discovered extraterrestrial technology.
