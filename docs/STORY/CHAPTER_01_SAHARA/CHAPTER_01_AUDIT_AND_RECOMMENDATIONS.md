@@ -1,7 +1,7 @@
 # SIGNAL BENEATH — Chapter 1: Sahara
 ## Continuity Audit and Improvement Recommendations
 
-**Audit revision:** 1.2  
+**Audit revision:** 1.3  
 **Coverage:** Episodes 1–10 and the Chapter Continuity Master  
 **Status:** Narrative/document continuity baseline updated; production validation not performed.
 
@@ -98,13 +98,13 @@ The repository already contains cinematic, spatial-audio, voice/performance, and
 
 The root Game Design defines the Vespera Bay campaign and the four-chapter arc The Leak / The Disclosure / Street Diplomacy / The Accord. The ten-episode story package is Chapter 1: Sahara in Tasila and ends by naming Chapter 2: The Green Engine. Their relationship is not established. `docs/CANON_DECISION_REGISTER.md` records this as a blocking story-owner decision and preserves both packages without a silent retcon.
 
-## 5. Review limitations and completion criteria
+## 5. Canon decision and review limitations
 
 - [x] Relative Chapter 1 timeline and transition ledger created.
 - [x] Character-presence and location baseline created; unknown map values are marked TBD.
 - [x] Chapter 2 state-consumption contract created for all registered Chapter 1 flags.
 - [x] Current Windows PC and Android scope reconciled across all ten episode headers.
 - [x] Existing accessibility, audio, visual, voice, and cinematic standards identified as canonical.
-- [ ] Story owner decides the relationship between Sahara/Tasila and Vespera Bay before a cross-package scenario is written.
+- [x] Canonical campaign order approved and recorded: Chapter 1 — Sahara; Chapter 2 — The Green Engine; Chapter 3 — Street Diplomacy; Chapter 4 — The Accord.\n- [x] Vespera Bay is retained as a major setting in the later campaign; The Leak and The Disclosure are redistributed as story arcs across Chapters 2–3.
 
 This remains a documentation-only review. No build, test, playthrough, QA, profiling, or store validation was performed. No paid services were used.
