@@ -19,9 +19,9 @@ Read and maintain the story scripts in this exact sequence. Episode numbers are 
 ## Canonical reference documents
 
 - [Chapter Continuity Master](CHAPTER_01_CONTINUITY_MASTER.md) — persistent flags, character availability, cross-episode dependencies, and Chapter 2 handoff.
-- [Chapter 1 Continuity Audit and Recommendations](CHAPTER_01_AUDIT_AND_RECOMMENDATIONS.md) — consolidated review findings, corrections, and remaining production recommendations.
+- [Chapter 1 Continuity Audit and Recommendations](CHAPTER_01_AUDIT_AND_RECOMMENDATIONS.md) — consolidated review findings, corrections, and remaining production recommendations.\n- [Chapter 1 Timeline and Location Bible](CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md) — relative day ledger, Tasila locations, character presence, and travel continuity.\n- [Chapter 2 State Consumption Contract](../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md) — required Chapter 1 state reads and opening behavior.\n- [Canon Decision Register](../../CANON_DECISION_REGISTER.md) — unresolved relationship between Sahara/Tasila and Vespera Bay.
 
-## Reading and change-control rules
+## Canon boundary\n\nThe Sahara/Tasila story package is not yet confirmed as a prologue, replacement campaign, or separate campaign relative to the Vespera Bay baseline. Until the story owner decides, do not merge their geography, cast, chapter numbering, or story flags. See ../../CANON_DECISION_REGISTER.md.\n\n## Reading and change-control rules
 
 1. The episode scripts are read in numerical order from 01 to 10.
 2. The Continuity Master is the authoritative registry for persistent state and cross-episode dependencies.
