@@ -20,7 +20,7 @@
 
 ## 1. Chapter purpose
 
-Chapter 2 is the direct aftermath of the Tasila events. It must not behave like a new campaign, reset the protagonist's relationships, or turn the Chapter 1 mystery into an already-understood public event.
+Chapter 2 is a direct narrative continuation of the Tasila events, but it begins with an explicitly documented journey from the Sahara investigation to the Nazca region. It must not behave like a new campaign, reset the protagonist's relationships, or turn the Chapter 1 mystery into an already-understood public event.
 
 The chapter has five dramatic jobs:
 
@@ -46,8 +46,8 @@ At the end of Episode 20, Rey should understand that Tasila was one point in a m
 
 | Episode | Title | Primary location | Narrative function |
 |---|---|---|---|
-| 11 | The Morning After | Tasila Dam, town, field command room | State-driven aftermath; establish the Chapter 1 save handoff |
-| 12 | The Green Ledger | Tasila civic records office, pumping-service district | Connect energy, water, and service-allocation records |
+| 11 | Lost City Gate | Nazca region, Peru; fictional lost city in the Amazon basin | Follow a documented lead from Sahara to the Nazca puquio survey and the fictional Amazon gate; teach gravity-fed water flow and introduce Thalen |
+| 12 | Green Poison | Fictional lost city terraces, seed vault, black creek landing, Ucayali river research station | Continue from the opened gate; protect a living seed archive, document a contaminated channel, and trace an Ashen-linked cargo route |
 | 13 | The Second Motor | Pump House 2 records annex, old quarter | Revisit the second-motor clue and distinguish physical fact from inference |
 | 14 | A Quiet Frequency | Old Telegraph Station, Ashen evidence archive | Corroborate a recurring signal pattern without explaining its origin |
 | 15 | Terms of Recovery | Tasila civic hall, regional coordination office | Introduce the political and commercial contest over recovery |
@@ -104,48 +104,49 @@ A decoded pattern is not proof of who created it. A contractor logo is not proof
 
 ## 5. Episode-by-episode story design
 
-### EPISODE 11 — THE MORNING AFTER
+### EPISODE 11 — LOST CITY GATE
 
-**Purpose:** Convert the Chapter 1 ending into a living world state. This episode is the save-handoff test for the writers, not a recap that ignores player choices.
+**Canonical script:** `EPISODE_11_LOST_CITY_GATE.md` (C2-E11, Version 1.0).
 
-**Opening:** Later on the day of the Chapter 1 finale. Tasila is functioning, but not back to normal. Officials are documenting the dam response, service teams are assessing infrastructure, and the investigation is being divided between local authorities and external oversight.
+**Purpose:** Carry the Chapter 1 save forward through authored dialogue and evidence variations, then expand the mystery from Tasila to the Nazca region and a fictional lost city in the Amazon basin.
 
-**Main sequence:**
-1. Open with a short, playable return to a recognizable Tasila location. Environmental details reflect `CHAPTER_1_OUTCOME`, `FEED_SOURCE`, `PUMP_2_REPAIRED`, and `WATER_PRICING`.
-2. Deliver a concise recap through a briefing board and character dialogue. Do not replay all ten episodes.
-3. Establish the Anchor's current status from `ANCHOR_STATE`. Access is controlled and professionally supervised. The player does not operate the device.
-4. Show Dmitri's recovery and reunion context. He is rescued and uninjured at the end of Chapter 1; do not retroactively change this.
-5. Establish investigation authority and evidence access from `CASE_ROUTE`, `NADIR_TESTIFIES`, `REINHARDT_ALLY`, and Brannock's actual custody status.
-6. A new discrepancy appears: separate public-service records refer to matching energy irregularities at sites that were not part of the Tasila investigation.
-
-**Player choices:**
-- Prioritize the Anchor evidence, the town-service records, or the Ashen case archive for the first review.
-- Choose whether the first briefing is strictly official, includes independent investigators, or is limited to a small evidence group. This should build on `CASE_ROUTE`, not overwrite it.
-
-**Learning concept:** Infrastructure resilience and the difference between a system being operational, stable, and fully understood.
-
-**End beat:** A map of service records shows that the Tasila anomaly is not isolated. The map is incomplete; it is a lead, not proof of a global network.
-
-**Required state reads:** All four mandatory opening states plus the full state-consumption contract. Do not create a new flag for every cosmetic variation.
-
-### EPISODE 12 — THE GREEN LEDGER
-
-**Purpose:** Make the “Green Engine” concept legible through records and human consequences rather than a giant unexplained machine.
+**Opening and route:** The team follows a documentary lead from the Sahara investigation to an authorized archaeological survey site in the Nazca region. The travel transition must be explicit. The team studies a puquio, a human-built water system whose gravity-fed design is not extraterrestrial. A newer repeating signal is detected near a sealed section; the team then travels with a licensed local river guide to the fictional Amazon site.
 
 **Main sequence:**
-1. Rey and Elara review a set of municipal energy, water, and maintenance records with authorized staff.
-2. The team compares the recorded service behavior with the Chapter 1 outcomes: power distribution, pump status, water pricing, and verified supply decisions.
-3. A ledger contains a repeated three-line mark or related notation. The mark is not automatically attributed to the Anchor's builders.
-4. The team discovers that several independent operators used a common reporting template. The template may indicate a shared contractor, shared software, or a copied document; the cause remains uncertain.
-5. A public meeting shows that residents care less about the mystery than about predictable water and power service. Give civilians distinct, reasonable viewpoints.
+1. Compare public archaeological maps, authorized access maps, and inherited coordinates without entering protected geoglyph areas.
+2. Observe the puquio and complete a safe, conceptual water-flow puzzle that teaches gravity and gentle gradient.
+3. Record the repeating signal independently and preserve its provenance; a matching pattern does not prove a shared origin.
+4. Travel by an explicitly staged, licensed local river route to the fictional lost city.
+5. Configure the three stone rings using survey evidence and water-condition clues; the gate responds to environmental conditions, not a password.
+6. Meet Thalen after the gate opens. He identifies himself as the gatekeeper but does not explain the city's builders or the full signal network.
+
+**Chapter 1 state use:** Read the complete state-consumption contract. Preserve Viktor's roster branch, Dmitri's rescued/uninjured status, Brannock's independent custody/escape states, the dam outcome, and all evidence provenance. Kenji remains remote-only.
+
+**Learning concept:** Gravity-fed water movement, archaeological context, and the distinction between human engineering and an unexplained signal.
+
+**End beat:** The gate opens and Thalen appears. The origin and purpose of the city remain unresolved.
+
+### EPISODE 12 — GREEN POISON
+
+**Canonical script:** `EPISODE_12_GREEN_POISON.md` (C2-E12, Version 1.0).
+
+**Purpose:** Continue directly from the opened gate and make the Green Engine's ecological and governance stakes tangible through a living seed archive.
+
+**Main sequence:**
+1. Enter the fictional lost city's garden terraces, where Thalen explains that the seed archive records ecological relationships rather than collecting curiosities.
+2. Inspect three specimens and distinguish direct observation, attributed knowledge, and confirmed records.
+3. Identify a contaminated water channel with Elara and the local environmental response lead. Qualified staff direct all sampling and containment; Rey does not handle unknown material.
+4. Preserve the seed archive's records and negotiate a stewardship choice with community representatives: seal, share, or restore, while preserving consent and local custody.
+5. Trace a contaminated cargo route through the black creek landing and authorized transport records. The local response team safely stops the barge; the player documents the chain of custody.
+6. Carry the evidence toward the Ucayali river research station, where the next episode can independently review the signal and the logistics record.
 
 **Player choices:**
-- Share the verified service findings with residents through an authorized briefing, or keep the initial release limited while provenance is checked.
-- Select which discrepancy receives priority in the next investigation: service allocation, maintenance records, or the repeated mark.
+- Choose the archive stewardship plan with the community representatives; no choice destroys a unique specimen or blocks the story.
+- Preserve both the cargo manifest and independent water-quality record, or retain only partial evidence. This changes the strength of later claims, not the basic safety response.
 
-**Learning concept:** How electrical grids balance supply and demand; distinguish generation, transmission, distribution, and storage at a conceptual level. Do not turn this into a real-world electrical procedure.
+**Learning concept:** Biodiversity, species identification, ecosystem relationships, and how contamination can move through connected habitats.
 
-**End beat:** One record references a second motor or auxiliary system that does not appear in the public equipment summary. The team has a reason to investigate, not proof of a concealed alien machine.
+**End beat:** The team has a documented Ashen-linked supply lead and a reason to continue to the Ucayali research station. Whether the archive was targeted for destruction or control remains unresolved.
 
 ### EPISODE 13 — THE SECOND MOTOR
 
