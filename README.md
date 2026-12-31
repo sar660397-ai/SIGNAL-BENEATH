@@ -7,6 +7,8 @@ SIGNAL BENEATH is an original satirical open-world sci-fi crime-adventure set in
 ## Project Status
 This repository contains the initial Unreal Engine 5 C++ source foundation and production documentation. It is an early development project, not a finished or playable release.
 
+The Chapter 1 episode scripts are currently being revised from the source material. New approved versions will be added to the repository as they are completed.
+
 ## Target Platforms
 - Windows PC
 - Android
@@ -57,5 +59,3 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Harbor Environment Asset Plan](docs/HARBOR_ENVIRONMENT_ASSET_PLAN.md)
 - [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
-- [Episode 01 — Silent Tremor](docs/STORY/CHAPTER_01_THE_LEAK/EPISODE_01_SILENT_TREMOR.md)
-- [Episode 02 — The Dam Break](docs/STORY/CHAPTER_01_THE_LEAK/EPISODE_02_THE_DAM_BREAK.md)
