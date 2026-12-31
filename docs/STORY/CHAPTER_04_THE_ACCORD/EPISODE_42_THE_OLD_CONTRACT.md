@@ -51,6 +51,15 @@ A community liaison from the Swamp Outskirts asks to meet about an independent v
 **REY:** We'll listen without assuming the contract explains everything.
 **End card:** EPISODE 42 COMPLETE.
 
+
+## Playable sequence — Contract Provenance Trail (6 min)
+
+**Objective:** Reconstruct how a repeated procurement template moved through several organizations.  
+**Player actions:** Search three authorized public-record locations, compare document versions, and connect matching clause numbers to their issuing custodian.  
+**Choice:** Register the missing approval as a documented omission or leave intent unproven while requesting another record.  
+**Recovery:** If one archive copy is unavailable, a certified public index provides the next valid lead.  
+**Consequence:** The player distinguishes template reuse from proof of a deliberate conspiracy. The evidence board updates without naming an unsupported ultimate author.
+
 ## Continuity
 - Responsibility is mixed and evidence-specific.
 - One documented omission does not prove a global conspiracy.
