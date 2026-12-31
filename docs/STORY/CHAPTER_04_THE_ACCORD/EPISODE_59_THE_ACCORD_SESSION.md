@@ -11,8 +11,10 @@
 The final Accord session convenes with all ten Presidents in attendance or connected by secure live link. The four guarantees are placed before the full summit. Participants raise final objections and negotiate reviewable transparency provisions. The agreement is not a declaration of universal trust; it is a binding framework with staged implementation, independent oversight, civilian protections, and remedies for breach. Each President's position is recorded individually. Visitor civilizations retain the right to remain outside the agreement.
 
 ## State contract
-**Reads:** all `CH4_GUARANTEE_*`, `CH4_WITNESS_NETWORK`, `CH4_FINAL_OBJECTION`, `CH4_CONTROLLED_DISCLOSURE_ENTRY`, `CH4_PUBLIC_MINUTES`.  
-**Writes:** `CH4_ACCORD_STATUS` = `adopted | provisional`; `CH4_ACCORD_SIGNATORIES` = [ten national Presidents, voluntary visitor signatories]; `CH4_PRESIDENTIAL_POSITIONS` = ten position records; `CH4_PRESIDENTIAL_RESERVATIONS` = list; `CH4_NETWORK_REVIEW_STATUS` = `accepted | pending | declined`; `CH4_INDEPENDENT_AUTONOMY` = boolean; `CH4_IMPLEMENTATION_PHASE` = `phase_one`; `CH4_REMEDY_MECHANISM` = boolean. Preserve prior state.  
+**Reads:** all `CH4_GUARANTEE_*`, `CH4_WITNESS_NETWORK`, `CH4_FINAL_OBJECTION`, `CH4_CONTROLLED_DISCLOSURE_ENTRY`, `CH4_PUBLIC_MINUTES`. The entry value maps to `CH4_NETWORK_REVIEW_STATUS`: `monitored_path` becomes `accepted`; `declined` remains `declined`.  
+**Writes:** `CH4_ACCORD_STATUS` = `adopted | provisional`; `CH4_ACCORD_SIGNATORIES` = [ten national Presidents, voluntary visitor signatories]; `CH4_PRESIDENTIAL_POSITIONS` = ten position records; `CH4_PRESIDENTIAL_RESERVATIONS` = list; `CH4_NETWORK_REVIEW_STATUS` = `accepted | pending | declined`; `CH4_INDEPENDENT_AUTONOMY` = boolean; `CH4_IMPLEMENTATION_PHASE` = `phase_one_full | phase_one_limited`; `CH4_REMEDY_MECHANISM` = boolean. Preserve prior state.
+
+**Ratification rule:** Set `adopted` only when all four guarantees are complete and all ten Presidents ratify the core Accord. If one or more guarantee clauses remain incomplete but all ten Presidents accept an interim instrument, set `provisional`; the interim instrument protects non-coercion, civilian safety, and independent review while the incomplete clauses remain under a dated review process. All reservations are recorded by President and clause.  
 **Downstream:** Episode 60 shows the Accord taking effect and resolves the main conflict.
 
 ## S01 — "The Four Guarantees" (5 min)
@@ -46,7 +48,11 @@ Sirani confirms that their civilization will remain outside the agreement while 
 **Interaction:** Confirm the independent-autonomy clause.
 
 ## S05 — "The Signatures" (6 min)
-All ten Presidents sign the core commitments after their reservations and implementation conditions are entered in the public record. Voluntary visitor signatories sign under their own mandates. Individuals from either concealed network may accept the review framework, but no network signs on behalf of a country.
+**If `CH4_ACCORD_STATUS = adopted`:** All ten Presidents ratify and sign the four core guarantees after their reservations and implementation conditions are entered in the public record. Voluntary visitor signatories sign under their own mandates.
+
+**If `CH4_ACCORD_STATUS = provisional`:** All ten Presidents sign an interim instrument covering non-coercion, civilian protection, and independent review. The incomplete guarantee clauses remain open, with named review owners and a fixed follow-up date; the script must not describe the full Accord as ratified.
+
+In either branch, individuals from either concealed network may accept the review framework, but no network signs on behalf of a country.
 **MARA:** This is not the end of disagreement.
 **ELARA:** It is the beginning of obligations that can be checked.
 **Interaction:** Review signatory scope and the public summary.
@@ -58,7 +64,8 @@ The Accord enters Phase One: independent custody, staged disclosure review, civi
 **End card:** EPISODE 59 COMPLETE.
 
 ## Continuity
-- Main Accord is adopted by all ten national Presidents, with individual reservations and implementation milestones preserved.
+- All ten Presidents sign either the fully ratified Accord or the clearly labelled interim instrument; the status is never collapsed into a single outcome.
+- The adopted branch activates all four guarantees. The provisional branch activates the interim protections only and retains unresolved clauses for review.
 - Visitor participation remains voluntary and separately mandated.
 - No country is classified as positive or negative, and no secret network is represented as a national bloc.
 - Independent civilization remains autonomous and outside the Accord unless it later chooses otherwise.
