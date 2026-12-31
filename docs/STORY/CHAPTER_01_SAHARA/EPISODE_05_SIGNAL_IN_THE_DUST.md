@@ -37,7 +37,8 @@ The legacy value `lethal` is not valid for this episode. E03's `YARD_FIGHT` is a
 - `ROUTE`: enum `road` or `well`; always set in S03.
 - `WELL_MARK_FOUND`: boolean; defaults to `false`, true only on the well route when the mark is documented.
 - `PRESSURE_TEST_KNOWN`: boolean; defaults to `false`, true only if Brannock or independently verified records disclose the planned test.
-- `BRANNOCK_ESCAPED`: boolean; explicitly set in S05. True only on the escape branch; false means he did not escape during this episode, not that he was necessarily arrested or captured.
+- `BRANNOCK_ESCAPED`: boolean; explicitly set in S05. True only on the escape branch.
+- `BRANNOCK_CAPTURED`: boolean; true when local authorities formally accept custody on either non-escape branch; false on the escape branch. E09 must preserve this incoming custody state unless a later documented event changes it.
 - `NETWORK_ACTION`: enum `warn`, `false_order`, or `shutdown`; always set in S06.
 
 ### Character and branch invariants
@@ -45,7 +46,8 @@ The legacy value `lethal` is not valid for this episode. E03's `YARD_FIGHT` is a
 - `VIKTOR_SOLO=true` means Viktor is absent from the field team. Elara coordinates the field approach; Viktor does not suddenly appear in person.
 - If Viktor is present, he may accompany Rey and Elara, but he does not become the sole decision-maker.
 - The E04 informant route is available only when `INFORMANT_ALIVE=true`. That flag means available and willing, not a claim about anyone's fate beyond the established E04 state.
-- `WAREHOUSE_LEAD` is independent of informant cooperation. The team can still locate the warehouse from the telegraph trace if the lead is false.
+- `WAREHOUSE_LEAD` is independent of informant cooperation. If true, E04 has already established the warehouse location and E05 uses the telegraph trace to confirm the active relay within it. If false, the trace establishes the warehouse location for the first time. Neither state grants automatic access.
+- The informant's E05 message confirms only a limited access observation. It does not establish a meeting between Haddad and a driver or identify a buyer.
 - Brannock remains Ashen's logistics and communications manager, not its ultimate leader.
 - No branch establishes Dmitri's precise location beneath the dam beyond Brannock's unverified statement. The team records it as a lead and seeks corroboration.
 
@@ -118,6 +120,10 @@ The legacy value `lethal` is not valid for this episode. E03's `YARD_FIGHT` is a
 
 **KENJI (remote):** The strongest repeat transmission points toward the caravan road. The well route may show us another part of the line.
 
+**If `WAREHOUSE_LEAD=true`:** The team's existing E04 record already marks the warehouse district. The signal narrows the trace to the active relay inside that known location.
+
+**If `WAREHOUSE_LEAD=false`:** The signal trace supplies the first reliable location for the warehouse district. The team records it as a new lead.
+
 **Choice:**
 - **Caravan road first:** Rey and the available field team follow the direct route. Set `ROUTE=road`; set `WELL_MARK_FOUND=false`.
 - **Well first:** Elara accompanies Rey to the public well and documents a relay box bearing a three-line mark. Set `ROUTE=well` and `WELL_MARK_FOUND=true`.
@@ -187,9 +193,9 @@ The legacy value `lethal` is not valid for this episode. E03's `YARD_FIGHT` is a
 
 **Choice — three options:**
 
-1. **Question:** Rey asks what the signal is meant to accomplish. Brannock hesitates and describes a planned pressure-monitoring test at the dam, scheduled around the next full moon. He does not explain the technical method. Set `PRESSURE_TEST_KNOWN=true` only after the information is entered into the evidence log. Set `BRANNOCK_ESCAPED=false`; Brannock remains at the site under the team's observation while the local authorities are contacted. This is not automatically a formal arrest.
-2. **Interrupt the relay:** Elara identifies the relevant signal status from the console display. Kenji guides the team through a fictional, abstract confirmation sequence that places the relay in a safe inactive state. Brannock remains at the site. Set `BRANNOCK_ESCAPED=false`. Do not present this as a real-world network-disruption procedure.
-3. **Follow the records:** Rey keeps Brannock talking while Elara records the visible transmission history. Brannock leaves the room during the confusion and is later confirmed to have departed the warehouse. Set `BRANNOCK_ESCAPED=true`. The team retains a copy of the records, but his later whereabouts are unknown.
+1. **Question:** Rey asks what the signal is meant to accomplish. Brannock describes a planned pressure-monitoring test at the dam, scheduled around the next full moon. He does not explain a technical method. Set `PRESSURE_TEST_KNOWN=true` only after the information is entered into the evidence log. Set `BRANNOCK_ESCAPED=false`. At the end of S06, local authorities formally accept Brannock into custody; set `BRANNOCK_CAPTURED=true`.
+2. **Interrupt the relay:** Elara confirms the relay's inactive status through the fictional display. The team preserves the transmission records. Brannock remains at the site; local authorities formally accept custody at the end of S06. Set `BRANNOCK_ESCAPED=false` and `BRANNOCK_CAPTURED=true`. Do not present this as a real-world network-disruption procedure.
+3. **Follow the records:** Rey keeps Brannock talking while Elara records the visible transmission history. Brannock departs the warehouse and his whereabouts become unknown. Set `BRANNOCK_ESCAPED=true` and `BRANNOCK_CAPTURED=false`. The team retains a copy of the records.
 
 **VIKTOR (if present):** Where is Dmitri?
 
@@ -214,6 +220,8 @@ The legacy value `lethal` is not valid for this episode. E03's `YARD_FIGHT` is a
 **ELARA:** If we send the warning, Ashen will know we found the relay.
 
 **REY:** If we stay silent, the clinic and the authority may not know what to check.
+
+**Custody handoff:** On either non-escape branch, the local authority confirms receipt of Brannock into custody before the team leaves the warehouse. On the escape branch, his whereabouts remain unknown. This resolves the E09 starting state without treating a false escape flag as proof of capture.
 
 **Final choice — always set exactly one `NETWORK_ACTION`:**
 
@@ -254,7 +262,7 @@ Mara Voss stands outside the station with her notebook, looking east toward the 
 | `ROUTE=well` | `WELL_MARK_FOUND=true` | Gives E09 a second documented source of the three-line mark. |
 | `INFORMANT_COOPERATES=true` | Informant supplies a limited access lead. | May support a later voluntary statement; it does not guarantee testimony in Chapter 2. |
 | `BRANNOCK_ESCAPED=true` | Brannock leaves with his personal knowledge; the team retains available records. | He may return in E09 if that episode's route independently places him there. |
-| `BRANNOCK_ESCAPED=false` | Brannock did not escape during E05. | Does not mean he was arrested or remains in custody; E09 must establish his later status. |
+| `BRANNOCK_ESCAPED=false` | Brannock did not escape during E05. | `BRANNOCK_CAPTURED=true` because authorities formally accept custody. E09 must preserve that state unless a later documented event changes it. |
 | `PRESSURE_TEST_KNOWN=true` | The planned dam test is entered as an unverified lead. | E10 can acknowledge the team's prior warning, while independently verifying the dam situation. |
 | `NETWORK_ACTION=warn` | Clinic and authority receive a cautionary notice. | Tasila trust improves; recipients verify the claim independently. |
 | `NETWORK_ACTION=false_order` | Ashen receives a false cancellation; authorities retain the original evidence. | Creates a later opportunity but reduces `ELARA_TRUST` by one. |
