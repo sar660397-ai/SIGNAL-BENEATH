@@ -37,7 +37,7 @@ Each official vehicle displays its correct national flag. Each leader's closed s
 
 ## Scene S03 — "Private Assessments" (5 min)
 Advisers offer distinct explanations: cost, sovereignty, public pressure, verification, and fear of premature disclosure. None is treated as a national consensus.
-**PARISA:** The four-party research protocol can continue without pretending the summit succeeded.
+**PARISA:** The independent Ardabil evidence protocol can continue without pretending the summit succeeded.
 **REY:** Keep it narrow and documented.
 
 ## Scene S04 — "The Open Channel" (4 min)
