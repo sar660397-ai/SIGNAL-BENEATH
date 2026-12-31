@@ -50,6 +50,15 @@ All ten Presidents confirm the Ardabil drafting session, with secure live-link p
 **REY:** This is the next step. Not a victory speech—a draft.
 **End card:** MOVEMENT IV COMPLETE.
 
+
+## Playable sequence — Records Bottleneck Investigation (6 min)
+
+**Objective:** Identify where public-record access is delayed and propose a lawful alternative.  
+**Player actions:** Trace the request, custodian receipt, review queue, and release schedule on a records-flow board. Compare which copies are independently held and where the bottleneck occurs.  
+**Choice:** Request a neutral escrow copy, seek a narrower certified extract, or wait for the custodian's review.  
+**Recovery:** If the player misidentifies the bottleneck, the public request history reveals the next documented step. No unauthorized access or bypass is available.  
+**Consequence:** The escrow proposal and presidential drafting-session status update from the lawful record trail.
+
 ## Continuity
 - The Controlled-Disclosure Network gains temporary leverage through information access.
 - Team uses lawful requests and independent custody, never unauthorized access.
