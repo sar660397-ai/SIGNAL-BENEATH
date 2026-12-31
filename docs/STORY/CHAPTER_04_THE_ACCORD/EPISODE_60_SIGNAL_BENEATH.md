@@ -1,0 +1,122 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 60: "SIGNAL BENEATH"
+
+**Studio:** HIROSEE STUDIOS  
+**Runtime:** 32–36 minutes  
+**Platforms:** Windows PC and Android  
+**Primary locations:** Vespera Bay; Conference Center; Harbor public archive; final epilogue in the Sabalan foothills, Iran  
+**Cast:** Rey Calder, Juno Pike, Mara Voss, Elara Quinn, Director Halden, Dr. Parisa Mehr, Professor Laleh Farzan, President Ward, Prime Minister Senda, Chancellor Adler, Arel, Vael, Keth, Sirani, Kenji Ashford (remote support only), civic witnesses and independent observers  
+**Learning objective:** Understand how transparent governance, independent verification, and consent-based cooperation turn a negotiated agreement into accountable practice.  
+**Tone:** Hopeful, earned resolution, restrained wonder, open-ended continuation.
+
+## Dramatic premise
+The Accord enters force. Iran, the United States, Japan, and Germany publicly confirm the four guarantees alongside peaceful visitor representatives. Their coalition succeeds in establishing verifiable scientific cooperation, civilian protections, and independent oversight. The opposing movement loses its monopoly on secrecy but is not erased; its members must choose how to respond under the new monitored framework. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
+
+The main conflict is resolved through enforceable commitments, public records, and shared oversight—not military victory or forced unity. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not undo the Accord or reopen the resolved conflict; it opens a new story.
+
+## Episode state contract
+**Reads:** `CH4_ACCORD_STATUS`, `CH4_SIGNATORIES`, `CH4_OPPOSITION_MONITORED`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
+**Writes:** `CH4_ACCORD_ACTIVE` = boolean; `CH4_FOUR_GUARANTEES_ACTIVE` = boolean; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_OPPOSITION_SECRECY_MONOPOLY` = `ended`; `CH4_OPPOSITION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`.
+
+## Scene S01 — "The First Audit" (5 min)
+**Location:** Vespera Bay public archive.
+The independent custodian publishes the first audit summary. It confirms that the evidence registry has not been altered and that the first access review was completed.
+
+**SERA:** The audit confirms custody and access logs. It does not certify every scientific interpretation.
+**ELARA:** That distinction stays visible.
+**MARA:** The public can inspect the summary and submit a correction request.
+**REY:** Good. Accountability begins with what the audit actually checked.
+
+**Interaction:** Review the audit's scope and select which statements are supported: registry integrity, access logging, and completion of the review. The player cannot mark the signal's origin as confirmed.
+
+## Scene S02 — "The Four Guarantees in Practice" (6 min)
+**Location:** Conference Center public chamber.
+The four-country coalition announces implementation milestones.
+
+**MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
+**WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
+**SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
+**ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
+**AREL:** Our peaceful community confirms participation in the agreed scientific exchange. We retain control of our own records.
+**VAEL:** My community confirms its separate mandate. I do not speak for every visitor civilization.
+
+**Interaction:** Match each guarantee to its first implementation milestone. The player sees that the commitments have owners, dates, and review measures.
+
+## Scene S03 — "The Other Table" (5 min)
+**Location:** Conference Center dialogue room.
+The opposing delegates respond. Some accept monitored participation; others choose to remain outside the Accord. No one is forcibly removed.
+
+**KETH:** We no longer control the only channel through which information can pass. We will decide whether to participate under the review rules.
+**VALE:** We accept monitored transparency provisions, with our reservations recorded.
+**LAURENT:** We will continue to challenge the disclosure timetable through the review process.
+**LIN:** Sovereignty remains part of our position, but it cannot cancel reciprocal commitments already accepted.
+**RAO:** Civilian service continuity will be measured, not assumed.
+**COSTA:** Communities will retain the right to question implementation.
+
+**REY:** The old monopoly is over. What replaces it is a choice under rules.
+**Interaction:** Record which delegates enter monitored participation and which remain external. Both paths preserve the Accord's core operation.
+
+## Scene S04 — "The Independent Choice" (4 min)
+**Location:** Harbor public information center.
+Sirani confirms that their civilization will remain autonomous. They may observe audits and cooperate on specific matters, but do not sign the Accord.
+
+**SIRANI:** We have not joined your coalition. We have chosen to observe a process that now has checks.
+**MARA:** We will report that exactly.
+**REY:** No one has to surrender independence to be treated fairly.
+**Interaction:** Confirm the independent status in the public registry.
+
+## Scene S05 — "A City Changes Slowly" (5 min)
+**Location:** Vespera Bay Harbor and Downtown.
+A montage shows practical changes: a public complaint desk opens, researchers publish a corrected methods note, local residents attend a service-continuity meeting, and Mara posts an accessible audit summary. Juno returns to her repair work with new transparency requirements for civic contracts. Halden submits to an independent review of earlier decisions.
+
+**JUNO:** It isn't a perfect city.
+**MARA:** It is a city where the paperwork can be challenged.
+**ELARA:** And where a failed test can be published without ending the work.
+**REY:** That is a better beginning than a promise.
+
+**Interaction:** The player selects one community-facing implementation milestone to follow. All choices lead to the same core Accord outcome while changing a closing character exchange.
+
+## Scene S06 — "Sabalan: The New Signal" (7 min)
+**Location:** Fictional civilian research terrace in the Sabalan foothills, Iran.
+The final scene returns to the region where the historical archive first widened the story. Laleh and Rey review the public record of the Accord. The real mountain landscape is shown with care and respect; the research terrace and monitoring device are fictional and placed in an appropriate civilian setting.
+
+**LALEH:** The archive is still open. The review team has published its methods. The local community has chosen how much it wants to participate.
+**REY:** And the Accord?
+**LALEH:** Active. Not perfect, not finished—but enforceable.
+A new signal appears on a separate monitor. Its interval does not match the Green Engine, the Sabalan archive layer, or the known visitor records.
+
+**KENJI (remote):** I checked the reference set. It does not match any of the catalogued patterns.
+**ELARA (secure call):** Don't assign an origin.
+**VAEL:** It is not from my community.
+**AREL (message):** It is not ours.
+**SIRANI (message):** We do not recognize it.
+A final text record is created: `ORIGIN: UNKNOWN`, `CIVILIZATION: UNCLASSIFIED`, `STATUS: FIRST OBSERVATION`.
+
+**REY:** We know how to begin this time. We ask, we verify, and we do not claim ownership of the answer.
+
+The camera holds on the Sabalan foothills as the new signal repeats once. Cut to black.
+
+**End card:** SIGNAL BENEATH — CHAPTER 4 COMPLETE.  
+**Post-credit text:** "A new signal has been detected beyond the known visitor civilizations."
+
+## Final branch and continuity resolution
+- The main conflict over secrecy monopoly and unaccountable control is resolved.
+- The four guarantees are active: non-coercion, verifiable exchange, civilian protection, and shared oversight.
+- Iran, the United States, Japan, and Germany publicly confirm the coalition's commitments alongside peaceful visitor representatives.
+- The opposing movement loses its monopoly on secrecy but is not destroyed; members choose monitored participation or external status.
+- Independent civilizations retain autonomy and are not forced into the Accord.
+- Scientific uncertainty remains where evidence is incomplete; the new signal's origin is unknown.
+- The Sabalan epilogue is a fictional research setting in a real landscape. No real Iranian institution is represented as having discovered extraterrestrial technology.
+- All Chapter 1 choices and all prior state flags remain preserved. No earlier ending is overwritten.
+- Kenji remains remote-only throughout the campaign.
+
+## Production and accessibility notes
+- Make all four guarantees inspectable in the final interface.
+- Provide a plain-language audit summary, captions, speaker labels, and non-color-dependent status icons.
+- The epilogue is contemplative, not a dangerous traversal challenge.
+- Do not imply that the new signal is a threat or that the main conflict was a false victory.
+- This is a narrative design script. It does not establish that a playable implementation, cinematic, or technical system exists.
+
+## Research notes
+Verify all real Sabalan landscape depictions with regional and geological consultants. All research infrastructure, signal events, visitor characters, and diplomatic proceedings are fictional.
