@@ -63,6 +63,15 @@ Juno checks the public arrival map; flags are verified against official protocol
 A final briefing confirms the fixed order of the ten Presidential seats: United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran. Iran is tenth; Turkey is excluded.
 **End card:** EPISODE 36 COMPLETE.
 
+
+## Playable sequence — The Agenda Route (5–6 min)
+
+**Objective:** Reconcile the summit agenda without erasing a submitted concern.  
+**Player actions:** Move between the public observer gallery, records annex, and agenda board. Compare duplicate requests, attach the correct source record, and place each topic under evidence, civilian safeguards, contact consent, or governance.  
+**Choice:** Publish a full agenda immediately or publish a narrowed agenda with omitted topics formally docketed.  
+**Recovery:** If a document is missed, the clerk supplies a certified summary at the final board. The player cannot invent or delete a country's request.  
+**Consequence:** The selected agenda and public-minutes state determine which topics are addressed first in Episode 38. This is a civic investigation route, not a menu-only scene.
+
 ## Branch and continuity
 - Rey's role is evidence witness, never head of delegation.
 - The ten official national seats are held only by the ten Presidents, in the fixed order; Iran is tenth and Turkey is excluded.
