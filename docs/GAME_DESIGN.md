@@ -128,3 +128,41 @@ Translate these principles into original SIGNAL BENEATH systems:
 5. Platform-aware design so the same gameplay rules remain readable on Windows PC and Android.
 
 These are design benchmarks, not a claim of equal production quality, technical parity, or equivalent review scores.
+
+
+---
+
+## International world structure and campaign geography
+
+The game is open-world in the sense of connected, explorable hubs and authored mission spaces—not a seamless globe. Vespera Bay is the primary open hub. Tasila, Nazca, the fictional Amazon location, Ucayali, Lima, Ardabil, Sabalan, and Shirvan are bounded mission regions with explicit travel transitions. Do not claim seamless travel between continents.
+
+Use `docs/STORY/WORLD_LOCATION_AND_TRAVEL_CONTINUITY_BIBLE.md` as the canonical real-versus-fictional geography and travel reference. Every cross-region transition must show elapsed time, travel mode, and narrative reason. Real archaeological and natural sites must remain distinct from fictional facilities.
+
+## Genre delivery: open-world crime-adventure and satire
+
+The story must preserve the declared genre rather than becoming a sequence of policy meetings.
+
+- **Open-world:** Vespera Bay provides repeatable district traversal, optional discoveries, civilian routines, service routes, public spaces, and environmental storytelling. Other locations are focused expedition hubs, not unfinished promises of a seamless global map.
+- **Crime-adventure:** Rey investigates records, follows lawful leads, compares testimony, reconstructs timelines, observes public spaces, chooses routes, and exposes institutional misconduct through evidence. He is not a superhuman operative and does not replace qualified specialists.
+- **Satire:** Aim satire at bureaucracy, procurement incentives, reputation management, opaque institutions, corporate doublespeak, and the absurdity of procedural systems. Never use real nationalities, cultures, religions, or populations as the punchline.
+- **Science fiction:** Keep the signal, visitor civilizations, and speculative technology mysterious until evidence supports a reveal. Real human engineering and real geography must not be retroactively described as alien inventions.
+
+## Chapter 3–4 mission gameplay floor
+
+Every diplomacy-heavy episode must contain playable activity beyond reading documents or selecting dialogue. The mission design should combine, as appropriate:
+
+1. A traversal or location-exploration sequence with a clear spatial objective.
+2. An investigation interaction: evidence comparison, route reconstruction, environmental observation, archive search, or a bounded logic puzzle.
+3. A character encounter with an authored choice, not a passive cutscene alone.
+4. A visible consequence in the world, evidence journal, public record, or relationship state.
+5. An optional discovery or secondary objective that can be missed without blocking the main story.
+6. A recovery path for missed optional evidence and a debrief that distinguishes learning from confirmed story facts.
+
+Rotate mission structures across episodes. Do not repeat the same hearing → document → meeting loop without a different playable verb, location, or character consequence. Driving, delivery, pursuit, and stealth may be used where the story supports them, but should not be inserted as filler.
+
+## Diplomatic representation and national neutrality
+
+- In every official summit or state-to-state decision session, the only national representative is that country's President. Advisers and specialists may support but cannot replace the President or make national commitments.
+- The fixed summit order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran; Iran is tenth and Turkey is excluded.
+- No country or population is assigned to a positive or negative faction. The concealed human networks are defined by policy positions and verified individual actions, not national identity.
+- See `docs/STORY/GLOBAL_DIPLOMATIC_REPRESENTATION_AND_FACTION_NEUTRALITY_STANDARD.md` for the binding story protocol.
