@@ -59,3 +59,83 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - The save subsystem does not yet automatically write to disk after every state change; call `SaveProgress` at designed save points.
 - Initial keyboard mappings are transitional.
 - No build, test, or runtime verification has been performed.
+
+
+---
+
+## 15. Next-generation gameplay architecture — planned, not implemented
+
+The following systems extend the existing C++/Blueprint foundation. They are design targets and must not be described as implemented until source, assets, integration, and review evidence exist.
+
+### 15.1 Persistent world-state service
+- Maintain a typed, chapter-scoped world-state model separate from transient mission variables.
+- Store story flags, enum states, numeric relationship values, evidence provenance, discovered locations, mission history, and selected world-state consequences.
+- Provide one authoritative read/write interface; avoid separate copies of the same fact in dialogue, mission, and world actors.
+- Support event records for major changes so the journal and world presentation can explain why a state changed.
+- Keep local presentation state separate from canonical story state.
+
+### 15.2 NPC schedule and reaction framework
+- Use data-authored schedule blocks, home/work/leisure anchors, district assignment, and event overrides.
+- Build a small, high-quality population first. Prefer believable schedules and contextual reactions over high NPC counts.
+- Use distance-based update tiers: full behavior near the player, simplified schedule/state updates at medium distance, and low-cost population representation at far distance.
+- Use deterministic schedule seeds and save only meaningful deviations; do not serialize every frame of ambient behavior.
+- Story events may alter selected dialogue, crowd density, access states, signage, and ambient broadcasts.
+- Crowd simulation must have explicit PC and Android budgets and safe fallback behavior.
+
+### 15.3 Faction and relationship model
+- Separate individual character relationships from faction standing and evidence confidence.
+- Model faction relationships as data-driven values with named thresholds and explicit consequences.
+- Do not infer guilt, hostility, or allegiance from silence, absence, low trust, or an unverified lead.
+- Keep hidden faction membership hidden until a story-authorized reveal.
+- Record the provenance of every faction inference: testimony, document, observation, or confirmed event.
+
+### 15.4 Investigation and evidence graph
+- Represent evidence as records with stable IDs, source, acquisition scene, confidence, attribution, and links to related people/places.
+- Distinguish clue discovered, clue interpreted, lead corroborated, and fact confirmed.
+- Allow the player to form hypotheses without converting those hypotheses into objective world facts.
+- Use an evidence board/journal as a presentation layer over canonical evidence data, not as a second source of truth.
+- Preserve evidence provenance across chapters and save migrations.
+
+### 15.5 Mission and consequence framework
+- Missions use stable IDs, explicit prerequisites, objective states, optional branches, and terminal outcomes.
+- Each branch declares its state reads and writes.
+- Validate mutually exclusive choices and enum domains at authoring boundaries.
+- Keep educational completion flags separate from story-critical permissions and outcomes.
+- Use soft recovery for missed prompts and optional clues; avoid punitive countdowns that contradict the story's safety framing.
+
+### 15.6 World streaming and rendering policy
+- World Partition and HLOD are candidates for the Windows PC world once the approved map scale and streaming topology justify them.
+- Android must use a separately profiled world partition/level-streaming strategy; do not assume PC World Partition settings or asset density transfer directly.
+- Nanite and Lumen are selective PC options, not unconditional requirements. Choose them per environment, target GPU tier, and measured cost.
+- Android should prioritize controlled geometry, material complexity, texture memory, shadow cost, view distance, draw calls, and thermal stability. Use baked or simplified lighting where appropriate.
+- PC and Android must share gameplay rules, canonical character identity, mission logic, and navigation semantics while using different rendering budgets.
+- Use HLOD, occlusion, texture streaming, instancing, and level partitioning only where they solve measured or anticipated scale problems.
+
+### 15.7 Input, UI, and accessibility
+- Move production controls to Enhanced Input with separate PC and Android mapping contexts.
+- PC supports remapping and mouse/keyboard; controller support remains a design decision to be finalized before control lock.
+- Android supports configurable touch zones, camera sensitivity, contextual action buttons, safe-area handling, and scalable UI.
+- All essential information must have a non-color cue and a text/icon equivalent.
+- Include subtitle size/background, speaker labels, subtitle timing, dialogue/music/effects levels, mono compatibility, camera-motion reduction, and readable interaction prompts.
+- Ensure all puzzle interactions are usable with touch and do not depend on tiny precision targets.
+
+### 15.8 Audio and cinematic presentation
+- Keep the existing audio bus taxonomy and spatial-audio standard as the authoring source of truth.
+- Add adaptive ambience states driven by district, interior/exterior, weather, time, crowd activity, and narrative state.
+- Dialogue remains intelligible above music and ambience; spatial cues must have stereo/mono fallbacks.
+- Per-line performance metadata must be consumed by a presentation layer before it is considered an implemented facial/body performance feature.
+- Dolby Atmos is not a current feature claim; any future support requires platform path, licensing, mix, and verification.
+
+### 15.9 Save integrity and migration
+- Current save schema is version 2. Define explicit migrations before changing persistent fields.
+- Add atomic checkpoint writes, backup/restore behavior, corruption handling, and a clear user-facing save status before release.
+- Restore active mission runtime state after load; this is a known gap in the current architecture.
+- Validate chapter-end state contracts before transition.
+- Do not make cloud saves or online account services a hard dependency.
+
+### 15.10 Performance instrumentation and release gates
+- Define target device tiers before numeric performance budgets.
+- Track frame pacing, memory, loading, shader compilation/stutter, input latency, thermal behavior, audio voices/memory, and save latency.
+- Profile representative scenes, not empty test maps alone.
+- Do not publish frame-rate, battery, memory, or platform compatibility claims without measurement on named hardware.
+- No profiling, build, or test activity is authorized or claimed in this documentation-only revision.
