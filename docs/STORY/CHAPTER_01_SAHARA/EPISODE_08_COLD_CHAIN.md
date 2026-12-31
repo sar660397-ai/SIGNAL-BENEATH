@@ -3,7 +3,7 @@
 ## EPISODE 8: "Cold Chain"
 
 **Version:** 1.2 — Continuity, Medical Accuracy, and Safety Revision  
-**Platforms:** Windows PC, Android  
+**Platforms:** Windows PC and Android
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 24–27 minutes  
 **Learning Objective:** Explain why vaccines require product-specific temperature control and how a refrigerator transfers heat from an insulated space to its surroundings. The player interprets temperature records and sequences a simplified cooling cycle.  
