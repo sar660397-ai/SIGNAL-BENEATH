@@ -1,0 +1,75 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 38: "THE FIRST TABLE"
+
+**Studio:** HIROSEE STUDIOS | **Runtime:** 29–33 minutes | **Platforms:** Windows PC and Android  
+**Locations:** Conference Center main chamber; observer gallery; interpretation suite  
+**Cast:** Rey Calder, Mara Voss, Director Halden, the ten fictional national leaders, Dr. Parisa Mehr, Dr. Evelyn Brooks, Dr. Ren Sato, Dr. Lukas Weber, Kenji Ashford (remote only)  
+**Learning objective:** Understand negotiation positions, common ground, and the difference between consensus on process and consensus on conclusions.
+
+## Dramatic premise
+The ten leaders meet for the first formal session. The dialogue is in English, with interpretation available for public access. Each leader has a distinct concern and no one is reduced to a national stereotype. The group does not agree on the origin of the signal or on whether visitor testimony is sufficient. They do agree that evidence custody, civilian protection, and a process for disagreement must be addressed. Rey is called only to explain the chain of evidence he personally handled.
+
+## State contract
+**Reads:** `CH4_ARRIVAL_VERIFICATION`, `CH4_PROTOCOL_RECORD`, `CH4_WITNESS_SCOPE`; preserve all prior states.  
+**Writes:** `CH4_PROCESS_CONSENSUS` = boolean; `CH4_ORIGIN_CONSENSUS` = `none | limited`; `CH4_LEADER_POSITIONS` = ten position tags; `CH4_WITNESS_TESTIMONY` = `given | withheld`.  
+**Downstream:** Episode 39 tests the integrity of the minutes.
+
+## Scene S01 — "The Opening Rule" (4 min)
+**HALDEN:** We are not here to vote on what the universe contains. We are here to agree on how evidence and people are treated.
+**WARD (US):** Then the record must be reviewable.
+**VALE (UK):** And the safeguards must apply equally.
+**LAURENT (France):** The scientific question cannot be settled by diplomatic pressure.
+**ADLER (Germany):** Nor can an agreement survive without measurable obligations.
+**Interaction:** Player selects the opening principles for the minutes: equal standing, evidence limits, civilian safety, and review.
+
+## Scene S02 — "Ten Positions" (8 min)
+The leaders state distinct positions:
+- **Ward (US):** supports a transparent evidence registry, with careful protection of vulnerable witnesses.
+- **Vale (UK):** wants strict limits on premature public claims and a review process for sensitive disclosures.
+- **Laurent (France):** insists that scientific review remain independent from political conclusions.
+- **Adler (Germany):** asks for measurable commitments, audit trails, and correction procedures.
+- **Lin (China):** emphasizes sovereignty, originator consent, and non-interference.
+- **Morozov (Russia):** warns that verification could be selectively applied and demands reciprocal standards.
+- **Rao (India):** prioritizes civilian services, public trust, and equitable access to benefits.
+- **Senda (Japan):** supports reproducibility and careful technical exchange under clear consent.
+- **Costa (Brazil):** insists that affected communities and independent observers have a voice.
+- **Mehr (Iran):** argues that evidence must remain connected to the researchers and communities who collected it.
+All dialogue is in English. Each position is a leader's authored view, not a statement about all people in that country.
+
+## Scene S03 — "Rey's Evidence" (5 min)
+**REY:** I can confirm the chain of custody for the archive copy I received. I cannot confirm who created the signal.
+**WARD:** Did anyone alter the copy?
+**REY:** Not while it was in my care. The transfer log records each handoff.
+**LAURENT:** That is useful testimony, but it does not answer the origin question.
+**REY:** Correct.
+**Interaction:** Rey answers only questions within his knowledge. Unsupported answers reduce witness credibility but do not block progression.
+
+## Scene S04 — "A Narrow Agreement" (5 min)
+The leaders agree to a common evidence registry pilot, independent review, civilian-protection principles, and a mechanism to record dissent. They do not agree on the cause of the signal or the status of every visitor claim.
+**ADLER:** We can agree on the audit without agreeing on the interpretation.
+**RAO:** And the public should be able to see where we disagree.
+**Interaction:** Build a process agreement with four clauses and a dissent appendix.
+
+## Scene S05 — "The Private Objection" (4 min)
+A delegate argues that even a limited registry creates risks. Mara asks that the objection be recorded rather than hidden.
+**MARA:** A disagreement in the record is not a failure of the record.
+**HALDEN:** Then we preserve it.
+**Interaction:** Choose whether the objection is recorded verbatim or summarized with the delegate's approval. Both preserve the objection.
+
+## Scene S06 — "A Gap" (4 min)
+A clerk reports that one attachment referenced in the signed minutes is missing from the public copy.
+**SERA:** The main record is intact, but the attachment index has a gap.
+**REY:** Don't fill it with a guess.
+**End card:** EPISODE 38 COMPLETE.
+
+## Branch and continuity
+- The ten-country list and order remain fixed.
+- Leader dialogue is English.
+- No leader is treated as speaking for an entire population.
+- Process consensus is distinct from scientific consensus.
+- Rey's testimony stays within firsthand knowledge.
+- Kenji remains remote-only.
+
+## Production and accessibility
+Show speaker names, interpretation subtitles, and a persistent dissent marker. The player can inspect the difference between agreed process and unresolved conclusions. This is a narrative design script.
