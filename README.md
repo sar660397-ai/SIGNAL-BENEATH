@@ -7,7 +7,7 @@ SIGNAL BENEATH is an original satirical open-world sci-fi crime-adventure set in
 ## Project Status
 This repository contains the initial Unreal Engine 5 C++ source foundation and production documentation. It is an early development project, not a finished or playable release.
 
-The Chapter 1 episode scripts are currently being revised from the source material. New approved versions will be added to the repository as they are completed.
+The ten-episode Sahara story package has a continuity baseline, timeline/location reference, and Chapter 2 state handoff specification. Its relationship to the separate Vespera Bay campaign is tracked as an explicit canon decision and must not be assumed.
 
 ## Target Platforms
 - Windows PC
@@ -57,5 +57,5 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Voice and Performance Workflow](docs/VOICE_AND_PERFORMANCE_WORKFLOW.md)
 - [Spatial Audio and Cinematic Action Standard](docs/SPATIAL_AUDIO_AND_CINEMATIC_ACTION_STANDARD.md)
 - [Harbor Environment Asset Plan](docs/HARBOR_ENVIRONMENT_ASSET_PLAN.md)
-- [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
+- [Production Roadmap](docs/PRODUCTION_ROADMAP.md)\n- [Canon Decision Register](docs/CANON_DECISION_REGISTER.md)\n- [Chapter 1 Timeline and Location Bible](docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md)\n- [Chapter 2 State Consumption Contract](docs/STORY/CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
