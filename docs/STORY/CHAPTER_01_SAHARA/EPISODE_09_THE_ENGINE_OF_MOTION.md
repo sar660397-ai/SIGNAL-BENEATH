@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## EPISODE 9: "The Engine of Motion"
 
-**Version:** 1.1 — Continuity, Engineering Accuracy, and Safety Revision  
+**Version:** 1.2 — Continuity, Engineering Accuracy, and Safety Revision  
 **Platforms:** PC and mobile (iOS, Android)  
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 24–27 minutes  
@@ -301,7 +301,7 @@ A low vibration passes through the roof. Mara looks toward the dam. The sound fa
 
 ---
 
-## Production notes (Episode 9, v1.1)
+## Production notes (Episode 9, v1.2)
 
 - **Names:** Rey Calder, Mara Voss, Elara Quinn, Viktor Kane (if present), Kenji Ashford (remote), Thalen, Dr. Amina Ouedraogo, Fatima Nouri, Hesketh Brannock (conditional), Tariq Belkhir (conditional), Hamid Saleh (referenced).
 - **Kenji:** Remote support only. He reads sensors, logs, and available network records from the clinic laptop. He does not enter the pump house, safehouse, or square.
