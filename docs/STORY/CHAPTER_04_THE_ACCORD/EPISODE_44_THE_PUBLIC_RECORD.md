@@ -51,6 +51,15 @@ The report goes live: summit process advances, origin remains unresolved, and vi
 **MARA:** Then the public can check our work.
 **End card:** EPISODE 44 COMPLETE.
 
+
+## Playable sequence — Public Record Correction Desk (5–6 min)
+
+**Objective:** Correct a misleading public claim without publishing a protected source identity.  
+**Player actions:** Compare the disputed headline, the source document, the custodian's summary, and the independent witness record. Select which statements are supported and prepare a plain-language correction.  
+**Choice:** Publish a balanced correction now or delay until the remaining attribution question is resolved.  
+**Recovery:** The player can reopen the comparison panel and revise any unsupported wording before release.  
+**Consequence:** Public trust and source attribution change only according to evidence actually available; no false leak is treated as fact.
+
 ## Continuity
 - No claim that leaders agreed on extraterrestrial origin.
 - Public report preserves dissent and uncertainty.
