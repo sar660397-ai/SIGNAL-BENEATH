@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## EPISODE 7: "Solar Field"
 
-**Version:** 1.1 — Continuity, Science, and Safety Revision  
+**Version:** 1.2 — Continuity, Science, and Safety Revision  
 **Platforms:** Windows PC, Android  
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 25–28 minutes  
