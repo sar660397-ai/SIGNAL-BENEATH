@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## Chapter Continuity Master
 
-**Document version:** 1.3  
+**Document version:** 1.4  
 **Status:** Consolidated through Episode 10 after the Chapter 1 continuity revision.  
 **Scope:** Canonical character availability, persistent story state, cross-episode dependencies, unresolved source gaps, and Chapter 2 handoff.
 
