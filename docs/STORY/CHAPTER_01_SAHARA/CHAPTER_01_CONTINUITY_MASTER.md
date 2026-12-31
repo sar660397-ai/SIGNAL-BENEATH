@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## Chapter Continuity Master
 
-**Document version:** 1.0  
+**Document version:** 1.1  
 **Status:** Consolidated from the episode files currently present in the repository.  
 **Scope:** Canonical character availability, persistent story state, cross-episode dependencies, unresolved source gaps, and Chapter 2 handoff.
 
@@ -17,13 +17,14 @@ The following episode files were present in `docs/STORY/CHAPTER_01_SAHARA/` when
 - Episode 1 — `EPISODE_01_SILENT_TREMOR.md`
 - Episode 2 — `EPISODE_02_THE_DAM_BREAK.md`
 - Episode 3 — `EPISODE_03_BROTHERS_SHADOW.md`
+- Episode 4 — `EPISODE_04_DESERT_CLINIC.md`
 - Episode 6 — `EPISODE_06_BIOWEAPON_TRADE.md`
 - Episode 7 — `EPISODE_07_SOLAR_FIELD.md`
 - Episode 8 — `EPISODE_08_COLD_CHAIN.md`
 - Episode 9 — `EPISODE_09_THE_ENGINE_OF_MOTION.md`
 - Episode 10 — `EPISODE_10_BENEATH_THE_DAM.md`
 
-**Source gap:** Episode 4 and Episode 5 files were not present in this chapter directory at consolidation time. Their full definitions must not be reconstructed from memory or inferred from downstream references. Until their approved source scripts are restored, flags attributed to E04/E05 are marked as externally defined or unresolved below.
+**Source gap:** Episode 5 was not present in this chapter directory when this document was updated. Its full definitions must not be reconstructed from memory or inferred from downstream references. Episode 4 has now been restored as version 1.4; its canonical flags and dependencies are registered below.
 
 ---
 
@@ -105,9 +106,27 @@ All flags must use the exact spelling and value types shown here. Boolean flags 
 
 **E04 dependency:** E04 must read `YARD_FIGHT` and `VIKTOR_SOLO` when determining the supply-run roster. A direct-confrontation outcome removes the usual depot-contact route; Viktor's solo departure removes him from the initial roster. Also preserve `HAMID_HELPED` and `DMITRI_MEMORY` as distinct facts.
 
-### Episode 4 — Source file missing
+### Episode 4 — Desert Clinic
 
-The E04 source is not currently present in the chapter directory. E03 requires E04 to consume `YARD_FIGHT` and `VIKTOR_SOLO) for roster continuity. Do not invent E04's remaining flags or plot outcomes. Restore the approved E04 script and register its actual reads/writes here.
+Canonical source: `EPISODE_04_DESERT_CLINIC.md`, version 1.4.
+
+| Flag | Type / values | Meaning and downstream use |
+|---|---|---|
+| `TRIAGE_CORRECT` | Integer: 0 or 1 | Whether the player correctly confirms Dr. Amina's stated assignment for the single IV line. Clinical decisions remain with medical staff. |
+| `EAST_WELL_VISITED` | Boolean | Player chose to stop at the east well before following the records. |
+| `SHORTCUT_FOUND` | Boolean | Kenji identified a shorter documented route from transport records. |
+| `TRUCK_TRACKED` | Boolean | The team followed the documentary/visual route lead for the missing truck. |
+| `COOLER_BROKEN` | Boolean | The shipment's cooling container was found damaged; this does not imply that the player handled compromised contents. |
+| `INFORMANT_ALIVE` | Boolean availability flag | True means the E03 rail-yard contact is alive, safe, and willing to remain available. False means unavailable or unconfirmed, never proof of death. |
+| `SAMIR_COOPERATION` | Integer: -1 to +2 | Interview cooperation score; evidence/empathy add 1, pressure subtracts 1. Clamp to the stated range. |
+| `SAMIR_ARRESTED` | Boolean | True only when Samir is formally handed to local police. E06 uses this to determine whether clinic contacts remain available. |
+| `WAREHOUSE_LEAD` | Boolean | True only when the warehouse location is established by Samir or independently verified records. E05/E06 consume it. |
+| `IMMUNITY_LESSON_DONE` | Boolean | The player completes the passive-versus-active-immunity diagram. |
+| `DISTRIBUTION` | Enum: `equal`, `priority` | Antiserum allocation policy; Chapter 2 reads the selected policy. |
+
+**Roster precedence:** `VIKTOR_SOLO=true` removes Viktor from the field party and takes precedence over `VIKTOR_LEADS`. If Viktor is not present, Elara drives and Rey rides as passenger. Kenji remains remote in every branch. `YARD_FIGHT=true` makes the usual rail-yard contact unavailable; it is a direct-confrontation route label, not a lethal outcome. `YARD_TALK=true` may enable the contact branch only when `YARD_FIGHT=false`.
+
+**Flag independence:** `SAMIR_ARRESTED` and `WAREHOUSE_LEAD` are independent. A warehouse lead may be established from records even if Samir is arrested or refuses to cooperate. `INFORMANT_ALIVE=false` means unavailable/unconfirmed, not dead.
 
 ### Episode 5 — Source file missing
 
@@ -229,7 +248,7 @@ Do not infer that `BRANNOCK_ESCAPED=true` means Brannock must appear in every la
 | E02 | `GATE_LOCKED`, `DIAGRAM_CORRECT`, `CROWD_PANIC`, `TEAM_TOGETHER` | Chapter continuity | Preserve exact state; later consequences not fully assigned in available scripts. |
 | E03 | `HAMID_HELPED`, `DMITRI_MEMORY` | E09 and later narrative | Distinguish local assistance from personal recollection. |
 | E03 | `YARD_FIGHT`, `YARD_TALK`, `VIKTOR_SOLO`, `VIKTOR_LEADS` | E04, E06–E10 | Respect mutual exclusion and roster availability. |
-| E04 | Not yet verifiable | E05 onward | E04 source file missing; restore before defining additional dependencies. |
+| E04 | `INFORMANT_ALIVE`, `WAREHOUSE_LEAD` | E05 | Contact availability and warehouse-location knowledge are separate states; false informant availability does not imply death. |
 | E05 | `BRANNOCK_ESCAPED`, `PRESSURE_TEST_KNOWN` | E06–E10 | E05 source file missing; downstream meanings are known, original setting conditions are not. |
 | E06 | `CASE_ROUTE`, `REINHARDT_ALLY`, `CONTAINMENT_CHOICE) | E07, Chapter 2, E09 | Preserve exact enum values and evidence/custody implications. |
 | E07 | `SANDLINE_LINK`, `FEED_SOURCE` | E08, Chapter 2 | Confirmed evidence vs unconfirmed lead; exact feed enum. |
@@ -303,13 +322,12 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 
 ## 7. Open continuity tasks (do not silently resolve)
 
-1. Restore or locate the approved E04 source and register its complete flags, including the exact supply-run roster logic.
-2. Restore or locate the approved E05 source and confirm the exact conditions that set `BRANNOCK_ESCAPED` and `PRESSURE_TEST_KNOWN`.
-3. Confirm the exact identifier of E01's north/east observation flag.
-4. Confirm the precise setting point and meaning of `DEPOT_KNOWN` in E03.
-5. Confirm the exact E07 branch definition for `CONTRACTOR_ESCAPED`.
-6. Confirm whether `ROW_14_SABOTAGED` is a formal persistent flag and register its exact initialization.
-7. Reconcile the E01/E02 legacy combat and device language with the chapter's current non-graphic, non-operational presentation standard during any future episode revision.
-8. Before writing Chapter 2, create a Chapter 2 state-consumption table and explicitly map every Chapter 1 ending state to its first use.
+1. Restore or locate the approved E05 source and confirm the exact conditions that set `BRANNOCK_ESCAPED` and `PRESSURE_TEST_KNOWN`.
+2. Confirm the exact identifier of E01's north/east observation flag.
+3. Confirm the precise setting point and meaning of `DEPOT_KNOWN` in E03.
+4. Confirm the exact E07 branch definition for `CONTRACTOR_ESCAPED`.
+5. Confirm whether `ROW_14_SABOTAGED` is a formal persistent flag and register its exact initialization.
+6. Reconcile the E01/E02 legacy combat and device language with the chapter's current non-graphic, non-operational presentation standard during any future episode revision.
+7. Before writing Chapter 2, create a Chapter 2 state-consumption table and explicitly map every Chapter 1 ending state to its first use.
 
 **Change control:** Update this document whenever an episode's persistent flags, character availability, or ending consequences change. Never alter an established flag's type or meaning without updating every producer and consumer.
