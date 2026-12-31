@@ -3,7 +3,7 @@
 ## EPISODE 5: "Signal in the Dust"
 
 **Version:** 1.2 — Continuity, Historical Accuracy, and Safety Revision  
-**Platforms:** PC and mobile (iOS, Android)  
+**Platforms:** Windows PC and Android
 **Target rating:** Mature; final rating determined by each store's questionnaire.  
 **Runtime:** 25–28 minutes  
 **Learning objective:** Build a conceptual telegraph circuit, decode a Morse sequence, and understand signal attenuation and repeaters.  
