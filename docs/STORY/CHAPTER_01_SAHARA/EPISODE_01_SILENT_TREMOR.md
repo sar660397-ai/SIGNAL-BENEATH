@@ -4,6 +4,7 @@
 
 ## EPISODE 1: "Silent Tremor"
 
+**Version:** 1.4 — Continuity and Non-Graphic Revision  
 **Platforms:** PC and mobile (iOS, Android)  
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 22 to 26 minutes  
@@ -162,7 +163,7 @@
 
 **TITLE CARD:** EPISODE 1: SILENT TREMOR
 
-## Production notes (Episode 1, v1.3)
+## Production notes (Episode 1, v1.4)
 
 - Names: Rey Calder and Mara Voss. Use these names consistently across all ten episodes.
 - Kenji: Remote support only, consistent with the master document. In Episode 1 he is at the laptop, not in the field.
