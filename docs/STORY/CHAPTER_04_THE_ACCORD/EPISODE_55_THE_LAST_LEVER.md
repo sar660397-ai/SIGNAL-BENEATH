@@ -41,7 +41,7 @@ Keth argues that escrow could still expose sensitive knowledge.
 **Interaction:** Add scope limitation, independent custodian, access log, and sunset review.
 
 ## S05 — "Temporary Leverage" (4 min)
-The opposing side wins a delay, but the proposal receives enough support to move into drafting.
+The Controlled-Disclosure Network wins a delay, but the proposal receives enough support to move into drafting.
 **HALDEN:** We have not removed the bottleneck. We have made a route around it that can be audited.
 **MARA:** That distinction belongs in the public record.
 
