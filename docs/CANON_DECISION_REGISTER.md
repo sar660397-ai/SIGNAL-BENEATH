@@ -58,3 +58,17 @@ The canonical current target platforms are Windows PC and Android. iOS is not pa
 ## 4. Change control
 
 Any decision that changes campaign relationship, protagonist, chapter numbering, location geography, character identity, or persistent-state meaning must update the Game Design baseline, relevant story scripts, Character Bible and location bible, Continuity Master and state-consumption contract, Production Roadmap and README links, and save migration notes if a persistent state changes.
+
+## 5. Canonical companion documents
+
+The following documents are part of the campaign's current source-of-truth set and must be updated when their domain changes:
+
+- `docs/STORY/GLOBAL_DIPLOMATIC_REPRESENTATION_AND_FACTION_NEUTRALITY_STANDARD.md` — President-only national representation and country-neutral concealed networks.
+- `docs/STORY/CAMPAIGN_STATE_REGISTRY.md` — cross-chapter state ownership, dependencies, migration, and final Accord branches.
+- `docs/STORY/WORLD_LOCATION_AND_TRAVEL_CONTINUITY_BIBLE.md` — real/fictional geography, regional travel, and location continuity.
+- `docs/STORY/RESEARCH_AND_CULTURAL_REVIEW_REGISTER.md` — factual claim sources and required subject-matter/cultural review.
+- `docs/INTERNATIONAL_RELEASE_AND_ACCESSIBILITY_STANDARD.md` — localization, accessibility, rating, and release gates.
+- `docs/GAME_DESIGN.md` and `docs/WORLD_ART_DIRECTION.md` — gameplay and visual implementation targets.
+- `docs/CHARACTER_BIBLE.md` and `docs/VOICE_AND_PERFORMANCE_WORKFLOW.md` — character continuity and performance rules.
+
+These are design and production-control documents. Their existence does not imply that their systems or release gates have been implemented or verified.
