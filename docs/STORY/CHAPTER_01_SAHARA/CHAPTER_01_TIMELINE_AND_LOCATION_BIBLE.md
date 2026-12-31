@@ -2,7 +2,7 @@
 ## Canonical Timeline, Location, and Character Continuity Bible
 
 **Revision:** 1.0  
-**Status:** Documentary continuity baseline; exact calendar dates, travel durations, and unconfirmed character details remain intentionally unset.  
+**Status:** Canonical Chapter 1 continuity baseline; exact calendar dates, travel durations, and unconfirmed character details remain intentionally unset.  
 **Authority:** This document governs cross-episode chronology and location continuity. Episode scripts govern scene dialogue and staging. The Continuity Master governs persistent state.
 
 ## 1. Timeline rules
@@ -113,6 +113,6 @@ Before any new scene is accepted, its script must specify:
 - Tasila map scale, road lengths, walking/driving durations, and district boundaries.
 - Exact relative location of the Ashen relay warehouse, Warehouse Nine, and Sandline Depot 4.
 - Full appearance/voice sheets for supporting Chapter 1 characters not yet covered in the Character Bible.
-- Whether the Sahara chapter is a prologue, a separate campaign, or the canonical first chapter of the Vespera Bay game. See docs/CANON_DECISION_REGISTER.md.
+- Exact point at which the Chapter 2–3 story reaches Vespera Bay and the first on-screen appearance of each Vespera Bay character. These must be authored in sequence under docs/CANON_DECISION_REGISTER.md.
 
 No production validation is claimed by this document.
