@@ -1,0 +1,61 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 55: "THE LAST LEVER"
+
+**Runtime:** 28–32 minutes | **Platforms:** Windows PC and Android  
+**Locations:** Conference Center; civic records annex; Harbor public archive desk  
+**Cast:** Rey, Juno, Mara, Elara, Halden, Parisa, Imani, Ward, Adler, Senda, Keth, opposing advisers, Kenji (remote only)  
+**Learning objective:** Understand institutional access, public-record procedures, and how to build a lawful alternative when one party controls a bottleneck.
+
+## Premise
+The opposing movement uses its influence over several institutional archives to delay the limited audit. It does not destroy evidence; it slows access through procedural objections and fragmented custody. Rey and the team map which records are independently held, request review through public channels, and propose a neutral escrow copy with originator consent. The opposing side gains temporary leverage, but the team develops a lawful counterproposal. The episode ends with the four-country research group agreeing to draft enforceable guarantees in Ardabil.
+
+## State contract
+**Reads:** `CH4_MEDIATION`, `CH4_OPPOSING_CONCESSION`, `CH4_PARTNER_PAUSE`, `CH4_AUDIT_GAP`.  
+**Writes:** `CH4_RECORD_ACCESS` = `delayed | partial`; `CH4_BOTTLENECK_MAP` = `complete`; `CH4_ESCROW_PROPOSAL` = `accepted_for_draft | rejected`; `CH4_FOUR_GUARANTEES_DRAFT` = boolean. Preserve prior state.  
+**Downstream:** Episode 56 drafts the four guarantees with Iran, US, Japan, and Germany.
+
+## S01 — "The Delay" (4 min)
+**IMANI:** The records are preserved, but access is delayed by separate review requests.
+**MARA:** That is a real barrier, even if no one destroyed anything.
+**REY:** Map the process. Don't accuse beyond the evidence.
+**Interaction:** Trace custody and identify which records have independent copies.
+
+## S02 — "The Bottleneck" (5 min)
+Elara finds that one custodian controls the release schedule for multiple related files.
+**ELARA:** This is a structural bottleneck.
+**JUNO:** It gives one office too much leverage.
+**Interaction:** Distinguish legal custody from discretionary release authority.
+
+## S03 — "The Lawful Route" (5 min)
+Parisa proposes a neutral escrow copy with originator consent, audit logging, and a review panel.
+**PARISA:** No one loses ownership. No one gains unilateral control.
+**ADLER:** We can verify access without publishing sensitive contents.
+**Interaction:** Assemble escrow safeguards.
+
+## S04 — "The Objection" (5 min)
+Keth argues that escrow could still expose sensitive knowledge.
+**KETH:** A copy is a new risk.
+**SENDA:** Then minimize what is copied and record every access.
+**WARD:** Reciprocal review applies to everyone.
+**Interaction:** Add scope limitation, independent custodian, access log, and sunset review.
+
+## S05 — "Temporary Leverage" (4 min)
+The opposing side wins a delay, but the proposal receives enough support to move into drafting.
+**HALDEN:** We have not removed the bottleneck. We have made a route around it that can be audited.
+**MARA:** That distinction belongs in the public record.
+
+## S06 — "Ardabil" (4 min)
+Parisa invites Ward, Senda, and Adler to a regional dialogue center in Ardabil to draft the four guarantees. Arel's community is invited separately and may decline.
+**REY:** This is the next step. Not a victory speech—a draft.
+**End card:** MOVEMENT IV COMPLETE.
+
+## Continuity
+- Opposing side gains temporary leverage through information access.
+- Team uses lawful requests and independent custody, never unauthorized access.
+- Four-country group moves to draft guarantees.
+- Friendly partner pause remains respected.
+- Kenji remains remote-only.
+
+## Production notes
+Use a document-flow puzzle with transparent access rights. No hacking or bypass mechanics. Narrative design only.
