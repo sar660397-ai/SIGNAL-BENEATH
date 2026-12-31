@@ -4,15 +4,15 @@
 
 **Runtime:** 30–35 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Vespera Bay Conference Center; Ardabil delegation room via live link; independent observer gallery  
-**Cast:** Rey, Mara, Halden, Ward, Mehr, Senda, Adler, other summit leaders, Arel, Vael, Keth, Sirani, Laleh, Parisa, Kenji (remote only)  
+**Cast:** Rey, Mara, Halden, all ten national Presidents—Eleanor Ward, Adrian Vale, Camille Laurent, Markus Adler, Lin Wei, Alexei Morozov, Anika Rao, Haruto Senda, Marina Costa, Darya Mehr—Arel, Vael, Keth, Sirani, Laleh, Parisa, Kenji (remote only)  
 **Learning objective:** Understand treaty clauses, verification, implementation milestones, and the difference between signing principles and accepting monitored obligations.
 
 ## Premise
-The final Accord session convenes with the four positive-aligned countries—Iran, the United States, Japan, and Germany—and peaceful visitor representatives. The four guarantees are placed before the full summit. The opposing delegates raise final objections and negotiate monitored transparency provisions. The agreement is not a declaration of universal trust; it is a binding framework with staged implementation, independent oversight, civilian protections, and remedies for breach. Independent civilizations retain the right to remain outside the agreement.
+The final Accord session convenes with all ten Presidents in attendance or connected by secure live link. The four guarantees are placed before the full summit. Participants raise final objections and negotiate reviewable transparency provisions. The agreement is not a declaration of universal trust; it is a binding framework with staged implementation, independent oversight, civilian protections, and remedies for breach. Each President's position is recorded individually. Visitor civilizations retain the right to remain outside the agreement.
 
 ## State contract
 **Reads:** all `CH4_GUARANTEE_*`, `CH4_WITNESS_NETWORK`, `CH4_FINAL_OBJECTION`, `CH4_OPPOSITION_ENTRY`, `CH4_PUBLIC_MINUTES`.  
-**Writes:** `CH4_ACCORD_STATUS` = `adopted | provisional`; `CH4_SIGNATORIES` = [Iran, United States, Japan, Germany, peaceful visitor representatives]; `CH4_OPPOSITION_MONITORED` = boolean; `CH4_INDEPENDENT_AUTONOMY` = boolean; `CH4_IMPLEMENTATION_PHASE` = `phase_one`; `CH4_REMEDY_MECHANISM` = boolean. Preserve prior state.  
+**Writes:** `CH4_ACCORD_STATUS` = `adopted | provisional`; `CH4_ACCORD_SIGNATORIES` = [ten national Presidents, voluntary visitor signatories]; `CH4_PRESIDENTIAL_POSITIONS` = ten position records; `CH4_PRESIDENTIAL_RESERVATIONS` = list; `CH4_NETWORK_REVIEW_STATUS` = `accepted | pending | declined`; `CH4_INDEPENDENT_AUTONOMY` = boolean; `CH4_IMPLEMENTATION_PHASE` = `phase_one`; `CH4_REMEDY_MECHANISM` = boolean. Preserve prior state.  
 **Downstream:** Episode 60 shows the Accord taking effect and resolves the main conflict.
 
 ## S01 — "The Four Guarantees" (5 min)
@@ -32,7 +32,7 @@ Parisa reads the four guarantees into the record:
 **Interaction:** Add a narrowly defined, reviewable restriction clause.
 
 ## S03 — "The Monitored Commitment" (5 min)
-The opposing delegates accept monitored transparency provisions after the safeguards are specified. They do not join the friendly network; they accept obligations under the Accord.
+The participants accept the monitored transparency provisions after the safeguards are specified. Their decision is recorded as an individual or separately mandated commitment, not as membership in a national bloc.
 **VALE:** We accept the audit and review process.
 **LAURENT:** We reserve our position on the disclosure timetable.
 **MOROZOV:** The reciprocal standard must apply to every signatory.
@@ -46,7 +46,7 @@ Sirani confirms that their civilization will remain outside the agreement while 
 **Interaction:** Confirm the independent-autonomy clause.
 
 ## S05 — "The Signatures" (6 min)
-The four-country coalition and peaceful visitor representatives sign the core commitments. Opposing delegates sign the monitored transparency annex. The public record lists exact mandates, reservations, and implementation milestones.
+All ten Presidents sign the core commitments after their reservations and implementation conditions are entered in the public record. Voluntary visitor signatories sign under their own mandates. Individuals from either concealed network may accept the review framework, but no network signs on behalf of a country.
 **MARA:** This is not the end of disagreement.
 **ELARA:** It is the beginning of obligations that can be checked.
 **Interaction:** Review signatory scope and the public summary.
@@ -58,8 +58,9 @@ The Accord enters Phase One: independent custody, staged disclosure review, civi
 **End card:** EPISODE 59 COMPLETE.
 
 ## Continuity
-- Main Accord is adopted by the four positive-aligned countries and peaceful visitor representatives.
-- Opposing delegates accept monitored transparency provisions, not the friendly secret alignment.
+- Main Accord is adopted by all ten national Presidents, with individual reservations and implementation milestones preserved.
+- Visitor participation remains voluntary and separately mandated.
+- No country is classified as positive or negative, and no secret network is represented as a national bloc.
 - Independent civilization remains autonomous and outside the Accord unless it later chooses otherwise.
 - Reservations remain visible and reviewable.
 - Kenji remains remote-only.
