@@ -63,6 +63,15 @@ If `CH4_ACCORD_STATUS = adopted`, the Accord enters full Phase One: independent 
 **REY:** Then the work begins.
 **End card:** EPISODE 59 COMPLETE.
 
+
+## Playable sequence — Presidential Ratification Ledger (7 min)
+
+**Objective:** Record each President's decision on the same core instrument and preserve every reservation.  
+**Player actions:** Move through the public ratification ledger, match each President's signature or recorded reservation to the correct clause, and verify the ten-country order. Visitor signatories appear in a separate voluntary register.  
+**Choice:** Full ratification or an interim instrument, based on the completeness of all four guarantees and the Presidents' recorded decisions.  
+**Recovery:** An incomplete record remains provisional; the player cannot auto-fill a missing signature or erase a reservation.  
+**Consequence:** The adopted/provisional branch is explicit and carries into Episode 60.
+
 ## Continuity
 - All ten Presidents sign either the fully ratified Accord or the clearly labelled interim instrument; the status is never collapsed into a single outcome.
 - The adopted branch activates all four guarantees. The provisional branch activates the interim protections only and retains unresolved clauses for review.
