@@ -25,7 +25,7 @@ This structure preserves the four-chapter canon already established while giving
 
 ## 2. Core narrative promise
 
-Rey Calder begins as a courier drawn into a local infrastructure mystery. By Episode 60, he has become a trusted but contested witness whose decisions help determine whether humanity responds to first contact through fear and control or through accountable cooperation.
+Rey Calder begins as a courier drawn into a local infrastructure mystery. By Episode 60, he has become a trusted but contested witness whose decisions help secure an accountable peace led by a four-country human coalition—Iran, the United States, Japan, and Germany—working with peaceful extraterrestrial representatives.
 
 The campaign must not reveal the full answer too early. Each major answer should open a more difficult question:
 - What is the Anchor, and why was it placed in human infrastructure?
@@ -52,7 +52,7 @@ The story must give every major faction credible motives, internal disagreement,
 12. The public leaders' summit contains exactly ten participating countries in this fixed order: United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran. Iran is always tenth. Turkey is not a participant.
 13. At the summit, official vehicles and venue details show the correct national flags. Leaders are escorted. Their decision-making dialogue is in English. Arrival, escort, staging, departure, and dialogue are distinct for every leader; do not reuse the same staging beats. Each leader carries a fictional symbolic command case as a diplomatic prop, with no operational weapons or security details.
 14. From Episode 50 onward, two separate secret meetings are established: a friendly-aligned group associated with Iran, the United States, Japan, and Germany, and an opposing-aligned group associated with the United Kingdom, France, China, Russia, India, and Brazil. The corresponding extraterrestrial participants belong to distinct civilizations. Do not reveal every identity, affiliation, or objective at once.
-15. Friendly extraterrestrial groups favor peace, responsible scientific exchange, and global cooperation. Opposing groups favor concealment and control. Both sides achieve gains and suffer setbacks; the positive side ultimately prevails through earned cooperation, not effortless victory.
+15. Friendly extraterrestrial groups favor peace, responsible scientific exchange, and global cooperation. Opposing groups favor concealment and control. Both sides achieve gains and suffer setbacks; the positive side ultimately prevails through earned cooperation, not effortless victory. The final victory is specifically shared by the four positive-aligned countries—Iran, the United States, Japan, and Germany—and peaceful extraterrestrial partners.
 16. Independent extraterrestrial civilizations exist. Not every visitor belongs to either principal movement.
 17. Do not claim that any planned system, scene, cinematic, or feature is implemented or verified until there is evidence.
 
@@ -100,9 +100,9 @@ By the end of Episode 20:
 | 29 | THE BLACK SITE FILE | Military Black Site perimeter and records annex | The team seeks the provenance of a classified file through authorized channels. The site is not infiltrated through a tactical break-in. |
 | 30 | THE PRICE OF SILENCE | Civic hearing chamber | A public hearing tests whether officials can acknowledge uncertainty. The player chooses which verified evidence enters the record. |
 | 31 | THE HARBOR WITNESS | Harbor | A dockworker's account independently corroborates one limited visitor event. The witness is not treated as proof of every larger claim. |
-| 32 | THE OPEN CHANNEL | Downtown broadcast center | A controlled public statement is prepared. Mara, Juno, Halden, and Rey disagree about timing, evidence standards, and the public's right to know. |
-| 33 | THE OTHER ARRIVAL | Swamp Outskirts | A second, independent visitor presence is detected. Its behavior does not match Vael's group, proving that visitors are not a single unified bloc. |
-| 34 | THE SUMMIT INVITATION | Conference Center | The ten-country summit is proposed through diplomatic channels. Each delegation's public position and private concerns are seeded without revealing hidden alignment. |
+| 32 | THE SABALAN ARCHIVE | Ardabil region; Sabalan foothills and a fictional research archive | A documented signal record leads the team to a fictional archive near Sabalan. Local researchers explain the region's volcanic and glacial landscape; the team finds evidence that the Green Engine pattern has a second, older layer. |
+| 33 | SHIRVAN'S ECHO | Shirvan Darreh-Si, near Meshginshahr | The valley's real erosion-carved cliffs and volcanic deposits frame a fictional acoustic anomaly. A second, independent visitor presence is detected; its behavior differs from Vael's group. Local guides and conservation staff lead all movement in the landscape. |
+| 34 | THE FOURTH INVITATION | Ardabil and Vespera Bay, through secure diplomatic dialogue | An Iranian scientific delegation proposes a transparent evidence protocol and receives the summit invitation. The four-country positive alignment is foreshadowed, but not confirmed; no government or population is treated as politically uniform. |
 | 35 | THE CITY LISTENS | Vespera Bay | The first limited disclosure reaches the public. Reactions are diverse: curiosity, skepticism, fear, practical concern, and calls for oversight. The chapter ends with an invitation to the summit. |
 
 ### Chapter 3 required ending state
@@ -143,9 +143,9 @@ By the end of Episode 35:
 | Episode | Title | Primary setting | Story and gameplay purpose |
 |---:|---|---|---|
 | 46 | THE UNLISTED ROOM | Vespera Bay, undisclosed civic venue | Rey discovers evidence that separate private diplomatic channels exist. The identities of participants remain concealed. |
-| 47 | THE FRIENDLY SIGNAL | Remote site linked to the Harbor | A peaceful visitor group offers a limited, verifiable scientific exchange. Its human contacts are not yet fully identified. |
+| 47 | THE FRIENDLY SIGNAL | Sabalan foothills, fictional research lodge | A peaceful visitor group offers a limited, independently verifiable scientific exchange through a civilian research channel. The Iranian contact is identified only as one member of a small, cross-national network; the other human contacts remain partly concealed. |
 | 48 | THE COUNTERSIGNAL | Restricted records annex | An opposing visitor movement attempts to discredit the exchange and reinforce secrecy. Its full membership remains unknown. |
-| 49 | TWO INVITATIONS | Two separate undisclosed venues | The team receives evidence of two competing private meetings. The player chooses which evidence trail to verify first; neither route reveals the complete membership list. |
+| 49 | TWO INVITATIONS | Shirvan Darreh-Si and a separate undisclosed urban venue | The team verifies that two separate meetings are being arranged. A local geological survey in Shirvan provides a neutral evidence handoff; the meeting itself is not staged inside a protected habitat. The player chooses which documentary trail to verify first. |
 | 50 | THE TWO TABLES | Two separate secret meeting venues | The two meetings are established as distinct events. The friendly-aligned human group is associated with Iran, the United States, Japan, and Germany; the opposing-aligned group is associated with the United Kingdom, France, China, Russia, India, and Brazil. Their respective extraterrestrial partners are from distinct civilizations. The story reveals affiliations gradually and does not imply that every citizen or official in a country agrees with the secret alignment. |
 
 ### Movement IV — The Contest for the Future (Episodes 51–55)
@@ -162,13 +162,26 @@ By the end of Episode 35:
 
 | Episode | Title | Primary setting | Story and gameplay purpose |
 |---:|---|---|---|
-| 56 | THE FOUR GUARANTEES | Conference Center | Draft the foundations of the Accord: non-coercion, verifiable exchange, civilian protection, and shared oversight. Each guarantee has a real cost and enforcement question. |
-| 57 | THE WITNESS NETWORK | Harbor, Downtown, Swamp Outskirts | Assemble a diverse witness and verification network. The player must distinguish consent, corroboration, and representativeness. |
+| 56 | THE FOUR GUARANTEES | Ardabil regional dialogue center and remote conference link | Representatives from Iran, the United States, Japan, and Germany jointly draft four guarantees: non-coercion, verifiable exchange, civilian protection, and shared oversight. Friendly visitor delegates endorse the principles but insist on independent review. |
+| 57 | THE WITNESS NETWORK | Vespera Bay, Ardabil, and Shirvan region | Build a consent-based network of scientists, local residents, journalists, and independent observers. Sabalan and Shirvan evidence is independently reviewed; no local community is pressured to endorse the Accord. |
 | 58 | THE FINAL OBJECTION | Conference Center | The opposing movement makes its strongest argument: uncontrolled disclosure could destabilize societies. The friendly side must answer with credible safeguards rather than slogans. |
-| 59 | THE ACCORD SESSION | Conference Center | The final negotiation brings human and visitor representatives together under transparent procedures. The positive side wins through verified commitments and cross-faction cooperation, not force. |
-| 60 | SIGNAL BENEATH | Vespera Bay Harbor and a quiet shoreline | The Accord is signed and its first safeguards begin. Not every mystery is solved; independent civilizations retain their autonomy. Rey receives a final signal suggesting that the universe is larger than the factions already encountered. End on earned hope and a clear opening for a future story, without undoing the campaign's resolution. |
+| 59 | THE ACCORD SESSION | Vespera Bay Conference Center, with the Ardabil delegation connected live | The four positive-aligned countries and peaceful visitor representatives secure the Accord's core commitments. Opposing delegates accept monitored transparency provisions after their strongest objections are answered with enforceable safeguards. |
+| 60 | SIGNAL BENEATH | Vespera Bay; final epilogue in the Sabalan foothills | The Accord takes effect. Iran, the United States, Japan, and Germany publicly confirm the four guarantees alongside peaceful visitor representatives. Their coalition succeeds in securing verifiable scientific cooperation, civilian protections, and independent oversight. The opposing bloc loses its monopoly on secrecy but is not erased; its members must choose how to respond. In the final scene, Rey receives a new signal beyond the known visitor civilizations. The main conflict is resolved, while a distinct next story begins. |
 
-## 7. Summit protocol — mandatory staging standard
+## 7. Iran and Sabalan story-location standard
+
+Iran is a major story setting, not a token diplomatic appearance. The following episodes use the Ardabil–Sabalan region as a recurring narrative anchor:
+- **Episode 32 — THE SABALAN ARCHIVE:** a fictional civilian research archive in the foothills, with the real mountain landscape shown respectfully.
+- **Episode 33 — SHIRVAN'S ECHO:** a field investigation in the real Shirvan Darreh-Si landscape, with local guides and conservation staff controlling access and safety.
+- **Episode 34 — THE FOURTH INVITATION:** an Iranian scientific delegation becomes a credible participant in the evidence process.
+- **Episode 47 — THE FRIENDLY SIGNAL:** a peaceful visitor exchange is hosted through a fictional research lodge in the Sabalan foothills.
+- **Episode 49 — TWO INVITATIONS:** Shirvan is used as a neutral evidence handoff location, not as a secret military installation.
+- **Episodes 56–57:** Ardabil and Shirvan contribute to the four guarantees and independent witness network.
+- **Episode 60:** the epilogue returns to the Sabalan foothills and confirms the coalition's success.
+
+The real geography must be treated accurately: Sabalan's volcanic landforms, high-altitude environment, snow and glacial features, and thermal springs are environmental context, not proof of fictional technology. Shirvan Darreh-Si's erosion-shaped cliffs, volcanic deposits, and wildlife setting are protected from destructive gameplay. Fictional structures are clearly distinguished from real landmarks. No scene requires dangerous climbing or off-trail access.
+
+## 8. Summit protocol — mandatory staging standard
 
 The summit is a recurring cinematic set piece, not a repeated generic procession. The ten participants appear in this order only:
 
