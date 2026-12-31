@@ -259,7 +259,7 @@ Every full episode script must include:
 3. Create Chapter 3 and Chapter 4 continuity/state contracts before writing their full scripts.
 4. Write Episodes 21–35 with the first public disclosure and summit invitation properly earned.
 5. Write Episodes 36–60 in five-episode movements, tracking both secret meetings and the gradual, evidence-based network reveal without national attribution.
-6. Update the character bible, location bible, timeline, state registry, and canon decision register whenever a persistent fact changes.
+6. Update `docs/CHARACTER_BIBLE.md`, `docs/STORY/WORLD_LOCATION_AND_TRAVEL_CONTINUITY_BIBLE.md`, the campaign timeline, `docs/STORY/CAMPAIGN_STATE_REGISTRY.md`, and `docs/CANON_DECISION_REGISTER.md` whenever a persistent fact changes.
 7. Do not run builds, tests, playthroughs, QA, profiling, or store submissions unless separately requested.
 
-**Current status (2027-01-01):** Full narrative design scripts for Episodes 11–60 have been authored in the chapter folders. Episodes 1–10 remain the completed Chapter 1 source material. The scripts are design documents, not proof of playable implementation. No builds, tests, playthroughs, QA, profiling, or store submissions have been run.
+**Current status (2027-01-01):** Full narrative design scripts for Episodes 11–60 are authored in the chapter folders. Episodes 36–60 now include distinct playable investigation or traversal sequences with player objectives, choices, and recovery paths. Episodes 1–10 remain the Chapter 1 source material. The canonical diplomatic standard, campaign state registry, world location/travel bible, and international release/accessibility standard are maintained as companion documents. All scripts and standards remain design documents, not proof of playable implementation. No builds, tests, playthroughs, QA, profiling, or store submissions have been run.
