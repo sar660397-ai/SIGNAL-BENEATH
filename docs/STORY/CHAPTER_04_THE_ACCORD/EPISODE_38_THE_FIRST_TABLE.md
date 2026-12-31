@@ -39,16 +39,16 @@ All dialogue is in English. Each position is a leader's authored view, not a sta
 
 ## Scene S03 — "Rey's Evidence" (5 min)
 **REY:** I can confirm the chain of custody for the archive copy I received. I cannot confirm who created the signal.
-**WARD:** Did anyone alter the copy?
+**PRESIDENT WARD:** Did anyone alter the copy?
 **REY:** Not while it was in my care. The transfer log records each handoff.
-**LAURENT:** That is useful testimony, but it does not answer the origin question.
+**PRESIDENT LAURENT:** That is useful testimony, but it does not answer the origin question.
 **REY:** Correct.
 **Interaction:** Rey answers only questions within his knowledge. Unsupported answers reduce witness credibility but do not block progression.
 
 ## Scene S04 — "A Narrow Agreement" (5 min)
 The leaders agree to a common evidence registry pilot, independent review, civilian-protection principles, and a mechanism to record dissent. They do not agree on the cause of the signal or the status of every visitor claim.
-**ADLER:** We can agree on the audit without agreeing on the interpretation.
-**RAO:** And the public should be able to see where we disagree.
+**PRESIDENT ADLER:** We can agree on the audit without agreeing on the interpretation.
+**PRESIDENT RAO:** And the public should be able to see where we disagree.
 **Interaction:** Build a process agreement with four clauses and a dissent appendix.
 
 ## Scene S05 — "The Private Objection" (4 min)
