@@ -17,8 +17,8 @@ The researchers agree on a narrow goal: preserve evidence, publish methods where
 
 ## Episode state contract
 **Reads:** `CH3_E33_SIRANI_CONTACT`, `CH3_E33_CIVILIZATION_STATUS`, `CH3_E33_INTERPRETATION`; preserve all previous state.
-**Writes:** `CH3_E34_IRAN_PROTOCOL` = `proposed | deferred`; `CH3_E34_FOUR_PARTY_SUPPORT` = integer 0–4; `CH3_E34_INDEPENDENT_REVIEW` = boolean; `CH3_E34_SUMMIT_INVITATION` = `issued | pending`; `CH3_E34_SIRANI_STATUS` = `independent_observer_candidate | no_role`.
-**Downstream:** Episode 35 stages the first limited public disclosure and summit invitation. The four-party protocol remains a proposal pending public safeguards.
+**Writes:** `CH3_E34_ARDABIL_EVIDENCE_PROTOCOL` = `proposed | deferred`; `CH3_E34_RESEARCH_PARTICIPANT_SUPPORT` = integer 0–4; `CH3_E34_INDEPENDENT_REVIEW` = boolean; `CH3_E34_SUMMIT_INVITATION` = `issued | pending`; `CH3_E34_SIRANI_STATUS` = `independent_observer_candidate | no_role`.
+**Downstream:** Episode 35 stages the first limited public disclosure and summit invitation. The shared evidence protocol remains a proposal pending public safeguards.
 
 ## Scene S01 — "The Civilian Table"
 **Location:** Ardabil research institute | **Duration:** 4 min  
@@ -32,9 +32,9 @@ Parisa opens the meeting with a clear distinction between science and diplomacy.
 
 **Interaction:** Review the draft protocol's scope: data provenance, consent, independent replication, and public correction notices.
 
-## Scene S02 — "Four Different Questions"
+## Scene S02 — "Different Research Questions"
 **Location:** Video conference suite | **Duration:** 6 min  
-The US, Japanese, and German researchers join. Each raises a distinct concern.
+Additional independent researchers with experience in different research systems join. Each raises a distinct concern; none is speaking for a national government.
 
 **BROOKS:** Our concern is that evidence released without context can create public harm. We support independent review, but the review must be transparent.
 **SATO:** My concern is reproducibility. If the method cannot be repeated by a second team, we should not call the result confirmed.
@@ -42,7 +42,7 @@ The US, Japanese, and German researchers join. Each raises a distinct concern.
 **PARISA:** Our concern is sovereignty and equal participation. The originating research institution must not lose control of its lawful records.
 **REY:** These are different priorities. The protocol has to hold all of them.
 
-**Interaction:** Match each concern to a safeguard: public explanation, independent replication, chain-of-custody log, and originator consent. No delegation is portrayed as monolithic.
+**Interaction:** Match each concern to a safeguard: public explanation, independent replication, chain-of-custody log, and originator consent. No research team is portrayed as monolithic.
 
 ## Scene S03 — "The Evidence Charter"
 **Location:** Research institute conference room | **Duration:** 5 min  
