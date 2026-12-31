@@ -2,7 +2,7 @@
 ## Chapter 1 State Consumption Contract
 
 **Revision:** 1.0  
-**Status:** Handoff specification only. Chapter 2 scenes have not been authored or implemented.  
+**Status:** Chapter 1-to-Chapter 2 handoff specification. Full narrative design scripts for Episodes 11–20 have been authored; this document remains a design contract, not proof of playable implementation.  
 **Source of truth:** docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_CONTINUITY_MASTER.md.
 
 ## 1. Mandatory opening contract
