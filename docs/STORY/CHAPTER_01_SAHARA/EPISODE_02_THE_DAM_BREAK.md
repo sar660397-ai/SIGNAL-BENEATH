@@ -3,7 +3,7 @@
 ## EPISODE 2: "The Dam Break"
 
 **Version:** 1.4 — Continuity, Engineering Accuracy, and Safety Revision  
-**Platforms:** PC and mobile (iOS, Android)
+**Platforms:** Windows PC and Android
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.
 **Runtime:** 24 to 28 minutes
 **Learning objective (in gameplay):** Explain hydrostatic pressure, seepage, and the role of drainage and foundation monitoring through a simplified model. Qualified dam staff retain control of real infrastructure.
