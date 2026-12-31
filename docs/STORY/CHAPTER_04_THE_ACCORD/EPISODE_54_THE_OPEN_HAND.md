@@ -1,0 +1,60 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 54: "THE OPEN HAND"
+
+**Runtime:** 28–31 minutes | **Platforms:** Windows PC and Android  
+**Locations:** Fictional independent visitor sanctuary; Harbor mediation room; public nature interpretation center  
+**Cast:** Rey, Mara, Elara, Sirani, Vael, Arel, Keth, Juno, Kenji (remote only)  
+**Learning objective:** Understand mediation, neutrality, and the difference between facilitating dialogue and endorsing an outcome.
+
+## Premise
+Sirani convenes a carefully bounded mediation meeting at a fictional independent visitor sanctuary. The sanctuary is not a military site and is not located inside a real protected habitat. Sirani's community refuses to become a voting bloc. Both principal movements are invited to present one concern and one verifiable concession. The friendly side offers independent review of its data methods; the opposing side offers a time-limited audit of one restricted decision. The meeting does not resolve the conflict, but it creates a channel that neither side controls.
+
+## State contract
+**Reads:** `CH4_PARTNER_PAUSE`, `CH4_NONCOERCION_TEST`, `CH4_INDEPENDENT_TESTIMONY`.  
+**Writes:** `CH4_MEDIATION` = `opened | declined`; `CH4_FRIENDLY_CONCESSION` = `method_audit`; `CH4_OPPOSING_CONCESSION` = `limited_decision_audit | none`; `CH4_INDEPENDENT_NEUTRALITY` = boolean. Preserve prior state.  
+**Downstream:** Episode 55 uses the limited audit and remaining institutional leverage.
+
+## S01 — "The Sanctuary Rule" (4 min)
+**SIRANI:** We host the meeting. We do not decide for either side.
+**REY:** Your neutrality is not a resource we can claim.
+**Interaction:** Accept the rules: no recruitment, no coercion, no private recordings, right to withdraw.
+
+## S02 — "One Concern Each" (5 min)
+**AREL:** Our concern is that secrecy will block independent science.
+**KETH:** Our concern is that disclosure can expose communities before safeguards exist.
+**SIRANI:** Both concerns are legitimate. Neither settles the policy.
+**Interaction:** Match each concern to a concrete risk.
+
+## S03 — "One Concession Each" (5 min)
+The friendly group offers a method audit by an independent team. The opposing group offers a time-limited audit of one restricted decision, without revealing personal data.
+**ELARA:** The audit must have a scope and a deadline.
+**KETH:** We can agree to one review, not blanket access.
+**Interaction:** Draft the audit terms.
+
+## S04 — "The Boundary" (4 min)
+**SIRANI:** Our community is not joining either group.
+**VAEL:** Understood.
+**REY:** That boundary remains in every public summary.
+**Interaction:** Confirm no-alignment clause.
+
+## S05 — "A Channel Opens" (5 min)
+The parties agree to a follow-up meeting under the neutral custodian's rules. The friendly partner pause remains in effect; no one treats mediation as automatic consent to resume the exchange.
+**MARA:** We have a channel, not a settlement.
+**Interaction:** Record the limited outcome.
+
+## S06 — "The Last Lever" (4 min)
+A notice arrives that the opposing movement still controls access to several institutional records needed for the audit.
+**JUNO:** They still hold the keys to the paperwork.
+**REY:** Then we need another lawful route to the same facts.
+**End card:** EPISODE 54 COMPLETE.
+
+## Continuity
+- Independent civilization remains neutral and unaffiliated.
+- Mediation creates a channel, not a settlement.
+- Friendly partner pause remains respected.
+- Opposing side offers a limited audit, not full transparency.
+- Kenji remains remote-only.
+
+## Production notes
+The sanctuary is fictional and separate from protected real-world habitats. Dialogue emphasizes consent and neutrality. Narrative design only.
