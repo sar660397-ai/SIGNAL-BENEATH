@@ -5,18 +5,20 @@
 **Platforms:** PC and mobile (iOS, Android)
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.
 **Runtime:** 24 to 28 minutes
-**Learning objective (in gameplay):** Explain hydrostatic pressure and why dams need drainage and foundation control. The player applies this by adjusting the drainage valve correctly.
+**Learning objective (in gameplay):** Explain hydrostatic pressure, seepage, and the role of drainage and foundation monitoring through a simplified model. Qualified dam staff retain control of real infrastructure.
 **Tone:** Rising pressure. Short, urgent lines. A quiet moment of guilt late in the episode.
 
 **Flags read from Episode 1:**
 - `ELARA_TRUST`: changes Elara's tone during the approach to the dam.
-- `VIKTOR_TRUST`: decides whether Viktor covers the team at the spillway.
+- `VIKTOR_TRUST`: changes Viktor's dialogue and willingness to share information; it does not determine whether he uses force.
+- `OBSERVATION_DIRECTION`: adds a north- or east-facing clue to the opening map. It does not block either route.
 
 **Flags defined in this episode:**
 - `TIMER_STOPPED`: set in S03 if the timer is frozen.
 - `GATE_LOCKED`: set in S04 if the gate is secured.
 - `DIAGRAM_CORRECT`: count of correct placements in S05.
-- `TEAM_TOGETHER`: set in S06 if the team stays together.
+- `TEAM_TOGETHER`: true if the team selects the group route; false if Rey and Elara split responsibilities.
+- `CROWD_PANIC`: boolean; true only if the player skips the optional crowd reassurance dialogue in S06; defaults false.
 
 **Kenji's role:** Remote support only. He reads sensor data from the laptop and sends the team routes through the radio. He does not enter the dam, the gallery, or the spillway. This follows the master document.
 
@@ -61,7 +63,7 @@
 
 **Graphics notes:** The dam face uses a tiling concrete texture with a wet-stain overlay. On PC, the reservoir uses screen-space reflections. On mobile, it uses a simpler reflection and a calm surface to avoid shimmer on small screens.
 
-**Gameplay:** Stealth approach across the wadi. A guard patrol follows a fixed route along the crest. The player times movement from one boulder to the next.
+**Gameplay:** The team follows a marked public access route across the wadi while a site supervisor checks credentials at the crest. The sequence is about observation and dialogue, not evading security.
 
 **Controls:**
 - **PC:** WASD to move, Shift to crouch, mouse to look.
@@ -87,7 +89,7 @@
 ---
 
 ### C1-E02-S03: THE SPILLWAY HOUSE
-**Objective:** Stop the bomb timer in the spillway control house.
+**Objective:** Identify and report an unexplained emergency countdown displayed on the spillway monitoring console.
 **Checkpoint:** Autosave before entering the house.
 
 **Environment:** Concrete walls, a rusted steel door, and a window of glass blocks. Old analog gauges show water levels in red. A pipe drips from the ceiling. A metal ladder leads down into the gallery.
@@ -101,20 +103,18 @@
 - The dripping pipe is quiet and suggests an enclosed space.
 - In the last 10 seconds, the tick is louder but stays just under dialogue.
 
-**Gameplay:** Two guards kneel by a box bolted to the wall. The timer reads 00:41:12. The player can act in one of two ways:
-- **Stealth:** Rey signals Elara to flank left. She pulls a cable from the wall. The timer freezes at 00:37:05. Flag: `TIMER_STOPPED = true`.
-- **Combat:** Rey charges. The first guard fires once into the ceiling pipe. Water sprays across the room. The timer keeps running.
+**Gameplay:** The console shows an unexplained countdown associated with an unknown external alert. The player compares three status symbols and identifies the alert as unverified. A qualified site operator follows the facility's established emergency protocol off-screen and confirms the alert is isolated. Set `TIMER_STOPPED=true` only after that confirmation. The player never opens a device, disconnects wiring, handles an explosive, or performs a real-world intervention.
 
-**Accessibility:** The timer shows a number and a bar. The bar also has a pattern, so colorblind players can read it.
+**Accessibility:** The display uses a number, a shape-coded status bar, and a text description. Color is never the only cue.
 
-**Failure state (combat path):** If the timer reaches zero, the gate opens early and the team must escape before the water rises. The scene restarts from the door with one minute less on the timer.
+**Failure state:** If the player needs help, Kenji highlights the matching status symbol. The site operator completes the authorized response; no explosion, injury, or uncontrolled flood occurs.
 
-**ELARA:** *(examining the box)* It's a shaped charge aimed at the gate hinge. If the gate blows open, the reservoir drains in minutes. The lower town takes the flood.
+**ELARA:** The alert was designed to make the gate readings look unstable. We still need the duty engineer to verify the actual gate condition.
 
 ---
 
 ### C1-E02-S04: THE LESSON AT THE GATE
-**Objective:** Lock the spillway gate in place.
+**Objective:** Confirm the spillway gate's safe status with the duty engineer.
 **Checkpoint:** Autosave at the walkway entrance.
 
 **Environment:** A narrow steel walkway above the discharge chamber. Water roars below through a half-open gate. Hydraulic cylinders line the wall. Spray hangs in the air.
@@ -128,22 +128,17 @@
 - During speech, the roar drops by 5 dB.
 - The gate makes a low metallic groan when the hydraulic relay engages.
 
-**KENJI (remote, shouting over the roar, subtitled):** The timer is on a separate network! I can't reach it from the laptop. You'll have to cut it at the gate.
+**KENJI (remote, through the radio):** The alert has stopped repeating. The gate's actual position still needs confirmation from the site operator.
 
-**ELARA:** Then we lock the gate in place.
+**ELARA:** Then we wait for the engineer's status, not a guess from the display.
 
-**Gameplay: Timed repair.** The player reroutes the hydraulic relay in three steps:
-1. Close the valve (quick).
-2. Bypass the pressure line by connecting two terminals (medium).
-3. Pull the manual lock (timed, 20 seconds).
+**Gameplay: Gate-status puzzle.** The player matches three abstract monitoring symbols to their plain-language meanings: gate position, discharge status, and operator confirmation. The duty engineer performs and authorizes any real control action off-screen.
 
-**Controls:**
-- **PC:** Mouse to select, click to connect, key to pull the lock.
-- **Mobile:** Tap to select, drag to connect, hold to pull the lock.
+**Controls:** Keyboard/controller selection on PC; large tap targets on mobile. No hold-to-operate timing is required.
 
-**Failure state:** If the time runs out, the gate partly opens and the water surges. The team restarts the repair from the first step. After two failures, the repair auto-completes with a reduced reward. This avoids a dead end.
+**Failure state:** Incorrect matches return to the diagram with a hint. The gate remains under the operator's control and the story does not create an uncontrolled release.
 
-**Flag:** `GATE_LOCKED = true`.
+**Flag:** Set `GATE_LOCKED=true` only after the duty engineer confirms the gate is secured; otherwise set it false and continue under the authority's monitored response.
 
 ---
 
@@ -167,7 +162,7 @@
 - **Uplift pressure** at the base of the wall.
 - **Drainage gallery** behind the grout curtain.
 
-**SERAPHINE:** Water pushes up from below the wall. Engineers call it uplift. A dam needs a grout curtain and a drainage gallery beneath it, or the pressure finds the weakest line and follows it.
+**SERAPHINE:** Water can move through joints and the foundation and create uplift pressure beneath a dam. Depending on the site's design, engineers may use seepage-control measures such as grout curtains and drainage systems, alongside monitoring. No single feature is universal.
 
 **Accessibility:** The diagram uses labels and arrows. Arrows have different shapes, not only different colors.
 
@@ -175,9 +170,9 @@
 
 **AUDIO:** Seraphine's voice is clear, slightly closer to the microphone than the background. The roar drops by 30 percent during the lesson.
 
-**ELARA:** So the western abutment is being undercut.
+**ELARA:** The readings suggest a seepage concern near the western abutment. We need the duty engineer to compare them with the site's baseline.
 
-**SERAPHINE:** Yes. The concrete has no support beneath it. When the reservoir rises tonight, the wall will fail.
+**SERAPHINE:** A trend is a warning to investigate, not proof that the wall will fail. The engineers must interpret the full record.
 
 **Flag:** `DIAGRAM_CORRECT` (count).
 
@@ -207,7 +202,7 @@
 
 **AUDIO (mix):** A low hum rises from beneath the dam, the same pitch as the earthquake in Episode 1. It is felt through the controller or the phone vibration, and heard at a low level.
 
-**Failure state:** If the player does not decide within 60 seconds, the team defaults to Option B.
+**Failure state:** There is no punitive real-time countdown. If the player pauses, the team holds at the safe assembly point while the site authority maintains its response.
 
 ---
 
@@ -232,11 +227,11 @@
 - **Kenji:** Remote support only. He reads sensors and sends routes by radio. In S04 he shouts over the roar through the radio, not from inside the dam.
 - **Flags read:** `ELARA_TRUST`, `VIKTOR_TRUST`.
 - **Flags set:** `TIMER_STOPPED`, `GATE_LOCKED`, `DIAGRAM_CORRECT`, `CROWD_PANIC`, `TEAM_TOGETHER`.
-- **Open item:** `TIMER_STOPPED` and `CROWD_PANIC` are not yet read by later episodes. They should be connected in the Chapter 1 flag map.
+- **Continuity:** `OBSERVATION_DIRECTION` is read as an optional clue. `CROWD_PANIC` and `TEAM_TOGETHER` are explicitly initialized in S06; later episodes may use them for dialogue only unless a defined consequence is added.
 - **Audio QA:** Test the timer tick in the last 10 seconds on headphones, PC speakers, and a phone speaker. Confirm dialogue stays intelligible over the gate roar.
 - **Performance QA:** Test the spillway gallery on a mid-range phone. Confirm spray caps hold 30 fps.
 - **Accessibility QA:** Test the timer and pressure diagram in grayscale. Test the repair with the extended time setting.
-- **Store QA:** The bomb, the flood, and the gate failure are fictional violence in a game context. Declare them accurately in the IARC and Apple questionnaires.
+- **Store classification:** Describe the dam emergency and tense investigation accurately in each platform questionnaire. This revision removes explosive-device content and player-operated infrastructure controls.
 
 ---
 
