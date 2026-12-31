@@ -3,7 +3,7 @@
 ## EPISODE 10: "Beneath the Dam"
 
 **Version:** 1.2 — Continuity, Engineering Accuracy, and Safety Revision  
-**Platforms:** PC and mobile (iOS, Android)  
+**Platforms:** Windows PC and Android
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 28–32 minutes  
 **Learning objective:** Explain seepage, uplift pressure, grout curtains, and drainage galleries through a simplified dam-foundation model. The player interprets monitoring data and helps the authority coordinate a safe, expert-led restoration of the drainage system.  
