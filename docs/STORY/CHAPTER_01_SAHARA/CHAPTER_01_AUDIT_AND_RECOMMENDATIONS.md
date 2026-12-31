@@ -1,7 +1,7 @@
 # SIGNAL BENEATH — Chapter 1: Sahara
 ## Continuity Audit and Improvement Recommendations
 
-**Audit revision:** 1.0  
+**Audit revision:** 1.1  
 **Coverage:** Episodes 1–10 and the Chapter Continuity Master  
 **Status:** Narrative/document review completed; production validation not performed.
 
