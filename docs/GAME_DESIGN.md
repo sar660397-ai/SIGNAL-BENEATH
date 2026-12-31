@@ -60,3 +60,51 @@ Long-form ambition: 60 authored missions, 15 per chapter. This is a target, not 
 - Vael is one extraterrestrial individual with one canonical original face and anatomy. Human appearances are disguises used to blend into public crowds, not separate alien identities.
 - Vael's reveal is a controlled, uncanny visual transformation without graphic body-horror treatment. The canonical alien face remains consistent across every reveal.
 - All character concepts remain original and must not copy a real person's likeness or an existing franchise design.
+
+
+---
+
+## Advanced gameplay systems — design targets
+
+These systems define the intended quality direction. They are not claims that the systems are currently implemented.
+
+### Living World
+- NPCs have authored routines, meaningful locations, and a small set of context-sensitive reactions.
+- Major story events change selected crowd behavior, public messaging, access states, and environmental staging.
+- Population density is tuned by district and platform; believable behavior takes priority over raw NPC count.
+
+### Consequence and memory
+- Important characters remember selected player choices and evidence disclosures.
+- Consequences can affect relationships, access, dialogue, mission availability, and public perception.
+- Separate character trust, faction standing, evidence confidence, and objective world facts.
+- Preserve uncertainty: a rumor or hypothesis must never silently become confirmed truth.
+
+### Investigation and evidence
+- Add a persistent evidence journal with source attribution, confidence, linked people/places, and unresolved hypotheses.
+- The player can connect evidence and form interpretations; the game distinguishes player theory from confirmed fact.
+- Chapter transitions preserve the evidence archive and the provenance of discoveries.
+
+### Dynamic world presentation
+- Day/night, weather, ambience, crowd activity, signage, and public broadcasts respond to authored world states.
+- Dynamic systems must support authored narrative beats and must not make required story information missable.
+- Weather and world simulation are scoped to narrative value and platform budgets, not added as expensive decoration.
+
+### Faction relationships
+- Human and extraterrestrial groups have separate goals, relationships, and knowledge.
+- Hidden membership and allegiance are revealed gradually through evidence and authored scenes.
+- A character's silence, absence, or low trust does not prove hostility or guilt.
+
+### Mission quality standard
+Every major mission should contain:
+1. A clear player-facing objective and narrative reason.
+2. At least one meaningful investigation or environmental interaction.
+3. A readable choice or player-authored approach where appropriate.
+4. A consequence with an explicit state write, or a deliberate explanation that the choice is cosmetic.
+5. A recovery path for missed optional content.
+6. A short debrief/codex entry where the mission teaches a real-world concept.
+
+### Scope discipline
+- No multiplayer, live-service economy, or always-online dependency is in the current scope.
+- The long-form 60-mission ambition remains a target, not a committed production count.
+- The first quality milestone remains the Harbor vertical slice. Do not expand the whole city before the slice demonstrates the intended quality bar.
+- The relationship between Chapter 1: Sahara and the Vespera Bay campaign is unresolved and is tracked in docs/CANON_DECISION_REGISTER.md. Do not merge their story continuity until that decision is made.
