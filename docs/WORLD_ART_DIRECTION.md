@@ -155,3 +155,15 @@ The first Harbor slice must include:
 - Breakwater or waterline vista as a distant orientation landmark.
 
 The slice should feel authored and dense without pretending the whole city is already built.
+
+
+## 11. Cross-region location continuity
+
+The Vespera Bay art direction is only one part of the campaign's global visual identity. Use `docs/STORY/WORLD_LOCATION_AND_TRAVEL_CONTINUITY_BIBLE.md` for the canonical distinction between real and fictional places, travel transitions, and regional environmental standards.
+
+- Do not reuse Vespera Bay's coastal palette and architecture as a generic template for Tasila, Nazca, the Amazon/Ucayali, Lima, Ardabil, Sabalan, or Shirvan.
+- Real Iranian landscapes and natural formations must be recognizable and treated as real places; fictional research devices and facilities must be visibly distinct from real protected or culturally sensitive features.
+- The Nazca puquios are real human engineering. The fictional signal is a separate narrative layer and must not be depicted as the source of the historic system.
+- The Amazon lost city, seed archive, and Ucayali research station are fictional. Do not map them onto real Indigenous settlements or protected archaeological locations.
+- Every region needs its own architecture, materials, vegetation, soundscape, weather, signage, and local consultation notes. Avoid generic cultural shorthand.
+- Keep national flags limited to official diplomatic protocol. They must not be used as visual markers for the concealed human networks.
