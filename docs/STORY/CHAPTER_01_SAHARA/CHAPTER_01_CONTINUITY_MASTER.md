@@ -295,14 +295,14 @@ The Chapter 2 opening must read the following states where relevant and must not
 - `NADIR_TESTIFIES`
 - `CONTAINMENT_CHOICE`
 - `BUYER_NAMED`
-- `CONSENT_RECORDS_FOUND)
+- `CONSENT_RECORDS_FOUND`
 
 ### Infrastructure and public-service state
 - `PUMP_2_REPAIRED`
 - `WATER_PRICING`
 - `FEED_SOURCE`
-- `GALLERY_DRAIN_RESTORED)
-- `PRESSURE_TEST_KNOWN)
+- `GALLERY_DRAIN_RESTORED`
+- `PRESSURE_TEST_KNOWN`
 
 ### Character and route state
 - `VIKTOR_LEADS`
@@ -310,8 +310,8 @@ The Chapter 2 opening must read the following states where relevant and must not
 - `VIKTOR_TRUST`
 - `ELARA_TRUST`
 - `HAMID_HELPED`
-- `DMITRI_MEMORY)
-- `DRIVER_CHOICE)
+- `DMITRI_MEMORY`
+- `DRIVER_CHOICE`
 - `SECOND_MOTOR_KNOWN`
 - `TRACKER_PLANTED)
 
@@ -341,6 +341,6 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 3. Keep the current E07 definition of `CONTRACTOR_ESCAPED` consistent if Scene 2 is revised.
 4. Preserve the distinction between `BRANNOCK_ESCAPED` and `BRANNOCK_CAPTURED` in every future episode.
 5. Keep the educational interfaces conceptual and non-operational; technical work remains with qualified personnel.
-6. Before writing Chapter 2, create a Chapter 2 state-consumption table and map every Chapter 1 ending state to its first use.
+6. The Chapter 2 state-consumption table now exists at `../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`; update it whenever a Chapter 1 state or Chapter 2 consumer changes.\n7. The canonical timeline/location bible now exists at `CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md`. Exact dates, map scale, and travel durations remain intentionally TBD.\n8. Resolve the Sahara/Tasila versus Vespera Bay campaign relationship in `docs/CANON_DECISION_REGISTER.md` before writing a scenario that crosses the two story packages.
 
 **Change control:** Update this document whenever an episode's persistent flags, character availability, or ending consequences change. Never alter an established flag's type or meaning without updating every producer and consumer.
