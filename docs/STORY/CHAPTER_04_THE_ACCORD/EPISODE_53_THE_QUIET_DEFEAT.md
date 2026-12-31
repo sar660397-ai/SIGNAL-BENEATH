@@ -50,6 +50,15 @@ Sirani offers to mediate a conversation between the two principal movements, pro
 **REY:** We accept the offer on those terms.
 **End card:** EPISODE 53 COMPLETE.
 
+
+## Playable sequence — Respect the Pause (5–6 min)
+
+**Objective:** Respond to a partner's pause without pressuring them to return.  
+**Player actions:** Meet the authorized contact through a consented channel, review the transfer status, and choose which independent records can continue the investigation while the partner is absent.  
+**Choice:** Keep the partner's identity private, publish only the limited reason they authorized, or withhold the explanation entirely.  
+**Recovery:** If the player requests more than the consent permits, the contact declines and the record defaults to private.  
+**Consequence:** The partner pause remains active. The story progresses through independent evidence rather than coercion.
+
 ## Continuity
 - Open-Exchange Network experiences a meaningful setback and loses a planned data transfer.
 - Arel's community may return only by its own choice.
