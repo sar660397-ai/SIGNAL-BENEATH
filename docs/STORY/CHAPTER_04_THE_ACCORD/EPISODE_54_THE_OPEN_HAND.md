@@ -49,6 +49,15 @@ A notice arrives that the Controlled-Disclosure Network still controls access to
 **REY:** Then we need another lawful route to the same facts.
 **End card:** EPISODE 54 COMPLETE.
 
+
+## Playable sequence — Neutral Mediation (6 min)
+
+**Objective:** Give each network one concern and one verifiable concession under neutral rules.  
+**Player actions:** Set the speaking order, select a non-leading question for each participant, and place the proposed concession beside the evidence needed to verify it.  
+**Choice:** Open mediation, defer it, or stop when a participant withdraws consent.  
+**Recovery:** A withdrawn participant is not penalized; the mediator records the limit and continues only with consenting parties.  
+**Consequence:** The mediation state records whether the channel opened and which limited concessions were offered. Sirani's independent status is preserved.
+
 ## Continuity
 - Independent civilization remains neutral and unaffiliated.
 - Mediation creates a channel, not a settlement.
