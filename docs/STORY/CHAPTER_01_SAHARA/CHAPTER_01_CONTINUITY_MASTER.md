@@ -81,14 +81,14 @@ All flags must use the exact spelling and value types shown here. Boolean flags 
 
 | Flag | Type / values | Meaning and downstream use |
 |---|---|---|
-| `TIMER_STOPPED` | Boolean | Whether the timer was frozen in the spillway scene. E03 uses false only to make Elara tired and cautious; it must not imply an unestablished injury. |
+| `TIMER_STOPPED` | Boolean | True when the unexplained alert is confirmed isolated by the site operator; false means the operator's monitored response remains active. E03 uses false only to make Elara tired and cautious, not injured. |
 | `GATE_LOCKED` | Boolean | Whether the spillway gate was secured. |
 | `DIAGRAM_CORRECT` | Integer count | Correct placements in the hydrostatic-pressure learning sequence. |
 | `CROWD_PANIC` | Boolean | True only if optional crowd reassurance dialogue is skipped in E02; otherwise false. It does not cause injury or remove evacuation support. |
 | `TEAM_TOGETHER` | Boolean | True if the team stays together during the decision sequence; false on the split-responsibility route. |
 | `ELARA_TRUST`, `VIKTOR_TRUST` | Numeric scores, read only | Carried forward from E01. |
 
-**E02 handoff:** E03 explicitly reads `TIMER_STOPPED`. E02 currently lists `CROWD_PANIC` without a confirmed downstream consumer; preserve it, but do not invent a consequence.
+**E02 handoff:** E03 explicitly reads `TIMER_STOPPED`. `CROWD_PANIC` and `TEAM_TOGETHER` are preserved as episode states; no additional downstream consequence is currently assigned.
 
 ### Episode 3 — Brother's Shadow
 
@@ -101,6 +101,8 @@ All flags must use the exact spelling and value types shown here. Boolean flags 
 | `VIKTOR_LEADS` | Boolean | Viktor stays with the team and can lead later operations. |
 | `VIKTOR_SOLO` | Boolean | Viktor leaves independently to pursue Dmitri's lead and is absent from field operations. |
 | `DEPOT_KNOWN` | Boolean | True once the team identifies the abandoned railway depot as relevant. |
+| `LOCO_MARKED` | Boolean | True when the three-line mark on locomotive No. 7 is documented. |
+| `STEAM_LESSON_DONE` | Boolean | True when the locomotive learning sequence is completed. |
 | `ELARA_TRUST`, `VIKTOR_TRUST`, `TIMER_STOPPED` | Existing values, read only | Preserve numeric relationship scores and the E02 alert-resolution flag. |
 
 **Mutual exclusion:** Exactly one of `YARD_FIGHT` / `YARD_TALK` may be true when a route is selected. Exactly one of `VIKTOR_LEADS` / `VIKTOR_SOLO` may be true when Viktor's route is selected. If a choice has not yet been made, both may remain false; never set both true.
@@ -171,7 +173,6 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 | `SANDLINE_LINK` | Enum: `confirmed`, `unconfirmed` | Confirmed only with documented visible mark or independent corroboration. E08 reads it. |
 | `NADIR_TESTIFIES` | Boolean | True only after Nadir is safe, able, and agrees to provide a formal statement. E09/E10 read it. |
 | `FEED_SOURCE` | Enum: `town`, `split`, `lockdown` | Power-distribution outcome. E08 and Chapter 2 read it. |
-| `ROW_14_SABOTAGED` | Boolean | Retained if confirmed in the relevant E07 scene; data comparison alone does not set it if that scene was not completed. |
 | `CONTRACTOR_ESCAPED` | Boolean | True in all current E07 routes because the contractors leave before formal identification; evidence quality varies by route. E08 uses it as a logistics warning. |
 | `ROW_14_SABOTAGED` | Boolean | True only when the documented evidence confirms deliberate removal of Row 14 from service. |
 | `PHOTON_LESSON_DONE` | Boolean | True when the photovoltaic learning sequence is completed. |
@@ -213,9 +214,9 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 2. If `BRANNOCK_CAPTURED=false` and `BRANNOCK_ESCAPED=true`, he may appear only if the E09 route places him at the relevant location.
 3. If `BRANNOCK_ESCAPED=false`, do not assume he is present. Use records/intermediary evidence unless the source explicitly establishes another location.
 4. `BRANNOCK_CAPTURED=false` does not itself mean `BRANNOCK_ESCAPED=true).
-5. If Brannock is absent in E09, set `BRANNOCK_CAPTURED=false); do not fabricate a capture.
+5. If Brannock is absent in E09, preserve the incoming custody value. Set `BRANNOCK_CAPTURED=false` only if the story establishes that he is not in custody.
 
-**Other E09 rules:** `SECOND_MOTOR_KNOWN) and `TRACKER_PLANTED) default false unless their exact branches occur. A failed pursuit does not create either flag. The company water contract remains subject to authority approval and conflict-of-interest review.
+**Other E09 rules:** `SECOND_MOTOR_KNOWN` and `TRACKER_PLANTED` default false unless their exact branches occur. A failed pursuit does not create either flag. The company water contract remains subject to authority approval and conflict-of-interest review.
 
 ### Episode 10 — Beneath the Dam
 
@@ -226,10 +227,9 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 | `DMITRI_RESCUED` | Boolean: always true | Dmitri is found and transferred to the rescue team in every E10 branch. |
 | `DMITRI_INJURED` | Boolean: always false | E10 v1.1 explicitly sets false on every ending branch; the Anchor outcome does not retroactively injure him. |
 | `ANCHOR_STATE` | Enum: `shutdown`, `controlled`, `seraphine_path` | Exactly one final Anchor decision. |
-| `DMITRI_INJURED` | Boolean | Explicitly false on every E10 v1.1 ending branch. |
 | `CHAPTER_1_OUTCOME` | Enum: `stable`, `partial`, `flooded` | Exactly one final chapter outcome, determined by Anchor choice and gallery status. |
 
-**E10 input flags:** `PRESSURE_TEST_KNOWN`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, `VIKTOR_LEADS`, `VIKTOR_SOLO`, `NADIR_TESTIFIES`, `PUMP_2_REPAIRED`, `DRIVER_CHOICE`, `BRANNOCK_CAPTURED`, `BRANNOCK_ESCAPED), and `ELARA_TRUST).
+**E10 input flags:** `PRESSURE_TEST_KNOWN`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, `VIKTOR_LEADS`, `VIKTOR_SOLO`, `NADIR_TESTIFIES`, `PUMP_2_REPAIRED`, `DRIVER_CHOICE`, `BRANNOCK_CAPTURED`, `BRANNOCK_ESCAPED`, and `ELARA_TRUST`.
 
 **Outcome matrix:**
 
@@ -243,9 +243,9 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 | `seraphine_path` | false trust or gallery not restored | `partial` | Transfer is declined or constrained; Anchor remains under monitored containment. |
 
 **Final invariants:**
-- Dmitri is rescued and transferred before the final choice; `DMITRI_RESCUED=true) and `DMITRI_INJURED=false).
-- `ANCHOR_STATE) receives exactly one valid enum value.
-- `CHAPTER_1_OUTCOME) receives exactly one valid enum value.
+- Dmitri is rescued and transferred before the final choice; `DMITRI_RESCUED=true` and `DMITRI_INJURED=false`.
+- `ANCHOR_STATE` receives exactly one valid enum value.
+- `CHAPTER_1_OUTCOME` receives exactly one valid enum value.
 - Nadir's testimony strengthens the investigation but never controls evacuation rights or public safety warnings.
 - A captured Brannock cannot appear in the chamber.
 - The duty engineer and qualified dam team retain responsibility for technical decisions and physical restoration.
@@ -336,12 +336,11 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 
 ## 7. Open continuity tasks (do not silently resolve)
 
-1. Reconcile any downstream episode references to E05's canonical `NETWORK_ACTION`, `ROUTE`, `WELL_MARK_FOUND`, and Brannock-state definitions.
-2. Confirm the exact identifier of E01's north/east observation flag.
-3. Confirm the precise setting point and meaning of `DEPOT_KNOWN` in E03.
-4. Keep the current E07 definition of `CONTRACTOR_ESCAPED` consistent if Scene 2 is revised.
-5. Preserve the distinction between `BRANNOCK_ESCAPED` and `BRANNOCK_CAPTURED` in every future episode.
-6. Keep the educational interfaces conceptual and non-operational; technical work remains with qualified personnel.
-7. Before writing Chapter 2, create a Chapter 2 state-consumption table and map every Chapter 1 ending state to its first use.
+1. Maintain E05's `NETWORK_ACTION`, `ROUTE`, `WELL_MARK_FOUND`, and Brannock custody/escape definitions in all downstream revisions.
+2. Preserve the confirmed E01 `OBSERVATION_DIRECTION` and E03 `DEPOT_KNOWN` setting points; do not rename these flags.
+3. Keep the current E07 definition of `CONTRACTOR_ESCAPED` consistent if Scene 2 is revised.
+4. Preserve the distinction between `BRANNOCK_ESCAPED` and `BRANNOCK_CAPTURED` in every future episode.
+5. Keep the educational interfaces conceptual and non-operational; technical work remains with qualified personnel.
+6. Before writing Chapter 2, create a Chapter 2 state-consumption table and map every Chapter 1 ending state to its first use.
 
 **Change control:** Update this document whenever an episode's persistent flags, character availability, or ending consequences change. Never alter an established flag's type or meaning without updating every producer and consumer.
