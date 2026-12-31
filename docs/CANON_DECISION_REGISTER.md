@@ -1,49 +1,50 @@
 # SIGNAL BENEATH — Canon Decision Register
 
-**Revision:** 1.0  
-**Purpose:** Record cross-document contradictions that require a deliberate story-owner decision. Do not silently rewrite one established story branch to fit another.
+**Revision:** 2.0  
+**Status:** Canon decision recorded. The ten-episode Sahara story is the official Chapter 1 of the main campaign.
 
-## 1. Blocking canon question: Sahara and Vespera Bay
+## 1. Final canon decision: Option B — Sahara is the official Chapter 1
 
-### Evidence in current project documents
+The project owner selected the structure that preserves the completed ten-episode story and aligns all future chapters with its established handoff.
 
-- The root Game Design baseline defines a four-chapter campaign set in the coastal city of Vespera Bay:
-  1. The Leak
-  2. The Disclosure
-  3. Street Diplomacy
-  4. The Accord
-- The same baseline identifies Rey Calder, Vael, Director Halden, Mara Voss, and Juno Pike as the central cast.
-- The production roadmap and First Vertical Slice are built around the Harbor in Vespera Bay.
-- The completed ten-episode story folder is titled Chapter 1: Sahara, is set in Tasila, and ends by naming Chapter 2: The Green Engine.
-- The Sahara continuity master carries a different supporting cast and its own persistent state, including Elara, Viktor, Dmitri, Kenji, Brannock, Seraphine, Thalen, and Malachar.
+### Canonical campaign structure
 
-These documents do not currently establish whether Tasila/Sahara and Vespera Bay belong to one continuous geography, separate campaigns, or a prologue-to-main-campaign structure.
+1. **Chapter 1 — SAHARA (Tasila):** the completed ten-episode arc. It establishes the three-line symbol, the Anchor, the Ashen network, the infrastructure pattern, the rescue of Dmitri, and the unresolved extraterrestrial mystery.
+2. **Chapter 2 — THE GREEN ENGINE:** direct continuation of the Chapter 1 ending. It must consume the Chapter 1 state contract, carry forward the Anchor and Ashen consequences, and expand the energy/infrastructure mystery. It may begin in or around Tasila and widen toward the global disclosure plot; no location jump is assumed until authored.
+3. **Chapter 3 — STREET DIPLOMACY:** the story expands into public-facing human/visitor relations, competing factions, media pressure, and diplomatic conflict. Vespera Bay is retained as a major coastal setting for this phase.
+4. **Chapter 4 — THE ACCORD:** the campaign's major diplomatic and ethical reckoning, bringing the established mysteries and faction conflicts to a consequential resolution.
 
-### Non-destructive temporary rule
+### What happens to the earlier Vespera Bay outline
 
-Until the story owner decides:
-- Keep the Sahara episode scripts and the Vespera Bay game-design baseline intact as separate authored story packages.
-- Do not merge their locations, factions, cast lists, chapter numbers, or persistent flags.
-- Do not write a new episode that assumes the two story packages are already connected.
-- Technical systems may be designed to support both packages, but no cross-package story relationship is implied.
+The former four-chapter outline — **The Leak**, **The Disclosure**, **Street Diplomacy**, and **The Accord** — is superseded as a chapter-numbering structure. Its useful story concepts are retained and redistributed:
+- The leak and public-disclosure beats become a developing story arc across Chapter 2 and the transition into Chapter 3. They must not erase or contradict the secret events already established in Sahara.
+- The conflict over who controls information becomes a recurring pressure throughout Chapters 2 and 3.
+- Street Diplomacy remains Chapter 3.
+- The Accord remains Chapter 4.
 
-### Decision required before the next scenario is drafted
+The Harbor, Downtown, Swamp Outskirts, Military Black Site, and Conference Center remain canonical Vespera Bay locations. They are not deleted, but their first appearance and mission placement must be defined in the relevant later chapter documents.
 
-Choose one canonical relationship:
+### Character and continuity integration
 
-- **Option A — Sahara is the prologue:** Chapter 1: Sahara occurs before the four Vespera Bay chapters. The existing four-chapter arc becomes the main campaign after the prologue. This requires renumbering/reframing the existing chapter headings and defining how Rey moves from Tasila to Vespera Bay.
-- **Option B — Sahara replaces the earlier Chapter 1 plan:** The four-chapter Vespera Bay outline is superseded and must be rewritten around the Sahara/Tasila continuity. Vespera Bay may become a later destination only if explicitly authored.
-- **Option C — Separate campaigns under one franchise:** Sahara and Vespera Bay are distinct campaigns within SIGNAL BENEATH. They must have separate chronology, state namespaces, and story indexes until a deliberate crossover is written.
+- Rey Calder remains the central protagonist across the campaign.
+- The Chapter 1 supporting cast — including Elara, Viktor, Dmitri, Kenji, Brannock, Hamid, Reinhardt, Nadir, Seraphine, Thalen, and Malachar — remains part of the campaign canon.
+- Vael, Juno Pike, Mara Voss, and Director Halden remain canonical characters. Their first on-screen appearances and knowledge of the Sahara events must be explicitly authored; do not assume they already know everything.
+- Kenji Ashford remains remote-only as established in Chapter 1.
+- Chapter 2 must use the Chapter 2 State Consumption Contract and must not reset Chapter 1 ending states.
+- Do not force all established characters into every chapter. Use purposeful entrances, independent objectives, and justified travel.
 
-**Recommended for minimum disruption:** Option A only if the intended protagonist and chronology genuinely connect the two settings. Otherwise Option C is safer. No option is applied automatically.
+### Non-negotiable continuity rules
+
+- The Anchor remains unresolved at the end of Chapter 1. Chapter 2 may reveal more, but must not casually explain the entire extraterrestrial mystery.
+- The dam remains standing in all Chapter 1 outcomes. A flooded outcome means lower service areas flooded under controlled evacuation, not total dam collapse.
+- Dmitri is rescued and uninjured at the Chapter 1 close.
+- Brannock's custody and escape states remain distinct.
+- The public disclosure must emerge from evidence and events. Do not retcon the earlier Sahara events into a fully public first-contact event that every character already knows about.
+- The hidden summit and the two extraterrestrial-aligned movements retain their gradual-reveal rules. No faction identity or membership should be exposed prematurely.
 
 ## 2. Platform scope reconciliation
 
-The project descriptor, README, Game Design, Technical Architecture, and Production Roadmap consistently name Windows PC and Android as current target platforms. Some Chapter 1 episode headers additionally list iOS. The canonical current target is therefore:
-- Windows PC
-- Android
-
-iOS is not part of the current project target and must not be promised in episode headers, store plans, or production estimates unless the project owner later approves a separate platform scope and engineering review.
+The canonical current target platforms are Windows PC and Android. iOS is not part of the current project target unless separately approved and technically reviewed.
 
 ## 3. Production-status rule
 
@@ -54,10 +55,4 @@ iOS is not part of the current project target and must not be promised in episod
 
 ## 4. Change control
 
-Any decision that changes campaign relationship, protagonist, chapter numbering, location geography, character identity, or persistent-state meaning must update:
-1. Game Design baseline.
-2. Relevant story scripts.
-3. Character Bible and location bible.
-4. Continuity Master and state-consumption contract.
-5. Production Roadmap and README links.
-6. Save migration notes if a persistent state changes.
+Any decision that changes campaign relationship, protagonist, chapter numbering, location geography, character identity, or persistent-state meaning must update the Game Design baseline, relevant story scripts, Character Bible and location bible, Continuity Master and state-consumption contract, Production Roadmap and README links, and save migration notes if a persistent state changes.
