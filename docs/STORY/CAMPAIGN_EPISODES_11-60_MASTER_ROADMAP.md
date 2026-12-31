@@ -48,7 +48,7 @@ The story must give every major faction credible motives, internal disagreement,
 8. Educational sequences teach concepts through safe simulations, diagrams, observation, and evidence interpretation. They never instruct players to operate dangerous real-world equipment.
 9. The first private meeting with Vael occurs in Episode 20. It is not a public confirmation of extraterrestrial life.
 10. Vespera Bay's canonical locations remain: Harbor, Downtown, Swamp Outskirts, Military Black Site, and Conference Center. Their use must follow the authored travel timeline.
-11. The identities, membership, and objectives of the hidden human and extraterrestrial factions are revealed gradually.
+11. The identities, membership, and objectives of the hidden human and extraterrestrial networks are revealed gradually, without assigning any network to a country or population.
 12. The public leaders' summit contains exactly ten participating countries in this fixed order: United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran. Iran is always tenth. Turkey is not a participant.
 13. Every official national seat in every summit or state-to-state decision session is occupied by that country's President. Advisers, diplomats, researchers, and clerks may support but cannot replace a President or make national commitments. If a President cannot attend in person, the President joins by secure live link; otherwise the seat remains vacant.
 14. Official vehicles and venue details show the correct national flags. Presidents are escorted. Their decision-making dialogue is in English, with public interpretation. Arrival, escort, staging, departure, and dialogue are distinct for every President. Each President carries a fictional symbolic command case as a diplomatic prop, with no operational weapons or security details.
@@ -115,7 +115,7 @@ By the end of Episode 35:
 - The existence of more than one visitor community is supported by evidence.
 - Vael is not presented as the spokesperson for all extraterrestrial life.
 - The ten-country summit has a credible diplomatic rationale.
-- The human factions remain concealed; national governments are not reduced to single moral positions.
+- The human networks remain concealed; national governments are not reduced to single moral positions or assigned to either network.
 
 ## 6. Chapter 4 — THE ACCORD (Episodes 36–60)
 
@@ -155,11 +155,11 @@ By the end of Episode 35:
 
 | Episode | Title | Primary setting | Story and gameplay purpose |
 |---:|---|---|---|
-| 51 | THE TERMS THEY HID | Parallel meeting locations | The team compares the two groups' stated goals. Friendly aims include peace, responsible knowledge-sharing, and cooperation; opposing aims center on concealment and control. Both contain internal disagreement. |
+| 51 | THE TERMS THEY HID | Parallel meeting locations | The team compares the Open-Exchange Network's consent and oversight proposals with the Controlled-Disclosure Network's staged-access proposals. Both contain internal disagreement and defensible concerns; neither is linked to a country. |
 | 52 | THE PRICE OF PROOF | Downtown evidence center | A scientific claim must survive independent review. The player protects chain of custody and prevents political convenience from replacing evidence. |
-| 53 | THE QUIET DEFEAT | Harbor | The friendly side suffers a meaningful setback: a partner withdraws, a claim fails verification, or a promised exchange is delayed. The setback is consequential but not catastrophic. |
+| 53 | THE QUIET DEFEAT | Harbor | The Open-Exchange Network suffers a meaningful setback: a visitor partner pauses participation, a claim fails verification, or a promised exchange is delayed. The setback is consequential but not catastrophic. |
 | 54 | THE OPEN HAND | Independent visitor sanctuary | An independent civilization offers a route toward mediation, but refuses to become a tool of either principal movement. |
-| 55 | THE LAST LEVER | Conference Center and civic records | The opposing side gains temporary leverage through control of information and institutional access. Rey and the team build a lawful, evidence-based counterproposal. |
+| 55 | THE LAST LEVER | Conference Center and civic records | The Controlled-Disclosure Network gains temporary leverage through control of information and institutional access. Rey and the team build a lawful, evidence-based counterproposal. |
 
 ### Movement V — The Accord (Episodes 56–60)
 
@@ -167,7 +167,7 @@ By the end of Episode 35:
 |---:|---|---|---|
 | 56 | THE FOUR GUARANTEES | Ardabil regional dialogue center and remote conference link | All ten Presidents join a cross-disciplinary drafting session with independent researchers and voluntary visitor observers. They shape four guarantees: non-coercion, verifiable exchange, civilian protection, and shared oversight. Each President records an individual position and any reservation. |
 | 57 | THE WITNESS NETWORK | Vespera Bay, Ardabil, and Shirvan region | Build a consent-based network of scientists, local residents, journalists, and independent observers. Sabalan and Shirvan evidence is independently reviewed; no local community is pressured to endorse the Accord. |
-| 58 | THE FINAL OBJECTION | Conference Center | The opposing movement makes its strongest argument: uncontrolled disclosure could destabilize societies. The friendly side must answer with credible safeguards rather than slogans. |
+| 58 | THE FINAL OBJECTION | Conference Center | The Controlled-Disclosure Network makes its strongest argument: uncontrolled disclosure could destabilize societies. The Open-Exchange Network must answer with credible safeguards rather than slogans. |
 | 59 | THE ACCORD SESSION | Vespera Bay Conference Center, with the Ardabil research center connected live | All ten Presidents consider and sign the core Accord after their reservations are recorded and the safeguards become enforceable. Visitor communities choose separately whether to sign, observe, or remain independent. |
 | 60 | SIGNAL BENEATH | Vespera Bay; final epilogue in the Sabalan foothills | The Accord takes effect after all ten Presidents confirm the four guarantees, with individual reservations and review dates preserved. Visitor communities participate only under their own mandates. The two concealed networks lose their ability to control the process outside independent review, but their members are not erased or assigned to countries. Rey receives a new signal beyond the known visitor civilizations. The main conflict is resolved, while a distinct next story begins. |
 
@@ -258,7 +258,7 @@ Every full episode script must include:
 2. Complete full scripts for Episodes 11–20, one episode at a time, preserving the approved chapter roadmap.
 3. Create Chapter 3 and Chapter 4 continuity/state contracts before writing their full scripts.
 4. Write Episodes 21–35 with the first public disclosure and summit invitation properly earned.
-5. Write Episodes 36–60 in five-episode movements, tracking both secret meetings and the gradual faction reveal.
+5. Write Episodes 36–60 in five-episode movements, tracking both secret meetings and the gradual, evidence-based network reveal without national attribution.
 6. Update the character bible, location bible, timeline, state registry, and canon decision register whenever a persistent fact changes.
 7. Do not run builds, tests, playthroughs, QA, profiling, or store submissions unless separately requested.
 
