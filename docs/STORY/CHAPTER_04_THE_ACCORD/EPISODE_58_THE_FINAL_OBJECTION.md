@@ -47,6 +47,15 @@ Keth does not endorse the draft but agrees to submit it to the Controlled-Disclo
 **REY:** We answered the objection. We did not make it disappear.
 **End card:** EPISODE 58 COMPLETE.
 
+
+## Playable sequence — Objection-to-Safeguard Builder (6 min)
+
+**Objective:** Answer the strongest Controlled-Disclosure objections with safeguards that can be inspected.  
+**Player actions:** Match each risk—civilian exposure, service disruption, exploitation, or indefinite restriction—to a specific control, appeal route, review date, and remedy.  
+**Choice:** Accept the safeguards as sufficient or leave a clearly documented objection unresolved.  
+**Recovery:** The player can reopen any clause and revise it before the Presidents consider the final instrument.  
+**Consequence:** The final objection and entry path are recorded without treating any country as a member of either network.
+
 ## Continuity
 - Controlled-Disclosure arguments are treated seriously.
 - Safeguards answer risks without granting permanent secrecy.
