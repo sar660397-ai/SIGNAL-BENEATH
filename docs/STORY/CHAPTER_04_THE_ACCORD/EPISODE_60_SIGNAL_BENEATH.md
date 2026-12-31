@@ -16,8 +16,8 @@ The Accord enters force after all ten Presidents publicly confirm the four guara
 The main conflict is resolved through enforceable commitments, public records, and shared oversight—not military victory or forced unity. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not undo the Accord or reopen the resolved conflict; it opens a new story.
 
 ## Episode state contract
-**Reads:** `CH4_ACCORD_STATUS`, `CH4_SIGNATORIES`, `CH4_OPPOSITION_MONITORED`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
-**Writes:** `CH4_ACCORD_ACTIVE` = boolean; `CH4_FOUR_GUARANTEES_ACTIVE` = boolean; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_OPPOSITION_SECRECY_MONOPOLY` = `ended`; `CH4_OPPOSITION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`.
+**Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
+**Writes:** `CH4_ACCORD_ACTIVE` = boolean; `CH4_FOUR_GUARANTEES_ACTIVE` = boolean; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended`; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`.
 
 ## Scene S01 — "The First Audit" (5 min)
 **Location:** Vespera Bay public archive.
@@ -34,10 +34,10 @@ The independent custodian publishes the first audit summary. It confirms that th
 **Location:** Conference Center public chamber.
 All ten Presidents announce the implementation milestones, each confirming the obligations accepted by their own office.
 
-**MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
-**WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
-**SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
-**ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
+**PRESIDENT MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
+**PRESIDENT WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
+**PRESIDENT SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
+**PRESIDENT ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
 **AREL:** Our peaceful community confirms participation in the agreed scientific exchange. We retain control of our own records.
 **VAEL:** My community confirms its separate mandate. I do not speak for every visitor civilization.
 
