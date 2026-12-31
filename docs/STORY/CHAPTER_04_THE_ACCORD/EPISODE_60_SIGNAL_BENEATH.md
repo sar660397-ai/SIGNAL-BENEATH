@@ -109,6 +109,15 @@ The camera holds on the Sabalan foothills as the new signal repeats once. Cut to
 **End card:** SIGNAL BENEATH — CHAPTER 4 COMPLETE.  
 **Post-credit text:** "A new signal has been detected beyond the known visitor civilizations."
 
+
+## Playable sequence — Accord Implementation Walk (7 min)
+
+**Objective:** See the practical effect of the adopted Accord or provisional interim instrument in the city and at the Sabalan epilogue.  
+**Player actions:** Visit the public audit desk, civilian complaint point, and one community-selected implementation milestone. Review the status of each guarantee and then return to the Sabalan research terrace through an explicit travel transition.  
+**Choice:** Follow the public audit, community remedy, or independent research milestone first.  
+**Recovery:** All three milestones remain accessible from the journal after the first visit.  
+**Consequence:** The finale preserves the adopted/provisional branch, keeps visitor civilizations autonomous, and introduces the new signal without undoing the resolved main conflict.
+
 ## Final branch and continuity resolution
 - The main conflict over secrecy monopoly and unaccountable control is resolved.
 - If adopted: all four guarantees are active—non-coercion, verifiable exchange, civilian protection, and shared oversight.
