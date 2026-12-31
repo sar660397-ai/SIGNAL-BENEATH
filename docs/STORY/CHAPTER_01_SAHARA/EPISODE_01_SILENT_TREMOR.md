@@ -5,7 +5,7 @@
 ## EPISODE 1: "Silent Tremor"
 
 **Version:** 1.4 — Continuity and Non-Graphic Revision  
-**Platforms:** PC and mobile (iOS, Android)  
+**Platforms:** Windows PC and Android
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 22 to 26 minutes  
 **Learning objective (in gameplay):** Identify the P-wave and S-wave arrival on a seismograph  
