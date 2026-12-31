@@ -38,6 +38,12 @@ All ten Presidents announce the implementation milestones, each confirming the o
 **PRESIDENT WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
 **PRESIDENT SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
 **PRESIDENT ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
+**PRESIDENT VALE:** The United Kingdom confirms that every restriction will have an appeal route and a review date.
+**PRESIDENT LAURENT:** France confirms the independence of scientific review and the right to publish qualified findings.
+**PRESIDENT LIN:** China confirms originator consent and reciprocal safeguards.
+**PRESIDENT MOROZOV:** Russia confirms that verification standards apply equally to every signatory.
+**PRESIDENT RAO:** India confirms civilian service continuity and accessible public remedies.
+**PRESIDENT COSTA:** Brazil confirms community participation and the right to challenge implementation.
 **AREL:** Our peaceful community confirms participation in the agreed scientific exchange. We retain control of our own records.
 **VAEL:** My community confirms its separate mandate. I do not speak for every visitor civilization.
 
