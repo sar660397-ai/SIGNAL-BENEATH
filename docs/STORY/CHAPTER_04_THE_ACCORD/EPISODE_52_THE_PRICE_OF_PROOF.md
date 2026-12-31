@@ -8,12 +8,12 @@
 **Learning objective:** Understand preregistration, independent replication, uncertainty, and why a failed hypothesis can improve a research program.
 
 ## Premise
-A central claim in the friendly exchange—that two historical records share a stable timing relationship—is submitted for independent review. The first reviewer reproduces part of the pattern but finds that one data normalization step was under-documented. The second reviewer cannot reproduce the strongest version of the claim. The friendly group accepts a downgrade from "replicated" to "partially supported." This is a meaningful setback, but the dataset still contains a narrower reproducible feature.
+A central claim in the friendly exchange—that two historical records share a stable timing relationship—is submitted for independent review. The first reviewer reproduces part of the pattern but finds that one data normalization step was under-documented. The second reviewer cannot reproduce the strongest version of the claim. The Open-Exchange Network accepts a downgrade from "replicated" to "partially supported." This is a meaningful setback, but the dataset still contains a narrower reproducible feature.
 
 ## State contract
-**Reads:** `CH4_POLICY_COMPARISON`, `CH4_EXCHANGE_REPLICATION`, `CH4_FRIENDLY_DISSENT`.  
-**Writes:** `CH4_CLAIM_REVIEW` = `partial_support | not_reproduced`; `CH4_METHOD_CORRECTION` = boolean; `CH4_FRIENDLY_CREDIBILITY` = `maintained | strained`; `CH4_RESEARCH_PAUSE` = boolean. Preserve prior state.  
-**Downstream:** Episode 53 uses the correction to create a real cost for the friendly movement.
+**Reads:** `CH4_POLICY_COMPARISON`, `CH4_EXCHANGE_REPLICATION`, `CH4_OPEN_EXCHANGE_DISSENT`.  
+**Writes:** `CH4_CLAIM_REVIEW` = `partial_support | not_reproduced`; `CH4_METHOD_CORRECTION` = boolean; `CH4_OPEN_EXCHANGE_CREDIBILITY` = `maintained | strained`; `CH4_RESEARCH_PAUSE` = boolean. Preserve prior state.  
+**Downstream:** Episode 53 uses the correction to create a real cost for the Open-Exchange Network.
 
 ## S01 — "The Preregistered Question" (4 min)
 **DR. SEN:** We define the claim before opening the second dataset.
@@ -41,7 +41,7 @@ Arel accepts the downgrade.
 **Interaction:** Publish a correction with method details and limitations.
 
 ## S05 — "The Cost" (4 min)
-The friendly group pauses one proposed exchange until the missing method note is reconstructed.
+The Open-Exchange Network pauses one proposed exchange until the missing method note is reconstructed.
 **WARD:** We lose time, but not the standard.
 **REY:** A setback is real. Hiding it would make the next failure worse.
 
@@ -51,7 +51,7 @@ A smaller feature remains reproducible. It is not enough to establish origin, bu
 **End card:** EPISODE 52 COMPLETE.
 
 ## Continuity
-- Friendly side suffers a meaningful scientific setback.
+- Open-Exchange Network suffers a meaningful scientific setback.
 - Correction is public; no fabricated success.
 - The broad claim is downgraded; a narrower feature remains reproducible.
 - No faction is declared scientifically proven.
