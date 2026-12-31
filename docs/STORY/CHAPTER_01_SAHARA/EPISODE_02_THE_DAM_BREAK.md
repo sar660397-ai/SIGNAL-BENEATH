@@ -1,0 +1,243 @@
+# SIGNAL BENEATH
+## CHAPTER 1: SAHARA
+## EPISODE 2: "The Dam Break"
+
+**Platforms:** PC and mobile (iOS, Android)
+**Target rating:** Mature. Final rating to be set by each store's questionnaire.
+**Runtime:** 24 to 28 minutes
+**Learning objective (in gameplay):** Explain hydrostatic pressure and why dams need drainage and foundation control. The player applies this by adjusting the drainage valve correctly.
+**Tone:** Rising pressure. Short, urgent lines. A quiet moment of guilt late in the episode.
+
+**Flags read from Episode 1:**
+- `ELARA_TRUST`: changes Elara's tone during the approach to the dam.
+- `VIKTOR_TRUST`: decides whether Viktor covers the team at the spillway.
+
+**Flags defined in this episode:**
+- `TIMER_STOPPED`: set in S03 if the timer is frozen.
+- `GATE_LOCKED`: set in S04 if the gate is secured.
+- `DIAGRAM_CORRECT`: count of correct placements in S05.
+- `TEAM_TOGETHER`: set in S06 if the team stays together.
+
+**Kenji's role:** Remote support only. He reads sensor data from the laptop and sends the team routes through the radio. He does not enter the dam, the gallery, or the spillway. This follows the master document.
+
+---
+
+### C1-E02-S01: THE SIREN
+**Objective:** Reach the dam before the pressure becomes a crisis.
+**Location:** Tasila main street, late morning.
+**Checkpoint:** Autosave when the street scene starts.
+
+**Environment:** Mud-brick houses with blue doors. A market stall sells dates and phone cards. Children chase a ball between parked motorbikes. A water tower at the edge of town has a faded sign: TASILA WATER AUTHORITY.
+
+**Graphics notes:** Market awnings use simple cloth shaders. Crowd count is capped at 40 NPCs on mobile and 80 on PC. NPCs far from the camera switch to simplified models.
+
+**Gameplay:** Walk through the crowd to the dam road. NPCs step aside. The player can stop to talk to a shopkeeper for a clue about the alarm.
+
+**CAMERA:** Wide establishing shot from a rooftop, tilting down to street level.
+
+**AUDIO (mix):**
+- The siren rises from the north and is the loudest sound in the scene, held at a level that leaves dialogue audible.
+- Dogs bark at a low level under the siren.
+- Market ambience (voices, footsteps, a radio) sits below dialogue.
+- When the player stops to talk, ambience drops by 4 dB.
+
+**ELARA:** That's the dam alarm. It's never gone off in my time here.
+
+**REY:** Because nobody's ever tried to break it.
+
+**Interactive:** A shopkeeper mentions a dark plume near the wadi. A journal entry is added: *Plume north of the dam, morning.*
+
+**KENJI (remote, through the radio):** The sensor logs show the reservoir level climbing faster than the season allows. Keep moving.
+
+**Failure state:** If the player skips the shopkeeper, the plume still shows on the map. The clue is lost, but the scene continues.
+
+---
+
+### C1-E02-S02: THE WADI
+**Objective:** Approach the dam without alerting the guards.
+**Checkpoint:** Autosave at the boulder.
+
+**Environment:** A dry wadi with cracked clay banks and scrub bushes. A thin trickle of water runs along the riverbed. The dam is a concrete gravity wall, about 42 meters high, with mineral stains on its face. The reservoir behind it is a flat blue sheet, fuller than it should be for the season.
+
+**Graphics notes:** The dam face uses a tiling concrete texture with a wet-stain overlay. On PC, the reservoir uses screen-space reflections. On mobile, it uses a simpler reflection and a calm surface to avoid shimmer on small screens.
+
+**Gameplay:** Stealth approach across the wadi. A guard patrol follows a fixed route along the crest. The player times movement from one boulder to the next.
+
+**Controls:**
+- **PC:** WASD to move, Shift to crouch, mouse to look.
+- **Mobile:** Virtual joystick on the left, crouch toggle on the right.
+
+**CAMERA:** Low-angle shot from the riverbed, looking up at the wall.
+
+**AUDIO (mix):**
+- The water trickle is quiet and continuous.
+- A distant mechanical whine comes from the crest, kept low so it does not mask footsteps.
+- Footsteps on gravel are louder standing and softer crouching.
+
+**REY:** Forty-two meters of concrete holding back the whole reservoir. Pressure grows with depth. At the base, it's enormous.
+
+**ELARA:** That's why the spillway exists. It lets excess water out before the pressure becomes a problem.
+
+**Interactive:** A stone marker reads TASILA DAM, 1971. Near the western abutment, a crack shows darker, wet concrete.
+
+**ELARA:** The western abutment looks wrong. Seepage, maybe more.
+
+**Failure state:** If a guard spots the team, the guard calls out and the team has three seconds to get back behind cover. If they fail, the scene restarts from the boulder with the patrol shifted.
+
+---
+
+### C1-E02-S03: THE SPILLWAY HOUSE
+**Objective:** Stop the bomb timer in the spillway control house.
+**Checkpoint:** Autosave before entering the house.
+
+**Environment:** Concrete walls, a rusted steel door, and a window of glass blocks. Old analog gauges show water levels in red. A pipe drips from the ceiling. A metal ladder leads down into the gallery.
+
+**Graphics notes:** Dripping water uses a simple particle emitter. The gauges use an emissive texture so they stay readable in dim light.
+
+**CAMERA:** Handheld and tight as Rey opens the door. Elara presses against the wall behind him.
+
+**AUDIO (mix):**
+- The timer produces a short, regular tick that gets slightly faster as time runs out.
+- The dripping pipe is quiet and suggests an enclosed space.
+- In the last 10 seconds, the tick is louder but stays just under dialogue.
+
+**Gameplay:** Two guards kneel by a box bolted to the wall. The timer reads 00:41:12. The player can act in one of two ways:
+- **Stealth:** Rey signals Elara to flank left. She pulls a cable from the wall. The timer freezes at 00:37:05. Flag: `TIMER_STOPPED = true`.
+- **Combat:** Rey charges. The first guard fires once into the ceiling pipe. Water sprays across the room. The timer keeps running.
+
+**Accessibility:** The timer shows a number and a bar. The bar also has a pattern, so colorblind players can read it.
+
+**Failure state (combat path):** If the timer reaches zero, the gate opens early and the team must escape before the water rises. The scene restarts from the door with one minute less on the timer.
+
+**ELARA:** *(examining the box)* It's a shaped charge aimed at the gate hinge. If the gate blows open, the reservoir drains in minutes. The lower town takes the flood.
+
+---
+
+### C1-E02-S04: THE LESSON AT THE GATE
+**Objective:** Lock the spillway gate in place.
+**Checkpoint:** Autosave at the walkway entrance.
+
+**Environment:** A narrow steel walkway above the discharge chamber. Water roars below through a half-open gate. Hydraulic cylinders line the wall. Spray hangs in the air.
+
+**Graphics notes:** The water chute uses a flow-map texture with a lower detail level on mobile. Spray particles are capped at 300 on mobile and 1,000 on PC.
+
+**CAMERA:** Wide shot from the walkway. The gate is open enough to show the force of the water.
+
+**AUDIO (mix):**
+- The water roar is the main layer, loud but not masking dialogue.
+- During speech, the roar drops by 5 dB.
+- The gate makes a low metallic groan when the hydraulic relay engages.
+
+**KENJI (remote, shouting over the roar, subtitled):** The timer is on a separate network! I can't reach it from the laptop. You'll have to cut it at the gate.
+
+**ELARA:** Then we lock the gate in place.
+
+**Gameplay: Timed repair.** The player reroutes the hydraulic relay in three steps:
+1. Close the valve (quick).
+2. Bypass the pressure line by connecting two terminals (medium).
+3. Pull the manual lock (timed, 20 seconds).
+
+**Controls:**
+- **PC:** Mouse to select, click to connect, key to pull the lock.
+- **Mobile:** Tap to select, drag to connect, hold to pull the lock.
+
+**Failure state:** If the time runs out, the gate partly opens and the water surges. The team restarts the repair from the first step. After two failures, the repair auto-completes with a reduced reward. This avoids a dead end.
+
+**Flag:** `GATE_LOCKED = true`.
+
+---
+
+### C1-E02-S05: THE VOICE IN THE SPRAY
+**Objective:** Learn the lesson of hydrostatic pressure and drainage.
+**Checkpoint:** Autosave when Seraphine appears.
+
+**Environment:** Mist softens the light. A shaft of sunlight cuts through the gallery. The roar has dropped to a steady sound.
+
+**Graphics notes:** On PC, the light shaft uses a simple volumetric effect. On mobile, it uses a baked gradient.
+
+**CAMERA:** Medium shot. Seraphine (appears 30) stands at the far end of the walkway. Her skin is smooth, and her eyes catch the light.
+
+**SERAPHINE:** You stopped the gate. Good. But you didn't stop the water.
+
+**REY:** Who are you?
+
+**SERAPHINE:** Someone who would like the people downstream to survive the next hour.
+
+**Gameplay: Pressure diagram.** A cross-section of the dam appears on Seraphine's wrist display. The player places two labels:
+- **Uplift pressure** at the base of the wall.
+- **Drainage gallery** behind the grout curtain.
+
+**SERAPHINE:** Water pushes up from below the wall. Engineers call it uplift. A dam needs a grout curtain and a drainage gallery beneath it, or the pressure finds the weakest line and follows it.
+
+**Accessibility:** The diagram uses labels and arrows. Arrows have different shapes, not only different colors.
+
+**Failure state:** After two wrong placements, a hint appears: "Pressure goes where the water can't be stopped." The player tries again.
+
+**AUDIO:** Seraphine's voice is clear, slightly closer to the microphone than the background. The roar drops by 30 percent during the lesson.
+
+**ELARA:** So the western abutment is being undercut.
+
+**SERAPHINE:** Yes. The concrete has no support beneath it. When the reservoir rises tonight, the wall will fail.
+
+**Flag:** `DIAGRAM_CORRECT` (count).
+
+---
+
+### C1-E02-S06: THE CHOICE AND THE SIGNAL
+**Objective:** Decide the team's next move.
+**Checkpoint:** Autosave before the decision.
+
+**Environment:** The dam crest, late afternoon. The sun is low and orange. The reservoir glimmers behind the wall. Workers below flee toward the town.
+
+**Graphics notes:** Sunset uses a warm color grade with reduced bloom on mobile to keep the text readable.
+
+**CAMERA:** Wide shot from the crest. Medium shot on Seraphine, a faint silver light at her collar.
+
+**KENJI (remote):** The sensor shows a maintenance shaft on the western side. It goes down into the foundation. I can't reach it from here. You'll have to go in on foot.
+
+**ELARA:** We have maybe two hours before the water starts pushing harder.
+
+**REY:** *(to Seraphine)* Will you come with us?
+
+**SERAPHINE:** I will stay at the spillway. Someone needs to watch the gauges.
+
+**Gameplay: Team decision.**
+- **Option A:** Elara takes the shaft. Rey clears the road of the fleeing crowd. Faster, but the crowd may panic. Flag: `CROWD_PANIC = true` if the crowd dialogue is skipped.
+- **Option B:** The whole team clears the gallery first. Slower, but no one is left behind. Flag: `TEAM_TOGETHER = true`.
+
+**AUDIO (mix):** A low hum rises from beneath the dam, the same pitch as the earthquake in Episode 1. It is felt through the controller or the phone vibration, and heard at a low level.
+
+**Failure state:** If the player does not decide within 60 seconds, the team defaults to Option B.
+
+---
+
+### EPISODE END
+**Location:** Tasila, night. Emergency lights blink along the main street. Floodlights cover the dam.
+
+**CAMERA:** Overhead shot of the dam. Water rises slowly, but the wall holds.
+
+**CAMERA:** Mara Voss stands on the water tower roof, looking north, notebook against her chest.
+
+**MARA:** *(to herself)* It came back early this time.
+
+**Codex entries unlocked:** "Hydrostatic Pressure" and "Uplift and Drainage," with the diagram from S05.
+
+**TITLE CARD:** *EPISODE 2: THE DAM BREAK*
+
+---
+
+## Production notes (Episode 2, v1.3)
+
+- **Names:** Rey Calder and Mara Voss. Episodes 3 and 4 still need the same update.
+- **Kenji:** Remote support only. He reads sensors and sends routes by radio. In S04 he shouts over the roar through the radio, not from inside the dam.
+- **Flags read:** `ELARA_TRUST`, `VIKTOR_TRUST`.
+- **Flags set:** `TIMER_STOPPED`, `GATE_LOCKED`, `DIAGRAM_CORRECT`, `CROWD_PANIC`, `TEAM_TOGETHER`.
+- **Open item:** `TIMER_STOPPED` and `CROWD_PANIC` are not yet read by later episodes. They should be connected in the Chapter 1 flag map.
+- **Audio QA:** Test the timer tick in the last 10 seconds on headphones, PC speakers, and a phone speaker. Confirm dialogue stays intelligible over the gate roar.
+- **Performance QA:** Test the spillway gallery on a mid-range phone. Confirm spray caps hold 30 fps.
+- **Accessibility QA:** Test the timer and pressure diagram in grayscale. Test the repair with the extended time setting.
+- **Store QA:** The bomb, the flood, and the gate failure are fictional violence in a game context. Declare them accurately in the IARC and Apple questionnaires.
+
+---
+
+Episode 3 ("Brother's Shadow") is next, with the same name update and the same Kenji rule. Should I continue?
