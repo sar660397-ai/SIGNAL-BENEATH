@@ -56,6 +56,15 @@ Sirani asks for a civilian-protection guarantee before further testimony.
 **REY:** Then the next negotiation starts there.
 **End card:** EPISODE 40 COMPLETE.
 
+
+## Playable sequence — Separate Mandate Interviews (5–6 min)
+
+**Objective:** Record each visitor representative's mandate without treating either as a spokesperson for all visitors.  
+**Player actions:** Conduct two separate consent-based interviews. Choose questions about authority, scope, data use, and the right to withdraw. Review the transcript with each participant before it enters the record.  
+**Choice:** Record a limited statement, request a follow-up, or accept a declined interview.  
+**Recovery:** A declined interview remains declined; the player may continue using existing public evidence.  
+**Consequence:** Vael's and Sirani's mandates are stored separately. No invitation is treated as consent to join the Accord.
+
 ## Branch and continuity
 - Vael represents only his authorized community.
 - Sirani's civilization remains independent.
