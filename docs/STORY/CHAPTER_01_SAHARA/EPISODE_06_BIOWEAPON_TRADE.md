@@ -20,7 +20,7 @@
 - `VIKTOR_SOLO` (E03): If true, Viktor is not physically present. He may communicate by radio, but does not enter the lab or warehouse.
 - `SAMIR_ARRESTED` (E04): If true, clinic pharmacy contacts are unavailable. The team cannot use the clinic's usual records liaison, so the manifest and public institutional records become the primary leads.
 - `WAREHOUSE_LEAD` (E04): If true, the team already knows Warehouse Nine exists. If false, the manifest establishes the location for the first time.
-- `INFORMANT_COOPERATES` (E05): If true, the informant confirms that Haddad met a driver connected to Warehouse Nine.
+- `INFORMANT_COOPERATES` (E05): If true, the informant supplied the limited east-entrance access observation in E05. This flag does not establish a meeting involving Haddad or identify a driver.
 - `BRANNOCK_ESCAPED` (E05): If true, Brannock's network remains active and the port district is under increased observation.
 - `NETWORK_ACTION` (E05): One of `warn`, `false_order`, or `shutdown`. It changes the network's posture in this episode:
   - `warn`: the network has been alerted; the team finds evidence that its contacts are moving records.
@@ -245,13 +245,9 @@ The team finds a calendar entry showing that Haddad had a meeting at the old por
 
 ### Earlier informant branch
 
-If `INFORMANT_COOPERATES = true`, the informant sends a message:
+If `INFORMANT_COOPERATES = true`, the informant's earlier east-entrance observation is added to the access chronology. It helps explain how the team reached the warehouse area but provides no new information about Haddad, the driver, or the buyer.
 
-**MESSAGE:** Haddad met a driver connected to Warehouse Nine last night.
-
-This independently confirms the port lead.
-
-If `INFORMANT_COOPERATES = false`, the manifest and calendar entry still lead the team to the port, but the identity of the driver remains unknown.
+If `INFORMANT_COOPERATES = false`, the manifest and calendar entry still lead the team to the port. In either branch, the identity of the driver remains unknown unless Haddad explicitly identifies the intermediary.
 
 **Failure State:** If the player has not found the consent discrepancy and chooses Pressure, Haddad refuses to continue. The port lead remains available through the manifest.
 
@@ -555,7 +551,7 @@ Episode 7, "Solar Field", must read:
 - Preserve every incoming flag exactly as defined.
 - Ensure `CASE_ROUTE` always receives one of its three valid values.
 - Ensure `CONTAINMENT_CHOICE` always receives one of its three valid values.
-- Do not infer that `BUYER_NAMED = true` from the informant's Warehouse Nine message.
+- Do not infer that `BUYER_NAMED = true` from `INFORMANT_COOPERATES`; the E05 informant does not identify a buyer or describe a Haddad-driver meeting.
 - Do not make `FREEZER_SEALED` depend on the player physically handling anything.
 - Do not treat `CONTAINMENT_CHOICE = take` as safe or legitimate evidence custody.
 - Episode 7 must preserve the selected branch consequences.
