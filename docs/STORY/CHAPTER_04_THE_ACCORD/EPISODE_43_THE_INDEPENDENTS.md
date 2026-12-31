@@ -52,6 +52,15 @@ Sirani offers to facilitate a neutral conversation if both principal movements a
 **REY:** We'll carry that accurately.
 **End card:** EPISODE 43 COMPLETE.
 
+
+## Playable sequence — Independent Field Observation (6 min)
+
+**Objective:** Verify the wetland context and obtain a consented witness statement.  
+**Player actions:** Follow an authorized boardwalk with a local guide, record three visible habitat indicators, and compare them with the independent witness account.  
+**Choice:** Use a limited attributed statement or keep the witness anonymous and publish only the environmental context.  
+**Recovery:** Missed observations can be reviewed from the public field station; the player never leaves the marked route or disturbs wildlife.  
+**Consequence:** The independent testimony and wetland context remain separate evidence items. Sirani's community retains its right not to join any political process.
+
 ## Continuity
 - Independent civilization remains outside both movements.
 - Sirani does not endorse either group.
