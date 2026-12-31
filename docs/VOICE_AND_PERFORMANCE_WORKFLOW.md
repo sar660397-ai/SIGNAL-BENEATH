@@ -22,7 +22,7 @@ Create a distinct, believable vocal identity for every named character and maint
 - **Avoid:** robotic monotone, generic alien growls, synthetic vocoder dependence.
 
 ### Juno Pike
-- **Register:** low-mid / contralto range.
+- **Register:** low-mid masculine register, with a grounded, practical tone. Avoid an exaggerated gravelly delivery; authority comes from calm technical confidence.
 - **Texture:** direct, lightly textured, energetic.
 - **Pace:** quick during practical explanations; pauses when testing credibility.
 - **Articulation:** grounded and conversational.
