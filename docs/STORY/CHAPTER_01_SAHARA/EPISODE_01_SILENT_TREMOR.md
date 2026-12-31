@@ -16,7 +16,8 @@
 - `VIKTOR_TRUST`
 - `ELARA_SUSPECT_SABOTAGE`
 - `CIPHER_L1`
-- `HARM_MODE`
+- `HARM_MODE` — legacy compatibility flag; this episode now sets only `nonlethal` and contains no weapon-use route.
+- `OBSERVATION_DIRECTION` — enum `north` or `east`, set by the final observation choice and read by Episode 2.
 
 ## C1-E01-S01: THE WRONG QUAKE
 
@@ -96,8 +97,8 @@
 
 ## C1-E01-S04: VIKTOR APPEARS
 
-**Objective:** Deal with Viktor and his crew.  
-**Checkpoint:** Autosave before any combat.
+**Objective:** Resolve the tense encounter with Viktor and his crew without escalating the situation.  
+**Checkpoint:** Autosave before the confrontation.
 
 **Environment:** The ridge, with a dune that blocks the view east. Three work trucks and a line of tents sit behind it.
 
@@ -109,18 +110,16 @@
 
 **Dialogue choice:**
 - "Dmitri's brother, right?" Flag: `VIKTOR_TRUST +1`. Viktor orders them to leave.
-- "Show me your hands." Viktor draws his pistol. Combat begins.
-- "We're just looking." Viktor orders them to leave. No combat.
+- "We don't want trouble." Viktor orders the group to leave the restricted area.
+- "We'll leave, but tell us about Dmitri." Viktor refuses to discuss his brother and orders them away.
 
 **VIKTOR:** And you're someone who doesn't know what he's walking into.
 
 **AUDIO (mix):** Dialogue sits above the wind. The radio on Viktor's belt is a short crackle at low volume.
 
-**Combat (if triggered):** Two contractors. Rey takes cover behind the stone wall. Default mode is non-lethal (`HARM_MODE = nonlethal`). Lethal mode is available in settings and changes the flag.
+**Confrontation outcome:** No weapon is drawn and no physical fight occurs. If the player chooses a response that further strains the exchange, Viktor ends the conversation and the team withdraws. Apply `VIKTOR_TRUST -1` only on that branch. Set legacy `HARM_MODE = nonlethal` on every route.
 
-**AUDIO (combat):** Gunshots are sharp but never clipped. A short reverb tail covers the ridge. Dialogue ducks music and effects by 6 dB.
-
-**Failure state:** If Rey is downed, he wakes behind the dune. The crew has gone. Flag: `VIKTOR_TRUST -1`. The story continues.
+**Failure state:** None. The player can always leave the restricted area and continue the story.
 
 ## C1-E01-S05: THE FIRST MESSAGE
 
@@ -153,7 +152,7 @@
 
 **Graphics notes:** The night sky uses a star layer with a low count on mobile. The lantern is the only light source.
 
-**Gameplay:** Passive observation from Mara's point of view. The player chooses whether to look north or east. Either choice sets a small flag for the next episode.
+**Gameplay:** Passive observation from Mara's point of view. The player chooses whether to look north or east. Set `OBSERVATION_DIRECTION = north` or `OBSERVATION_DIRECTION = east` respectively. Episode 2 reads this value for a non-blocking clue and dialogue variation.
 
 **CAMERA:** POV shot of a silent point of light crossing from north to south.
 
@@ -167,7 +166,7 @@
 
 - Names: Rey Calder and Mara Voss. Episodes 2 to 4 must be updated next.
 - Kenji: Remote support only, consistent with the master document. In Episode 1 he is at the laptop, not in the field.
-- Flags set: `ELARA_TRUST`, `VIKTOR_TRUST`, `ELARA_SUSPECT_SABOTAGE`, `CIPHER_L1`, `HARM_MODE`.
+- Flags set: `ELARA_TRUST`, `VIKTOR_TRUST`, `ELARA_SUSPECT_SABOTAGE`, `CIPHER_L1`, `HARM_MODE`, `OBSERVATION_DIRECTION`.
 - Autosaves: Five in total, plus one manual save at the end of S04.
 - Audio QA: Test on PC headphones, PC speakers, and a phone speaker. Confirm no clipping, and check dialogue against music and effects.
 - Mobile QA: Confirm 30 fps on a mid-range phone and readable text on a 6-inch screen.
