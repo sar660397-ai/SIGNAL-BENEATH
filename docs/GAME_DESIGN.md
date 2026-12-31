@@ -108,3 +108,21 @@ Every major mission should contain:
 - The long-form 60-mission ambition remains a target, not a committed production count.
 - The first quality milestone remains the Harbor vertical slice. Do not expand the whole city before the slice demonstrates the intended quality bar.
 - The relationship between Chapter 1: Sahara and the Vespera Bay campaign is unresolved and is tracked in docs/CANON_DECISION_REGISTER.md. Do not merge their story continuity until that decision is made.
+
+
+## Reference benchmark principles
+
+The project may study the design principles of acclaimed games without copying their characters, missions, maps, dialogue, art, or proprietary presentation:
+
+- **Red Dead Redemption 2:** use authored NPC routines, contextual reactions, environmental storytelling, and consistent character performance as quality references.
+- **Grand Theft Auto V:** study mission variety, city activity, player freedom, and how optional activities support the main campaign.
+- **The Legend of Zelda: Breath of the Wild:** study systemic environmental interaction, readable experimentation, and player-led problem solving.
+
+Translate these principles into original SIGNAL BENEATH systems:
+1. A bounded, schedule-driven living population rather than maximum NPC count.
+2. Branching missions with clear state consequences and recovery paths.
+3. An evidence graph that separates confirmed facts, attributed testimony, and player hypotheses.
+4. A world-state layer that updates selected public reactions, district staging, and faction access.
+5. Platform-aware design so the same gameplay rules remain readable on Windows PC and Android.
+
+These are design benchmarks, not a claim of equal production quality, technical parity, or equivalent review scores.
