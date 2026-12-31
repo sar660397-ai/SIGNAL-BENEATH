@@ -150,3 +150,14 @@ A character asset is not approved until:
 - Voice reference and line-direction sheet are approved.
 - Close-up, medium, and gameplay-distance readability are reviewed.
 - PC and Android LODs preserve silhouette, facial identity, and costume color blocking.
+
+
+---
+
+## 9. Cross-package character continuity boundary
+
+The Chapter 1: Sahara scripts introduce additional recurring characters, including Elara Quinn, Viktor Kane, Dmitri Kane, Kenji Ashford, Hesketh Brannock, Hamid Saleh, Dr. Amina Ouedraogo, Dr. Sofia Reinhardt, Nadir, Tariq Belkhir, Seraphine, Thalen, and Malachar.
+
+The Chapter 1 timeline/location bible records their known story roles and scene-presence constraints. Do not create final character models, voice identities, or biography details for these characters by inference alone. Add approved visual, age-presentation, costume, voice, and animation sheets here when the story owner confirms their campaign relationship to the Vespera Bay cast.
+
+Until the Sahara/Tasila and Vespera Bay relationship is decided in docs/CANON_DECISION_REGISTER.md, this appendix is a continuity boundary, not a claim that every listed character belongs to the same campaign timeline.
