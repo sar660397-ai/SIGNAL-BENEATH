@@ -22,11 +22,11 @@ Read and maintain the story scripts in this exact sequence. Episode numbers are 
 - [Chapter 1 Continuity Audit and Recommendations](CHAPTER_01_AUDIT_AND_RECOMMENDATIONS.md) — consolidated review findings, corrections, and remaining production recommendations.
 - [Chapter 1 Timeline and Location Bible](CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md) — relative day ledger, Tasila locations, character presence, and travel continuity.
 - [Chapter 2 State Consumption Contract](../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md) — required Chapter 1 state reads and opening behavior.
-- [Canon Decision Register](../../CANON_DECISION_REGISTER.md) — unresolved relationship between Sahara/Tasila and Vespera Bay.
+- [Canon Decision Register](../../CANON_DECISION_REGISTER.md) — official campaign structure and cross-chapter continuity rules.
 
-## Canon boundary
+## Canonical campaign position
 
-The Sahara/Tasila story package is not yet confirmed as a prologue, replacement campaign, or separate campaign relative to the Vespera Bay baseline. Until the story owner decides, do not merge their geography, cast, chapter numbering, or story flags. See ../../CANON_DECISION_REGISTER.md.
+Chapter 1: Sahara is the official opening chapter of the main SIGNAL BENEATH campaign. It continues into Chapter 2: The Green Engine, followed by Chapter 3: Street Diplomacy and Chapter 4: The Accord. Vespera Bay remains a major setting in the later campaign. See the Canon Decision Register for integration rules.
 
 ## Reading and change-control rules
 
