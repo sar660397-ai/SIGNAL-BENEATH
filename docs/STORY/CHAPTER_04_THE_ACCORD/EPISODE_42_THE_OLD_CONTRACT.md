@@ -1,0 +1,61 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 42: "THE OLD CONTRACT"
+
+**Runtime:** 27–30 minutes | **Platforms:** Windows PC and Android  
+**Locations:** Downtown municipal archive; retired procurement office; public library records room  
+**Cast:** Rey, Juno, Mara, Elara, archivist Imani Vale, former procurement officer Daniel Cho, Halden (remote call), Kenji (remote only)  
+**Learning objective:** Read procurement records and distinguish negligence, conflicts of interest, and deliberate concealment.
+
+## Premise
+The team traces Green Engine infrastructure contracts through public procurement records. A recurring template allowed subcontractors to reuse technical specifications without adequate independent review. Some officials acted negligently; others benefited from weak oversight; one small group knowingly concealed a failed review. The evidence does not support blaming every contractor or public servant.
+
+## State contract
+**Reads:** `CH4_GUARANTEE_DRAFT`, `CH4_COST_SHARING`, all earlier state.  
+**Writes:** `CH4_CONTRACT_PATTERN` = `template_reuse_confirmed | partial`; `CH4_RESPONSIBILITY_MAP` = `mixed`; `CH4_DELIBERATE_OMISSION` = `documented | unproven`; `CH4_PUBLIC_RECORD_REQUEST` = boolean.  
+**Downstream:** Episode 43 tests the findings with an independent visitor community.
+
+## S01 — "The Index" (4 min)
+Imani shows the public contract index.
+**IMANI:** Same template, different projects. That alone is not misconduct.
+**ELARA:** We need approval history and review notes.
+**Interaction:** Filter records by date, approving office, and review status.
+
+## S02 — "Three Kinds of Failure" (5 min)
+Daniel explains that a rushed approval, a conflict of interest, and a knowingly omitted review are different findings.
+**DANIEL:** I signed one file without reading the annex. That was negligence. I did not know what the annex contained.
+**MARA:** Will you correct the record?
+**DANIEL:** Yes, if the correction includes the full timeline.
+**Interaction:** Classify evidence without collapsing every failure into conspiracy.
+
+## S03 — "The Missing Review" (5 min)
+A dated memo shows that one contractor knew an independent review had failed but submitted the older approval anyway.
+**REY:** This is stronger than a pattern. It is a documented omission.
+**ELARA:** For this contract only. Don't extend it to every project.
+**Interaction:** Attach the memo to the specific contract and mark scope limitations.
+
+## S04 — "Who Benefited?" (5 min)
+The team maps payment approvals and decision rights.
+**JUNO:** Some companies benefited from weak controls. That doesn't prove every worker knew.
+**MARA:** We name the decision chain, not an entire workforce.
+**Interaction:** Separate institutional benefit, individual knowledge, and unproven intent.
+
+## S05 — "The Public Request" (4 min)
+Mara files a narrow request for the missing review history.
+**HALDEN:** There may be lawful redactions.
+**MARA:** Then explain them. Don't erase the record.
+**Interaction:** Choose a request that protects private employee data while seeking decision records.
+
+## S06 — "A Reply from the Marsh" (4 min)
+A community liaison from the Swamp Outskirts asks to meet about an independent visitor presence.
+**REY:** We'll listen without assuming the contract explains everything.
+**End card:** EPISODE 42 COMPLETE.
+
+## Continuity
+- Responsibility is mixed and evidence-specific.
+- One documented omission does not prove a global conspiracy.
+- No collective blame of workers or national populations.
+- Kenji remains remote-only.
+
+## Production notes
+Use a readable contract timeline and source provenance markers. No hacking or unauthorized archive access. Narrative design only.
