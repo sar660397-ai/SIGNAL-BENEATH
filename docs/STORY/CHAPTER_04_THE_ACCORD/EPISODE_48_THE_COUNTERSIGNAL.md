@@ -8,11 +8,11 @@
 **Learning objective:** Evaluate competing claims, detect selective quotation, and preserve the distinction between criticism and disinformation.
 
 ## Premise
-An opposing visitor movement attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the friendly group seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The opposing movement's full membership remains concealed.
+An opposing visitor movement attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
 
 ## State contract
 **Reads:** `CH4_FRIENDLY_EXCHANGE`, `CH4_EXCHANGE_REPLICATION`, `CH4_FRIENDLY_AIMS`.  
-**Writes:** `CH4_COUNTERCLAIM_STATUS` = `mixed_validity`; `CH4_PROVENANCE_REVIEW` = `expanded | pending`; `CH4_OPPOSITION_IDENTITY` = `concealed`; `CH4_PUBLIC_RESPONSE` = `evidence_led`. Preserve all prior state.  
+**Writes:** `CH4_COUNTERCLAIM_STATUS` = `mixed_validity`; `CH4_PROVENANCE_REVIEW` = `expanded | pending`; `CH4_CONTROLLED_DISCLOSURE_IDENTITY` = `concealed`; `CH4_PUBLIC_RESPONSE` = `evidence_led`. Preserve all prior state.  
 **Downstream:** Episode 49 compares two invitation trails without revealing all participants.
 
 ## S01 — "The Statement" (4 min)
@@ -48,7 +48,7 @@ The team receives two independently authenticated invitation notices. One refere
 **End card:** EPISODE 48 COMPLETE.
 
 ## Continuity
-- Opposing movement seeks concealment and control, but its identity and membership remain hidden.
+- Controlled-Disclosure Network seeks concealment and control, but its identity and membership remain hidden.
 - Its critique contains a legitimate provenance concern.
 - Friendly exchange remains partial, not proven in full.
 - Kenji remains remote-only.
