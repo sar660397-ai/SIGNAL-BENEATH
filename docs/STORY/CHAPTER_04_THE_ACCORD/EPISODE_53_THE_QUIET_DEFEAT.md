@@ -8,10 +8,10 @@
 **Learning objective:** Understand how trust, consent, and scientific credibility can be affected by a setback without collapsing an entire partnership.
 
 ## Premise
-After the replication correction, one peaceful visitor partner pauses its participation. Arel explains that their community needs time to review whether the exchange exposed them to political pressure. The Iranian civilian contact, Nima, also steps back from public-facing work to protect colleagues. The friendly side loses access to a planned dataset transfer. The setback is consequential: the coalition's timeline slips and its credibility is strained. The team must not pressure either partner to return.
+After the replication correction, one peaceful visitor partner pauses its participation. Arel explains that their community needs time to review whether the exchange exposed them to political pressure. The Iranian civilian contact, Nima, also steps back from public-facing work to protect colleagues. The Open-Exchange Network loses access to a planned dataset transfer. The setback is consequential: the coalition's timeline slips and its credibility is strained. The team must not pressure either partner to return.
 
 ## State contract
-**Reads:** `CH4_CLAIM_REVIEW`, `CH4_METHOD_CORRECTION`, `CH4_FRIENDLY_CREDIBILITY`.  
+**Reads:** `CH4_CLAIM_REVIEW`, `CH4_METHOD_CORRECTION`, `CH4_OPEN_EXCHANGE_CREDIBILITY`.  
 **Writes:** `CH4_PARTNER_PAUSE` = `active`; `CH4_DATA_TRANSFER` = `delayed`; `CH4_NIMA_ROLE` = `private_adviser`; `CH4_NONCOERCION_TEST` = `passed | failed`; `CH4_TIMELINE_SLIP` = boolean. Preserve prior state.  
 **Downstream:** Episode 54 explores mediation through the independent civilization.
 
@@ -40,7 +40,7 @@ Keth offers access to a restricted archive if the team accepts centralized revie
 **Interaction:** Reject exclusivity while inviting a reciprocal audit.
 
 ## S05 — "What Remains" (5 min)
-Vael says the pause does not mean the friendly movement has failed permanently.
+Vael says the pause does not mean the Open-Exchange Network has failed permanently.
 **VAEL:** Trust is not a resource you can demand.
 **SIRANI:** A pause can be responsible. Let it be one.
 **Interaction:** Preserve the partnership channel without pressure.
@@ -51,7 +51,7 @@ Sirani offers to mediate a conversation between the two principal movements, pro
 **End card:** EPISODE 53 COMPLETE.
 
 ## Continuity
-- Friendly side experiences a meaningful setback and loses a planned data transfer.
+- Open-Exchange Network experiences a meaningful setback and loses a planned data transfer.
 - Arel's community may return only by its own choice.
 - Nima is not pressured to disclose colleagues.
 - Opposing offer is not accepted on exclusive terms.
