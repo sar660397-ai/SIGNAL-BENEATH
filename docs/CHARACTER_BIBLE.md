@@ -163,3 +163,82 @@ The Chapter 1: Sahara scripts introduce additional recurring characters, includi
 The Chapter 1 timeline/location bible records their known story roles and scene-presence constraints. Do not create final character models, voice identities, or biography details for these characters by inference alone. Add approved visual, age-presentation, costume, voice, and animation sheets here when the story owner confirms their campaign relationship to the Vespera Bay cast.
 
 Sahara/Tasila is the canonical Chapter 1 setting. Vespera Bay and its cast remain part of the same campaign and enter in later chapters according to the Canon Decision Register. This appendix does not imply that every character is physically present in every chapter or already knows the Chapter 1 events.
+
+
+## 10. Recurring campaign cast — confirmed narrative profiles
+
+**Scope note:** These entries record only facts established by the authored campaign. They are narrative continuity profiles, not final visual models, voice identities, casting decisions, or complete biographies. Unknown appearance, age, accent, and personal history remain unassigned until approved.
+
+### Viktor Kane
+- **Confirmed role:** Recurring field-team character whose physical presence depends on the Chapter 1 roster branch.
+- **Continuity:** If `VIKTOR_SOLO=true`, Viktor remains off-site and communicates remotely. If `VIKTOR_LEADS=true`, his field presence must follow the authored route.
+- **Performance direction:** Practical, evidence-led, and distinct from Rey. Do not force him into scenes where the carried state excludes him.
+
+### Dmitri Kane
+- **Confirmed role:** Chapter 1 character rescued during the campaign.
+- **Continuity:** Dmitri is found alive and is rescued at the Chapter 1 close. `DMITRI_RESCUED` remains true and `DMITRI_INJURED` remains false at the handoff. Do not rewrite his earlier fate to create later drama.
+
+### Hesketh Brannock
+- **Confirmed role:** Logistics and communications manager within the Ashen operation.
+- **Hierarchy boundary:** Brannock is not the ultimate leader of the Ashen network. Do not elevate him to that role without a separately approved reveal.
+- **Continuity:** `BRANNOCK_CAPTURED` and `BRANNOCK_ESCAPED` are separate facts. His physical presence, custody status, and access to information must follow the exact state and evidence record.
+
+### Kenji Ashford
+- **Confirmed role:** Remote technical and records support.
+- **Non-negotiable presence rule:** Kenji remains remote-only throughout the campaign. He does not enter field locations, drive, fight, or accompany a team. All of his contributions are through authorized remote communications and records work.
+
+### Thalen
+- **Confirmed role:** Gatekeeper encountered after the gate opens in Episode 11.
+- **Continuity:** Associated with the Sirani legacy, but does not reveal the complete history or ownership of the fictional lost city. His testimony is attributed to him and is not treated as proof of every visitor civilization's history.
+
+### Sirani
+- **Confirmed role:** Representative of an independent visitor civilization and an independent observer by choice.
+- **Mandate boundary:** Sirani speaks only for their own community. Their civilization may observe, mediate, or cooperate selectively while remaining outside the Accord.
+- **Continuity:** No scene may treat Sirani's invitation or observation as consent to join a political bloc or sign the Accord.
+
+### Arel
+- **Confirmed role:** Representative of a peaceful visitor community participating in consent-based scientific exchange.
+- **Mandate boundary:** Arel speaks only for the authorized community that selected them. Arel does not represent all peaceful visitors or all extraterrestrial civilizations.
+- **Continuity:** Participation remains voluntary and may be paused or declined without punishment.
+
+### Keth
+- **Confirmed role:** Envoy from a distinct visitor civilization that favors controlled disclosure and restricted access.
+- **Mandate boundary:** Keth speaks only for the authorized group that selected them. Keth does not represent all visitors or any human country.
+- **Continuity:** Keth's objections must be treated seriously, including valid concerns about civilian safety and exploitation. Keth is not automatically villainous.
+
+### Malachar and Seraphine
+- **Confirmed role:** Recurring figures connected to the Chapter 1 mystery and the wider visitor/Ashen narrative.
+- **Continuity boundary:** Their full hierarchy, motives, and relationship to the ultimate signal network remain subject to the authored evidence and reveal schedule. Neither is automatically the final leader or the sole cause of the campaign's events.
+- **Production rule:** Do not invent new authority, faction membership, or omniscient knowledge to simplify later scenes.
+
+### Nima
+- **Confirmed role:** Civilian research contact whose role is private adviser in the Chapter 4 story.
+- **Continuity:** Nima's participation is voluntary. Their private role does not make them a spokesperson for Iran or any government. Protect their identity and do not expand their authority beyond the written consent and evidence record.
+
+### Dr. Parisa Mehr and President Darya Mehr
+- **Dr. Parisa Mehr:** Independent researcher and civilian scientific participant. She is not the President of Iran and does not occupy a national summit seat.
+- **President Darya Mehr:** Fictional President of Iran and the official national representative in the ten-country summit.
+- **Name distinction:** These are two separate characters. Their shared surname does not imply a family relationship or shared authority. Do not use Parisa as a substitute signatory or government representative.
+
+### The ten fictional national Presidents
+
+All ten are fictional characters in the campaign. In every official summit and state-to-state decision session, each country is represented only by its President. Advisers and specialists may support but cannot occupy a national seat or make commitments on the President's behalf.
+
+| Country | Official character |
+|---|---|
+| United States | President Eleanor Ward |
+| United Kingdom | President Adrian Vale |
+| France | President Camille Laurent |
+| Germany | President Markus Adler |
+| China | President Lin Wei |
+| Russia | President Alexei Morozov |
+| India | President Anika Rao |
+| Japan | President Haruto Senda |
+| Brazil | President Marina Costa |
+| Iran | President Darya Mehr |
+
+- The fixed speaking and protocol order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran.
+- Iran is tenth. Turkey is not a participant.
+- All ten Presidents are decision-makers in their official capacity; none is automatically assigned to either concealed human network.
+- A President's position is clause-specific and individual. Never present a country or population as morally uniform.
+- All decision-making dialogue among the ten Presidents is in English, with interpretation available in the public record.
