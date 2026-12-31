@@ -8,7 +8,7 @@
 **Learning objective:** Understand agenda-setting, evidence standards, public minutes, and the difference between an observer and a decision-maker.
 
 ## Dramatic premise
-Rey accepts the invitation as an evidence witness, subject to clear limits. The summit's ten delegations submit competing agenda requests. Halden wants a narrow, manageable meeting; Mara argues that a narrow agenda must still include public accountability. Parisa proposes an evidence registry with originator consent and independent custody. The player helps reconcile the procedural documents before the leaders arrive.
+Rey accepts the invitation as an evidence witness, subject to clear limits. The ten Presidents are the sole national representatives for the summit. Their clerks and advisers submit agenda requests only as supporting staff and cannot occupy national seats or make commitments. Halden wants a narrow, manageable meeting; Mara argues that a narrow agenda must still include public accountability. Parisa proposes an evidence registry with originator consent and independent custody. The player helps reconcile the procedural documents before the leaders arrive.
 
 ## State contract
 **Reads:** `CH3_SUMMIT_CONFIRMED`, `CH3_REY_WITNESS_ROLE`, `CH3_DISCLOSURE_LEVEL`; preserve all prior flags.  
@@ -25,7 +25,7 @@ Rey accepts the invitation as an evidence witness, subject to clear limits. The 
 
 ## Scene S02 — "Ten Agendas" (5 min)
 **Location:** Records annex.
-Delegation clerks submit requests covering sovereignty, scientific review, public safety, infrastructure continuity, and visitor consent.
+Clerks and technical advisers submit draft requests covering sovereignty, scientific review, public safety, infrastructure continuity, and visitor consent. These are working papers for the Presidents; the staff do not represent the countries in the decision session.
 **PARISA:** These are not identical priorities. We need an agenda that does not erase any of them.
 **BROOKS:** Public safety must be explicit.
 **SATO:** Reproducibility must be explicit.
@@ -60,12 +60,13 @@ A separate chair is reserved for independent visitor communities, but no one is 
 Juno checks the public arrival map; flags are verified against official protocol artwork.
 **JUNO:** Ten delegations, ten distinct arrivals. No generic parade.
 **MARA:** And no invented flag variants.
-A final briefing confirms the fixed order: United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran.
+A final briefing confirms the fixed order of the ten Presidential seats: United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran. Iran is tenth; Turkey is excluded.
 **End card:** EPISODE 36 COMPLETE.
 
 ## Branch and continuity
 - Rey's role is evidence witness, never head of delegation.
-- Summit list fixed at ten, Iran tenth, Turkey excluded.
+- The ten official national seats are held only by the ten Presidents, in the fixed order; Iran is tenth and Turkey is excluded.
+- Clerks and advisers remain supporting staff and cannot substitute for a President.
 - No secret alignment disclosed.
 - Kenji remains remote-only.
 - All closed-session records remain subject to review.
