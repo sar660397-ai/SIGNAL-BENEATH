@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## EPISODE 10: "Beneath the Dam"
 
-**Version:** 1.1 — Continuity, Engineering Accuracy, and Safety Revision  
+**Version:** 1.2 — Continuity, Engineering Accuracy, and Safety Revision  
 **Platforms:** PC and mobile (iOS, Android)  
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 28–32 minutes  
@@ -350,7 +350,7 @@ Seraphine offers to take responsibility for the Anchor and remove it from the da
 
 ---
 
-## Production notes (Episode 10, v1.1)
+## Production notes (Episode 10, v1.2)
 
 - **Names:** Rey Calder, Mara Voss, Elara Quinn, Viktor Kane (conditional), Kenji Ashford (remote), Seraphine, Malachar, Hesketh Brannock (conditional), Dmitri Kane, Tariq Belkhir (surface support, conditional), Nadir (testimony referenced), duty engineer and rescue team.
 - **Kenji:** Remote support only. He reads sensors, gauges, and power logs from the surface and supports the diagnostic puzzle by radio. He does not enter the gallery or chamber.
