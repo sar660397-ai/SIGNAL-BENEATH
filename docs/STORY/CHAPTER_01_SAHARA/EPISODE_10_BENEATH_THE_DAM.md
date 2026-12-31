@@ -32,9 +32,9 @@
 
 - `BARRIER_DELAY = true|false` (S01)
 - `GALLERY_DRAIN_RESTORED = true|false` (S03)
-- `DMITRI_RESCUED = true|false` (S04)
+- `DMITRI_RESCUED = true` (S04; Dmitri is safely transferred on every branch).
 - `ANCHOR_STATE = shutdown|controlled|seraphine_path` (S07)
-- `DMITRI_INJURED = true|false` (S07; explicitly set on every ending branch)
+- `DMITRI_INJURED = false` (S07; explicitly false on every ending branch in this chapter).
 - `CHAPTER_1_OUTCOME = stable|partial|flooded` (S07)
 
 **Outcome precedence:** The final outcome is determined by the S07 choice and the state of the drainage system. A restored gallery improves the available options; it does not guarantee safety without authority oversight. A failed gallery restoration cannot by itself force a catastrophic ending. The team always has a safe evacuation route and can call for emergency support.
@@ -190,7 +190,7 @@
 
 **If SECOND_MOTOR_KNOWN=false:** Kenji says the power signature is unfamiliar. The team now has independent confirmation that an unknown machine is operating beneath the dam.
 
-**Failure state:** None. Dmitri is always found and safely transferred. `DMITRI_INJURED` is set in S07 based on the final environmental outcome, not on a rushed player action.
+**Failure state:** None. Dmitri is always found and safely transferred. `DMITRI_INJURED=false` is explicitly retained on every ending branch; the final Anchor outcome does not retroactively injure him.
 
 ---
 
@@ -296,13 +296,13 @@
 The team authorizes the surface engineers to isolate the Anchor from the dam's systems. The chamber is evacuated and sealed for specialist investigation.  
 - If `GALLERY_DRAIN_RESTORED=true`: `CHAPTER_1_OUTCOME=stable`.
 - If `GALLERY_DRAIN_RESTORED=false`: `CHAPTER_1_OUTCOME=partial`; the dam remains under emergency monitoring while the authority completes repairs.
-- `DMITRI_INJURED=false` if he was rescued and transferred before the final sequence.
+- `DMITRI_INJURED=false`.
 
 **B. Controlled containment (`ANCHOR_STATE=controlled`).**  
 The team chooses a monitored containment state while the surface engineers maintain the dam's ordinary safety systems. The Anchor remains intact but dormant under observation.  
 - If `GALLERY_DRAIN_RESTORED=true`: `CHAPTER_1_OUTCOME=partial`; the dam is stable under restrictions, and the chamber remains sealed.
 - If `GALLERY_DRAIN_RESTORED=false`: `CHAPTER_1_OUTCOME=flooded`; water enters the lower service areas and the town begins a controlled evacuation. The main dam does not vanish or collapse on-screen; the emergency has serious consequences for Chapter 2.
-- `DMITRI_INJURED=false` if he has been transferred to the rescue team.
+- `DMITRI_INJURED=false`.
 
 **C. Seraphine's path (`ANCHOR_STATE=seraphine_path`).**  
 Seraphine offers to take responsibility for the Anchor and remove it from the dam's system. The player decides whether to trust her based on evidence gathered in earlier episodes and the team's dialogue.  
@@ -330,13 +330,13 @@ Seraphine offers to take responsibility for the Anchor and remove it from the da
 
 **CAMERA:** Aerial shot over the dam. The monitoring station is active. A newly marked survey line crosses the concrete face.
 
-**CAMERA:** Viktor and Dmitri sit on a bench beneath the water tower. Viktor rests a hand on his brother's shoulder.
+**If `VIKTOR_SOLO=false`:** Viktor and Dmitri sit on a bench beneath the water tower. Viktor rests a hand on his brother's shoulder.
 
 **VIKTOR:** (quietly) Next time, I ask the question before I decide I know the answer.
 
 **DMITRI:** Next time, listen when someone asks it.
 
-**If VIKTOR_SOLO=true:** The brothers' reunion takes place at the clinic after Viktor returns from the surface. Elara watches from a respectful distance.
+**If `VIKTOR_SOLO=true`:** Viktor is not present at the dam finale. The closing image shows Dmitri resting at the clinic after transfer. The brothers' reunion occurs later at the clinic, after Viktor returns from his independent search. Elara watches from a respectful distance.
 
 **CAMERA:** Mara Voss sits at the clinic roof's edge, notebook on her knee, the town spread below her.
 
@@ -355,7 +355,7 @@ Seraphine offers to take responsibility for the Anchor and remove it from the da
 - **Names:** Rey Calder, Mara Voss, Elara Quinn, Viktor Kane (conditional), Kenji Ashford (remote), Seraphine, Malachar, Hesketh Brannock (conditional), Dmitri Kane, Tariq Belkhir (surface support, conditional), Nadir (testimony referenced), duty engineer and rescue team.
 - **Kenji:** Remote support only. He reads sensors, gauges, and power logs from the surface and supports the diagnostic puzzle by radio. He does not enter the gallery or chamber.
 - **Flags read:** `PRESSURE_TEST_KNOWN`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, `VIKTOR_LEADS`, `VIKTOR_SOLO`, `NADIR_TESTIFIES`, `PUMP_2_REPAIRED`, `DRIVER_CHOICE`, `BRANNOCK_CAPTURED`, `BRANNOCK_ESCAPED`, `ELARA_TRUST`.
-- **Flags set:** `BARRIER_DELAY`, `GALLERY_DRAIN_RESTORED`, `DMITRI_RESCUED`, `ANCHOR_STATE`, `DMITRI_INJURED`, `CHAPTER_1_OUTCOME`.
+- **Flags set:** `BARRIER_DELAY`, `GALLERY_DRAIN_RESTORED`, `DMITRI_RESCUED=true`, `ANCHOR_STATE`, `DMITRI_INJURED=false`, `CHAPTER_1_OUTCOME`.
 - **Chapter 1 outcome:** `stable`, `partial`, or `flooded`. Chapter 2 reads this value to establish the dam's operating restrictions, the town's water situation, and public trust. `flooded` represents flooding in lower service areas and a controlled evacuation, not an unqualified total dam collapse.
 - **Brannock continuity:** A captured Brannock cannot appear physically in the chamber. If he is not captured, he appears only when the earlier escape state and route support his presence. His role remains that of Ashen logistics/communications manager, not the organization's ultimate leader.
 - **Historical accuracy:** Seepage, uplift pressure, grout curtains, drainage galleries, and piezometric monitoring are real dam-engineering concepts. The Anchor, Warden, and Sirani technology are fictional. The game teaches concepts only and does not provide real-world dam intervention instructions.
