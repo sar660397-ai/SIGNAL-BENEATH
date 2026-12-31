@@ -4,7 +4,7 @@
 
 **Runtime:** 27–30 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Conference Center negotiation chamber; public observer gallery  
-**Cast:** Rey, Mara, Halden, Parisa Mehr, Evelyn Brooks, Ren Sato, Lukas Weber, ten national leaders, Vael, Sirani, Kenji (remote only)  
+**Cast:** Rey, Mara, Halden, Parisa Mehr, Evelyn Brooks, Ren Sato, Lukas Weber, ten national Presidents, Vael, Sirani, Kenji (remote only)  
 **Learning objective:** Build a policy compromise from competing requirements and identify who is responsible when a safeguard fails.
 
 ## Premise
@@ -16,20 +16,20 @@ The summit moves from broad principles to enforceable guarantees. Delegations di
 **Downstream:** Episode 42 investigates the old contracts that could undermine the guarantees.
 
 ## Scene S01 — "Who Pays?" (5 min)
-**WARD:** Verification cannot depend on the wealth of the institution being reviewed.
-**MEHR:** Nor should the originating community lose its data because it cannot fund an audit.
-**ADLER:** A shared fund and reciprocal review can distribute the burden.
-**COSTA:** Include local observers. Communities should not pay to prove that they deserve protection.
+**PRESIDENT WARD:** Verification cannot depend on the wealth of the institution being reviewed.
+**PRESIDENT MEHR:** Nor should the originating community lose its data because it cannot fund an audit.
+**PRESIDENT ADLER:** A shared fund and reciprocal review can distribute the burden.
+**PRESIDENT COSTA:** Include local observers. Communities should not pay to prove that they deserve protection.
 **Interaction:** Choose a pooled, independently administered review fund with public accounting.
 
 ## Scene S02 — "What Counts as a Breach?" (5 min)
-**SENDA:** A missed deadline is not the same as deliberate falsification.
-**MOROZOV:** And an accusation must not become a penalty before review.
-**LAURENT:** Then use a graduated response: notice, independent assessment, remedy, and only then suspension.
+**PRESIDENT SENDA:** A missed deadline is not the same as deliberate falsification.
+**PRESIDENT MOROZOV:** And an accusation must not become a penalty before review.
+**PRESIDENT LAURENT:** Then use a graduated response: notice, independent assessment, remedy, and only then suspension.
 **Interaction:** Arrange a fair breach-review sequence.
 
 ## Scene S03 — "The Civilian Guarantee" (5 min)
-**RAO:** A system that protects archives but leaves residents without recourse is not a safeguard.
+**PRESIDENT RAO:** A system that protects archives but leaves residents without recourse is not a safeguard.
 **SIRANI:** Our communities must have a way to refuse contact without losing access to neutral protection.
 **VAEL:** Agreed. Consent cannot be traded for assistance.
 **Interaction:** Add a civilian complaint channel, non-retaliation rule, and independent remedy.
@@ -42,7 +42,7 @@ Halden warns that extensive review may delay urgent exchanges.
 **Interaction:** Draft a time-limited exception with public audit.
 
 ## Scene S05 — "The Compromise" (5 min)
-The ten leaders accept the framework in principle, while recording reservations on implementation cost and scope.
+The ten Presidents accept the framework in principle, while recording reservations on implementation cost and scope.
 **MARA:** The dissent belongs beside the agreement.
 **REY:** A guarantee is meaningful only if people can see where it is contested.
 **Interaction:** Finalize a balanced draft or mark it incomplete. Both paths continue; the quality of later negotiations changes.
