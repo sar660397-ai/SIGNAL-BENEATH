@@ -3,7 +3,7 @@
 ## Master Story Outline: Episodes 11–20
 
 **Studio:** HIROSEE STUDIOS  
-**Status:** Narrative design baseline for scenario writing; not an implemented game system.  
+**Status:** Canonical Chapter 2 outline aligned with authored Episodes 11–20; not an implemented game system.  
 **Chapter position:** Official Chapter 2, directly following Chapter 1 — SAHARA (Tasila).  
 **Episode range:** 11–20 (ten episodes).  
 **Target platforms:** Windows PC and Android.  
@@ -15,6 +15,8 @@
 - `docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_CONTINUITY_MASTER.md`
 - `docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md`
 - `docs/STORY/CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`
+- `docs/STORY/CAMPAIGN_STATE_REGISTRY.md`
+- `docs/STORY/WORLD_LOCATION_AND_TRAVEL_CONTINUITY_BIBLE.md`
 
 ---
 
