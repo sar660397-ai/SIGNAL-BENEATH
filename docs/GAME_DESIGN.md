@@ -6,7 +6,7 @@
 **Engine target:** Unreal Engine 5
 
 ## High concept
-When a leak makes extraterrestrial contact public, Vespera Bay becomes the center of a chaotic diplomatic crisis. Rey Calder, a courier with a talent for being in the wrong place at the wrong time, is pulled into the orbit of Vael, an alien ambassador whose arrival exposes the absurd machinery of human institutions.
+Across the Sahara events and their aftermath, Rey Calder uncovers an anomalous infrastructure mystery tied to the Anchor and the Ashen network. The evidence gradually widens into a public extraterrestrial disclosure crisis, with Vespera Bay becoming a major center of diplomatic conflict. Rey is drawn into the orbit of Vael, an alien ambassador whose arrival exposes the absurd machinery of human institutions.
 
 The tone combines character drama, institutional satire, mystery, and open-world adventure. All characters, dialogue, missions, and visual identity must be original.
 
@@ -24,11 +24,13 @@ The tone combines character drama, institutional satire, mystery, and open-world
 4. **Military Black Site:** restricted research complex and key evidence source.
 5. **Conference Center:** negotiations and the final public reckoning.
 
-## Four-chapter story
-- **I — THE LEAK:** the disclosure breaks; Rey's routine delivery becomes evidence.
-- **II — THE DISCLOSURE:** factions compete to control the narrative.
-- **III — STREET DIPLOMACY:** Rey and Vael navigate public pressure and covert interests.
-- **IV — THE ACCORD:** the city chooses its future relationship with the visitors.
+## Canonical four-chapter campaign
+- **I — SAHARA (Tasila):** ten-episode opening chapter. Rey and the team investigate the seismic anomaly, the infrastructure network, the Ashen operation, and the Anchor. Dmitri is rescued; the larger mystery remains unresolved.
+- **II — THE GREEN ENGINE:** direct continuation of the Chapter 1 state handoff. The energy/infrastructure mystery expands, the consequences of the Anchor become clearer, and the first major steps toward public disclosure begin.
+- **III — STREET DIPLOMACY:** the conflict expands into public life and Vespera Bay. Rey and Vael navigate public pressure, media, competing human interests, and concealed extraterrestrial agendas.
+- **IV — THE ACCORD:** the campaign's diplomatic and ethical reckoning. The city and its visitors face consequential choices about cooperation, technology, and the future relationship.
+
+The former chapter labels The Leak and The Disclosure are no longer separate chapters. Their strongest story beats are redistributed across Chapters II and III without retconning Chapter 1.
 
 Long-form ambition: 60 authored missions, 15 per chapter. This is a target, not a claim that the missions are already implemented.
 
@@ -106,8 +108,8 @@ Every major mission should contain:
 ### Scope discipline
 - No multiplayer, live-service economy, or always-online dependency is in the current scope.
 - The long-form 60-mission ambition remains a target, not a committed production count.
-- The first quality milestone remains the Harbor vertical slice. Do not expand the whole city before the slice demonstrates the intended quality bar.
-- The relationship between Chapter 1: Sahara and the Vespera Bay campaign is unresolved and is tracked in docs/CANON_DECISION_REGISTER.md. Do not merge their story continuity until that decision is made.
+- The first quality milestone remains the Harbor vertical slice. It is a production-quality benchmark for the Vespera Bay portion of the campaign, not a replacement for the completed Sahara opening. Do not expand the whole city before the slice demonstrates the intended quality bar.
+- Chapter order and story relationship are fixed by docs/CANON_DECISION_REGISTER.md: Sahara → The Green Engine → Street Diplomacy → The Accord.
 
 
 ## Reference benchmark principles
