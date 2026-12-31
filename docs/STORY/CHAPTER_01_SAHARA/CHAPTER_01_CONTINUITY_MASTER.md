@@ -211,7 +211,7 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 
 **Brannock precedence:**
 1. If `BRANNOCK_CAPTURED=true`, he is in custody and must not appear physically in E10.
-2. If `BRANNOCK_CAPTURED=false` and `BRANNOCK_ESCAPED=true`, he may appear only if the E09 route places him at the relevant location.
+2. If `BRANNOCK_CAPTURED=false`, `BRANNOCK_ESCAPED=true`, and `TRACKER_PLANTED=true`, he may appear in E10 because the E09 route establishes the lead toward the dam.
 3. If `BRANNOCK_ESCAPED=false`, do not assume he is present. Use records/intermediary evidence unless the source explicitly establishes another location.
 4. `BRANNOCK_CAPTURED=false` does not itself mean `BRANNOCK_ESCAPED=true`.
 5. If Brannock is absent in E09, preserve the incoming custody value. Set `BRANNOCK_CAPTURED=false` only if the story establishes that he is not in custody.
