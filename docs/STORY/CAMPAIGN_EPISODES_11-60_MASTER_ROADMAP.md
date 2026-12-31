@@ -259,4 +259,4 @@ Every full episode script must include:
 6. Update the character bible, location bible, timeline, state registry, and canon decision register whenever a persistent fact changes.
 7. Do not run builds, tests, playthroughs, QA, profiling, or store submissions unless separately requested.
 
-**Current status:** This roadmap defines the intended story direction for Episodes 11–60. Full scene scripts remain to be authored. No claim is made that any episode or feature is implemented in the game.
+**Current status (2027-01-01):** Full narrative design scripts for Episodes 11–60 have been authored in the chapter folders. Episodes 1–10 remain the completed Chapter 1 source material. The scripts are design documents, not proof of playable implementation. No builds, tests, playthroughs, QA, profiling, or store submissions have been run.
