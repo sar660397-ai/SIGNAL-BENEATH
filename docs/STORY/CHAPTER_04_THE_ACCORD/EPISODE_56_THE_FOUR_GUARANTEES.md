@@ -59,6 +59,15 @@ Arel endorses the principles but does not restart the paused data transfer.
 **REY:** Endorsement is not consent to every future exchange.
 **End card:** EPISODE 56 COMPLETE.
 
+
+## Playable sequence — Four-Guarantee Drafting Table (7 min)
+
+**Objective:** Turn the four guarantees into measurable obligations with named owners and review dates.  
+**Player actions:** At the drafting table, match non-coercion, verifiable exchange, civilian protection, and shared oversight to an audit measure, responsible office, public summary, and remedy.  
+**Choice:** Mark each clause complete or preserve a reservation where the evidence or enforcement mechanism is incomplete.  
+**Recovery:** The clause checklist explains the missing requirement and allows revision before the Presidents record their positions.  
+**Consequence:** All ten Presidents retain separate position and reservation records. No technical adviser signs or speaks for a country.
+
 ## Continuity
 - Four guarantees are drafted in a session attended by all ten Presidents; technical advisers support but do not replace them.
 - Visitor delegates endorse principles only; independent review remains.
