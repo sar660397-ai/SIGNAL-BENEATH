@@ -48,6 +48,15 @@ A civilian research contact confirms that a limited exchange may take place at a
 **REY:** We verify that invitation separately.
 **End card:** EPISODE 46 COMPLETE.
 
+
+## Playable sequence — Invitation Provenance Puzzle (5–6 min)
+
+**Objective:** Verify that two private invitations came through separate, legitimate handoff channels.  
+**Player actions:** Compare the neutral custodian's receipt, the public invitation reference, and the separate venue confirmation. Match document fingerprints and timestamps without entering either private venue.  
+**Choice:** Confirm both channels, confirm only one, or leave both unresolved.  
+**Recovery:** If a match is wrong, the original receipt remains available for a second comparison.  
+**Consequence:** The player establishes the number of verified channels while keeping meeting identities and venue details concealed.
+
 ## Continuity
 - Two private channels are confirmed; participants remain unknown.
 - The team does not enter or surveil undisclosed venues.
