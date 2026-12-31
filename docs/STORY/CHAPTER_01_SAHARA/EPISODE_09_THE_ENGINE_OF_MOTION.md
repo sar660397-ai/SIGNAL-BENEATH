@@ -3,7 +3,7 @@
 ## EPISODE 9: "The Engine of Motion"
 
 **Version:** 1.2 — Continuity, Engineering Accuracy, and Safety Revision  
-**Platforms:** PC and mobile (iOS, Android)  
+**Platforms:** Windows PC and Android
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.  
 **Runtime:** 24–27 minutes  
 **Learning objective:** Explain, through a symbolic interactive model, how a changing magnetic field can produce rotation in an electric motor. The player restores a pump by identifying a fictional phase-order fault in a safe, abstract control interface. Historical references: Faraday's 1821 electromagnetic rotation experiment and Tesla's 1888 induction-motor work.  
