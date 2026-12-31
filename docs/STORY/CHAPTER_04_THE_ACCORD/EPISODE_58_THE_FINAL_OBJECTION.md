@@ -1,0 +1,58 @@
+# SIGNAL BENEATH
+## CHAPTER 4: THE ACCORD
+## EPISODE 58: "THE FINAL OBJECTION"
+
+**Runtime:** 29–32 minutes | **Platforms:** Windows PC and Android  
+**Locations:** Conference Center main chamber; public observer gallery; remote Ardabil link  
+**Cast:** Rey, Mara, Halden, Ward, Vale, Laurent, Adler, Lin, Morozov, Rao, Senda, Costa, Parisa, Arel, Vael, Keth, Sirani, Kenji (remote only)  
+**Learning objective:** Test a policy proposal against its strongest objections and revise safeguards rather than dismiss criticism.
+
+## Premise
+The opposing movement presents its strongest case: uncontrolled disclosure could expose vulnerable communities, destabilize public services, encourage exploitation, and create incentives for powerful institutions to seize visitor knowledge. The friendly group must answer with enforceable safeguards, not slogans. The debate is difficult because some objections are valid. The four guarantees are revised to include staged disclosure, emergency service continuity, independent review of secrecy, and remedies for misuse. The opposing group is not erased or humiliated; its members are offered a monitored route into the agreement.
+
+## State contract
+**Reads:** all four guarantee flags, `CH4_WITNESS_NETWORK`, `CH4_CAUSE_STATUS`, `CH4_POLICY_COMPARISON`.  
+**Writes:** `CH4_FINAL_OBJECTION` = `answered_with_safeguards | partly_unanswered`; `CH4_STAGED_DISCLOSURE` = boolean; `CH4_EMERGENCY_CONTINUITY` = boolean; `CH4_SECRECY_REVIEW` = boolean; `CH4_OPPOSITION_ENTRY` = `monitored_path | declined`. Preserve prior state.  
+**Downstream:** Episode 59 negotiates the final Accord session.
+
+## S01 — "The Strongest Case" (6 min)
+**KETH:** You ask for transparency, but who protects a small community when the public demands answers? Who prevents a powerful institution from taking what it wants? Who keeps essential services running if fear spreads?
+**VALE:** Those are not imaginary risks.
+**COSTA:** But permanent secrecy also creates power without consent.
+**Interaction:** Identify the legitimate risks without accepting centralized permanent control as the only answer.
+
+## S02 — "Staged Disclosure" (5 min)
+**MARA:** Information can be released in stages, with clear reasons and review dates.
+**LAURENT:** Scientific methods must remain independent.
+**Interaction:** Add disclosure tiers with sunset review and appeal.
+
+## S03 — "Civilian Continuity" (5 min)
+**RAO:** Essential services must remain protected regardless of the political dispute.
+**JUNO:** Infrastructure operators need clear civilian procedures, not secret ownership.
+**Interaction:** Add service continuity plans, public contact points, and independent incident review.
+
+## S04 — "Reviewing Secrecy" (5 min)
+**ADLER:** Every restriction needs a reason, an owner, a review date, and a route of appeal.
+**LIN:** Originator consent must remain protected.
+**Interaction:** Build a secrecy review process that protects personal data while preventing indefinite withholding.
+
+## S05 — "The Monitored Path" (5 min)
+Keth asks whether the opposing group can enter the Accord without admitting every past decision.
+**PARISA:** Participation does not erase accountability. It creates obligations going forward and preserves independent review of past conduct.
+**WARD:** No immunity, no collective punishment.
+**Interaction:** Offer monitored participation with audit, correction, and remedy clauses.
+
+## S06 — "The Objection Remains" (4 min)
+Keth does not endorse the draft but agrees to submit it to the opposing network for review.
+**REY:** We answered the objection. We did not make it disappear.
+**End card:** EPISODE 58 COMPLETE.
+
+## Continuity
+- Opposing arguments are treated seriously.
+- Safeguards answer risks without granting permanent secrecy.
+- Opposing group is offered a monitored path, not erased.
+- Independent visitor civilization retains autonomy.
+- Kenji remains remote-only.
+
+## Production notes
+Debate choices should revise clauses visibly. No forced consensus. Narrative design only.
