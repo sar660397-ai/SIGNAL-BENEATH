@@ -149,7 +149,9 @@ The story must preserve the declared genre rather than becoming a sequence of po
 
 ## Chapter 3–4 mission gameplay floor
 
-Every diplomacy-heavy episode must contain playable activity beyond reading documents or selecting dialogue. The mission design should combine, as appropriate:
+Every diplomacy-heavy episode must contain playable activity beyond reading documents or selecting dialogue.
+
+- Gameplay expansion sequences added to authored scripts are integrated into the existing episode runtime target; do not simply stack their listed minutes on top of the episode's declared runtime. Reconcile scene timing whenever an episode is revised. The mission design should combine, as appropriate:
 
 1. A traversal or location-exploration sequence with a clear spatial objective.
 2. An investigation interaction: evidence comparison, route reconstruction, environmental observation, archive search, or a bounded logic puzzle.
