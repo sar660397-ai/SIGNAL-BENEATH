@@ -63,6 +63,15 @@ A clerk reports that one attachment referenced in the signed minutes is missing 
 **REY:** Don't fill it with a guess.
 **End card:** EPISODE 38 COMPLETE.
 
+
+## Playable sequence — Three-Station Negotiation Map (6 min)
+
+**Objective:** Build a balanced first-session record from evidence, originator consent, and civilian safeguards.  
+**Player actions:** Move between three chamber stations: evidence provenance, contact consent, and civilian protection. Match each proposal to its source and identify which statements are confirmed, attributed, or unresolved.  
+**Choice:** Prioritize rapid agreement on process or preserve a longer record of dissent before voting.  
+**Recovery:** Incorrect matches return to the source card with a plain-language explanation; they do not erase the President's stated position.  
+**Consequence:** The final board updates process consensus and witness testimony while preserving every President's individual position.
+
 ## Branch and continuity
 - The ten-country list and order remain fixed.
 - Leader dialogue is English.
