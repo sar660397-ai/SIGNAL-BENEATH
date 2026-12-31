@@ -8,11 +8,11 @@
 **Learning objective:** Understand mediation, neutrality, and the difference between facilitating dialogue and endorsing an outcome.
 
 ## Premise
-Sirani convenes a carefully bounded mediation meeting at a fictional independent visitor sanctuary. The sanctuary is not a military site and is not located inside a real protected habitat. Sirani's community refuses to become a voting bloc. Both principal movements are invited to present one concern and one verifiable concession. The friendly side offers independent review of its data methods; the opposing side offers a time-limited audit of one restricted decision. The meeting does not resolve the conflict, but it creates a channel that neither side controls.
+Sirani convenes a carefully bounded mediation meeting at a fictional independent visitor sanctuary. The sanctuary is not a military site and is not located inside a real protected habitat. Sirani's community refuses to become a voting bloc. Both principal movements are invited to present one concern and one verifiable concession. The Open-Exchange Network offers independent review of its data methods; the Controlled-Disclosure Network offers a time-limited audit of one restricted decision. The meeting does not resolve the conflict, but it creates a channel that neither side controls.
 
 ## State contract
 **Reads:** `CH4_PARTNER_PAUSE`, `CH4_NONCOERCION_TEST`, `CH4_INDEPENDENT_TESTIMONY`.  
-**Writes:** `CH4_MEDIATION` = `opened | declined`; `CH4_FRIENDLY_CONCESSION` = `method_audit`; `CH4_OPPOSING_CONCESSION` = `limited_decision_audit | none`; `CH4_INDEPENDENT_NEUTRALITY` = boolean. Preserve prior state.  
+**Writes:** `CH4_MEDIATION` = `opened | declined`; `CH4_OPEN_EXCHANGE_CONCESSION` = `method_audit`; `CH4_CONTROLLED_DISCLOSURE_CONCESSION` = `limited_decision_audit | none`; `CH4_INDEPENDENT_NEUTRALITY` = boolean. Preserve prior state.  
 **Downstream:** Episode 55 uses the limited audit and remaining institutional leverage.
 
 ## S01 — "The Sanctuary Rule" (4 min)
@@ -27,7 +27,7 @@ Sirani convenes a carefully bounded mediation meeting at a fictional independent
 **Interaction:** Match each concern to a concrete risk.
 
 ## S03 — "One Concession Each" (5 min)
-The friendly group offers a method audit by an independent team. The opposing group offers a time-limited audit of one restricted decision, without revealing personal data.
+The Open-Exchange Network offers a method audit by an independent team. The Controlled-Disclosure Network offers a time-limited audit of one restricted decision, without revealing personal data.
 **ELARA:** The audit must have a scope and a deadline.
 **KETH:** We can agree to one review, not blanket access.
 **Interaction:** Draft the audit terms.
@@ -44,7 +44,7 @@ The parties agree to a follow-up meeting under the neutral custodian's rules. Th
 **Interaction:** Record the limited outcome.
 
 ## S06 — "The Last Lever" (4 min)
-A notice arrives that the opposing movement still controls access to several institutional records needed for the audit.
+A notice arrives that the Controlled-Disclosure Network still controls access to several institutional records needed for the audit.
 **JUNO:** They still hold the keys to the paperwork.
 **REY:** Then we need another lawful route to the same facts.
 **End card:** EPISODE 54 COMPLETE.
@@ -53,7 +53,7 @@ A notice arrives that the opposing movement still controls access to several ins
 - Independent civilization remains neutral and unaffiliated.
 - Mediation creates a channel, not a settlement.
 - Friendly partner pause remains respected.
-- Opposing side offers a limited audit, not full transparency.
+- Controlled-Disclosure Network offers a limited audit, not full transparency.
 - Kenji remains remote-only.
 
 ## Production notes
