@@ -49,6 +49,15 @@ A public register is published with consent status, claim scope, and review stat
 **KENJI (remote):** The public copy and the restricted custody copy are separate.
 **End card:** EPISODE 57 COMPLETE.
 
+
+## Playable sequence — Sabalan–Shirvan Witness Route (7 min)
+
+**Objective:** Build a consent-based evidence chain across the Sabalan archive and Shirvan field context.  
+**Player actions:** Travel with authorized local guides between the fictional research point, the approved archive desk, and a marked Shirvan observation area. Match the archive custody record, geological context, and a consented local witness account.  
+**Choice:** Publish a limited context summary or keep the local testimony private while the independent review continues.  
+**Recovery:** If one source is unavailable, the player records the gap and continues with the remaining independent sources.  
+**Consequence:** Sabalan and Shirvan review states are written separately; no community is pressured to endorse the Accord.
+
 ## Continuity
 - Witness network is voluntary and consent-based.
 - Sabalan custody and Shirvan context are independently reviewed.
