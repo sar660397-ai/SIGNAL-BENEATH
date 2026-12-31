@@ -105,6 +105,7 @@ The root Game Design defines the Vespera Bay campaign and the four-chapter arc T
 - [x] Chapter 2 state-consumption contract created for all registered Chapter 1 flags.
 - [x] Current Windows PC and Android scope reconciled across all ten episode headers.
 - [x] Existing accessibility, audio, visual, voice, and cinematic standards identified as canonical.
-- [x] Canonical campaign order approved and recorded: Chapter 1 — Sahara; Chapter 2 — The Green Engine; Chapter 3 — Street Diplomacy; Chapter 4 — The Accord.\n- [x] Vespera Bay is retained as a major setting in the later campaign; The Leak and The Disclosure are redistributed as story arcs across Chapters 2–3.
+- [x] Canonical campaign order approved and recorded: Chapter 1 — Sahara; Chapter 2 — The Green Engine; Chapter 3 — Street Diplomacy; Chapter 4 — The Accord.
+- [x] Vespera Bay is retained as a major setting in the later campaign; The Leak and The Disclosure are redistributed as story arcs across Chapters 2–3.
 
 This remains a documentation-only review. No build, test, playthrough, QA, profiling, or store validation was performed. No paid services were used.
