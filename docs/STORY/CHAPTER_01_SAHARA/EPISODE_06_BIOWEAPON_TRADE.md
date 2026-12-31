@@ -3,7 +3,7 @@
 ## EPISODE 6: "Bioweapon Trade"
 
 **Version:** 1.2 — Continuity and Safety Revision  
-**Platforms:** Windows PC, Android  
+**Platforms:** Windows PC and Android
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 25–28 minutes  
 **Learning Objective:** Apply research ethics, informed-consent principles, and institutional biosafety governance. The player reviews authorization records, identifies a serious compliance failure, and chooses an accountable reporting and containment route.  
