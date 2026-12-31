@@ -49,18 +49,24 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Audio bus routing, spatialization, attenuation, occlusion, reverb zones, dialogue ducking, dynamic-range presets, and headphone/stereo/supported surround mixes.
 - Dolby Atmos-compatible delivery investigation and platform/licensing verification before any Atmos support or certification claim.
 - Environment modular kits, material library, lighting presets, weather, ambience, and streaming rules.
-- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.\n- A bounded living-world prototype: schedule-driven NPC routines, event reactions, and distance-based simulation tiers.\n- Evidence graph and journal presentation with provenance and confidence states.\n- Data-driven faction relationships kept separate from individual character trust.
+- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.
+- A bounded living-world prototype: schedule-driven NPC routines, event reactions, and distance-based simulation tiers.
+- Evidence graph and journal presentation with provenance and confidence states.
+- Data-driven faction relationships kept separate from individual character trust.
 - Accessibility, subtitles, dialogue presentation, input remapping, and save reliability.
 - Asset provenance, licensing, naming, source control, and review gates.
 
-## Phase 5 — Full world and campaign\n- Use World Partition/HLOD selectively for the Windows PC world after map scale is approved; use a separately profiled streaming strategy for Android.\n- Add authored day/night and weather variations only where they support mission readability and narrative state.
+## Phase 5 — Full world and campaign
+- Use World Partition/HLOD selectively for the Windows PC world after map scale is approved; use a separately profiled streaming strategy for Android.
+- Add authored day/night and weather variations only where they support mission readability and narrative state.
 - Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to the approved art standard.
 - Connect districts through streaming and authored traversal routes.
 - Produce four chapters and the planned 60-mission campaign in approved production batches.
 - Maintain character, costume, prop, location, and story continuity.
 - Add story-state-dependent world changes, crowd responses, radio/PA variations, and environmental staging.
 
-## Phase 6 — Platform optimization\n- Establish named minimum, recommended, and high-end device tiers before setting numeric performance targets.
+## Phase 6 — Platform optimization
+- Establish named minimum, recommended, and high-end device tiers before setting numeric performance targets.
 - Separate Windows PC and Android quality profiles.
 - Set device-tier budgets for memory, texture streaming, geometry, shadows, lighting, crowds, effects, and audio.
 - Profile frame pacing, loading, input latency, thermal behavior, stability, and audio voice/memory budgets on representative devices.
@@ -73,7 +79,10 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Save migration and recovery policy.
 - Final platform certification and release candidate review.
 
-## Production gates\n\n**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The Sahara/Tasila chapter and Vespera Bay campaign relationship must be resolved in the Canon Decision Register before a new scenario is written that crosses them.\n
+## Production gates
+
+**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The Sahara/Tasila chapter and Vespera Bay campaign relationship must be resolved in the Canon Decision Register before a new scenario is written that crosses them.
+
 - **Gate A — Concept:** approved character sheets, district mood boards, voice references, and visual target.
 - **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, and collision.
 - **Gate C — Scene:** acting, cinematography, lighting, sound, gameplay transition, and narrative continuity.
