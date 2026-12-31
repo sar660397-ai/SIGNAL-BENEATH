@@ -4,7 +4,7 @@
 
 **Runtime:** 28–32 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Conference Center; harbor departure boulevard; civic press steps  
-**Cast:** Rey, Mara, Juno, Halden, all ten fictional national leaders, delegation advisers, Vael, Sirani, Kenji (remote only)  
+**Cast:** Rey, Mara, Juno, Halden, all ten fictional national Presidents, delegation advisers, Vael, Sirani, Kenji (remote only)  
 **Learning objective:** Understand diplomatic signaling, public statements, and the difference between a failed meeting and a continuing negotiation channel.
 
 ## Premise
@@ -23,16 +23,16 @@ The summit closes without a final agreement. The leaders leave in distinct, auth
 
 ## Scene S02 — "Ten Departures" (12 min)
 Distinct sequences, not a repeated montage:
-1. **United States — Ward:** leaves through the riverside gate after a short conversation with civilian observers; says, "The channel remains open, but the proof must travel with it."
-2. **United Kingdom — Vale:** departs via the north service court, pausing to review the public correction notice; says, "A cautious process is still a process."
-3. **France — Laurent:** exits from the east garden steps with the scientific adviser; says, "The question remains open, and must remain scientific."
-4. **Germany — Adler:** walks through the central colonnade beside the standards envoy; says, "We have not agreed on the result, but we can still audit the record."
-5. **China — Lin:** leaves by the south fountain route after a formal host exchange; says, "Sovereignty remains a necessary condition."
-6. **Russia — Morozov:** departs from the west archive steps following a brief press statement; says, "Reciprocity has not yet been secured."
-7. **India — Rao:** takes the harbor garden walkway and speaks with local service representatives; says, "People will judge what changes in their daily lives."
-8. **Japan — Senda:** leaves through the east transit pavilion with the reproducibility team; says, "The next comparison must be independent."
-9. **Brazil — Costa:** departs along the south quay after meeting community observers; says, "No one should mistake silence for consent."
-10. **Iran — Mehr:** leaves last through the north garden arch with the civilian science delegation; says, "The evidence remains connected to the people who gathered it."
+1. **United States — President Eleanor Ward:** leaves through the riverside gate after a short conversation with civilian observers; says, "The channel remains open, but the proof must travel with it."
+2. **United Kingdom — President Adrian Vale:** departs via the north service court, pausing to review the public correction notice; says, "A cautious process is still a process."
+3. **France — President Camille Laurent:** exits from the east garden steps with the scientific adviser; says, "The question remains open, and must remain scientific."
+4. **Germany — President Markus Adler:** walks through the central colonnade beside the standards envoy; says, "We have not agreed on the result, but we can still audit the record."
+5. **China — President Lin Wei:** leaves by the south fountain route after a formal host exchange; says, "Sovereignty remains a necessary condition."
+6. **Russia — President Alexei Morozov:** departs from the west archive steps following a brief press statement; says, "Reciprocity has not yet been secured."
+7. **India — President Anika Rao:** takes the harbor garden walkway and speaks with local service representatives; says, "People will judge what changes in their daily lives."
+8. **Japan — President Haruto Senda:** leaves through the east transit pavilion with the reproducibility team; says, "The next comparison must be independent."
+9. **Brazil — President Marina Costa:** departs along the south quay after meeting community observers; says, "No one should mistake silence for consent."
+10. **Iran — President Darya Mehr:** leaves last through the north garden arch with the civilian science delegation; says, "The evidence remains connected to the people who gathered it."
 Each official vehicle displays its correct national flag. Each leader's closed symbolic command case is carried by a protocol aide as a non-operational diplomatic prop. No operational security details are shown.
 
 ## Scene S03 — "Private Assessments" (5 min)
