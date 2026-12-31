@@ -2,8 +2,8 @@
 ## CHAPTER 1: SAHARA
 ## Chapter Continuity Master
 
-**Document version:** 1.1  
-**Status:** Consolidated from the episode files currently present in the repository.  
+**Document version:** 1.2  
+**Status:** Consolidated through Episode 5 from the episode files currently present in the repository.  
 **Scope:** Canonical character availability, persistent story state, cross-episode dependencies, unresolved source gaps, and Chapter 2 handoff.
 
 This document is the chapter-level reference for continuity. Episode scripts remain authoritative for scene staging and dialogue. If a script conflicts with this document, reconcile the discrepancy in the relevant episode and update this master; do not silently reinterpret a previously established player choice.
@@ -18,13 +18,14 @@ The following episode files were present in `docs/STORY/CHAPTER_01_SAHARA/` when
 - Episode 2 — `EPISODE_02_THE_DAM_BREAK.md`
 - Episode 3 — `EPISODE_03_BROTHERS_SHADOW.md`
 - Episode 4 — `EPISODE_04_DESERT_CLINIC.md`
+- Episode 5 — `EPISODE_05_SIGNAL_IN_THE_DUST.md`
 - Episode 6 — `EPISODE_06_BIOWEAPON_TRADE.md`
 - Episode 7 — `EPISODE_07_SOLAR_FIELD.md`
 - Episode 8 — `EPISODE_08_COLD_CHAIN.md`
 - Episode 9 — `EPISODE_09_THE_ENGINE_OF_MOTION.md`
 - Episode 10 — `EPISODE_10_BENEATH_THE_DAM.md`
 
-**Source gap:** Episode 5 was not present in this chapter directory when this document was updated. Its full definitions must not be reconstructed from memory or inferred from downstream references. Episode 4 has now been restored as version 1.4; its canonical flags and dependencies are registered below.
+**Source status:** Episode 5 is now present as version 1.1, revised for continuity, historical accuracy, and non-graphic presentation. Episode 4 remains version 1.4. Canonical E05 flags and dependencies are registered below.
 
 ---
 
@@ -128,16 +129,22 @@ Canonical source: `EPISODE_04_DESERT_CLINIC.md`, version 1.4.
 
 **Flag independence:** `SAMIR_ARRESTED` and `WAREHOUSE_LEAD` are independent. A warehouse lead may be established from records even if Samir is arrested or refuses to cooperate. `INFORMANT_ALIVE=false` means unavailable/unconfirmed, not dead.
 
-### Episode 5 — Source file missing
+### Episode 5 — Signal in the Dust
 
-The E05 source is not currently present in the chapter directory. Downstream scripts refer to the following E05-originating state:
+Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 
-| Flag | Known downstream meaning | Status |
+| Flag | Type / values | Meaning and downstream use |
 |---|---|---|
-| `BRANNOCK_ESCAPED` | Whether Brannock escaped; affects whether his logistics network remains active and whether a later physical encounter is possible. | E05 source definition unavailable; preserve as an externally defined boolean until recovered. |
-| `PRESSURE_TEST_KNOWN` | Whether the team knows the scheduled pressure test is associated with the full moon. | E05 source definition unavailable; preserve as an externally defined boolean until recovered. |
+| `YARD_OUTCOME` | Enum: `direct`, `talk`, `none` | Derived from E03's mutually exclusive `YARD_FIGHT` / `YARD_TALK`; the legacy `lethal` value is invalid. |
+| `INFORMANT_COOPERATES` | Boolean | True only when the available E04 informant supplies the optional access lead. Defaults false. |
+| `SIGNAL_DECODED` | Boolean | True after the Morse learning sequence is completed. |
+| `ROUTE` | Enum: `road`, `well` | Always set by the E05 route choice. |
+| `WELL_MARK_FOUND` | Boolean | True only when the well route documents the three-line mark. E09 may use it as a second source. |
+| `PRESSURE_TEST_KNOWN` | Boolean | True only when Brannock or independently verified records disclose the planned dam pressure test. The information is initially an unverified lead. E10 reads it. |
+| `BRANNOCK_ESCAPED` | Boolean | Explicitly set in E05. True means he departed during the records branch; false means he did not escape during this episode, not that he was arrested or remains in custody. E06–E10 read it. |
+| `NETWORK_ACTION` | Enum: `warn`, `false_order`, `shutdown` | Final communications choice. The false order is addressed to Ashen only; authorities retain the original evidence. |
 
-Do not infer that `BRANNOCK_ESCAPED=true` means Brannock must appear in every later scene. Do not infer that false means he has been captured.
+**Continuity rules:** `VIKTOR_SOLO=true` means Viktor is absent from the E05 field team; Elara coordinates the approach. Kenji remains remote. `INFORMANT_ALIVE` and `WAREHOUSE_LEAD` are independent. `BRANNOCK_ESCAPED=false` does not imply capture or custody. Brannock's statement about Dmitri is an unverified lead until corroborated. The legacy `YARD_OUTCOME=lethal` is not accepted; E03's `YARD_FIGHT` is a direct-confrontation route label, not a casualty state.
 
 ### Episode 6 — Bioweapon Trade
 
@@ -249,7 +256,7 @@ Do not infer that `BRANNOCK_ESCAPED=true` means Brannock must appear in every la
 | E03 | `HAMID_HELPED`, `DMITRI_MEMORY` | E09 and later narrative | Distinguish local assistance from personal recollection. |
 | E03 | `YARD_FIGHT`, `YARD_TALK`, `VIKTOR_SOLO`, `VIKTOR_LEADS` | E04, E06–E10 | Respect mutual exclusion and roster availability. |
 | E04 | `INFORMANT_ALIVE`, `WAREHOUSE_LEAD` | E05 | Contact availability and warehouse-location knowledge are separate states; false informant availability does not imply death. |
-| E05 | `BRANNOCK_ESCAPED`, `PRESSURE_TEST_KNOWN` | E06–E10 | E05 source file missing; downstream meanings are known, original setting conditions are not. |
+| E05 | `BRANNOCK_ESCAPED`, `PRESSURE_TEST_KNOWN`, `NETWORK_ACTION`, `ROUTE`, `WELL_MARK_FOUND` | E06–E10, E09 | Preserve explicit E05 branch conditions; false escape state is not custody. |
 | E06 | `CASE_ROUTE`, `REINHARDT_ALLY`, `CONTAINMENT_CHOICE) | E07, Chapter 2, E09 | Preserve exact enum values and evidence/custody implications. |
 | E07 | `SANDLINE_LINK`, `FEED_SOURCE` | E08, Chapter 2 | Confirmed evidence vs unconfirmed lead; exact feed enum. |
 | E07 | `NADIR_TESTIFIES` | E09, E10 | True only after explicit agreement to testify. |
@@ -322,7 +329,7 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 
 ## 7. Open continuity tasks (do not silently resolve)
 
-1. Restore or locate the approved E05 source and confirm the exact conditions that set `BRANNOCK_ESCAPED` and `PRESSURE_TEST_KNOWN`.
+1. Reconcile any downstream episode references to E05's canonical `NETWORK_ACTION`, `ROUTE`, `WELL_MARK_FOUND`, and Brannock-state definitions.
 2. Confirm the exact identifier of E01's north/east observation flag.
 3. Confirm the precise setting point and meaning of `DEPOT_KNOWN` in E03.
 4. Confirm the exact E07 branch definition for `CONTRACTOR_ESCAPED`.
