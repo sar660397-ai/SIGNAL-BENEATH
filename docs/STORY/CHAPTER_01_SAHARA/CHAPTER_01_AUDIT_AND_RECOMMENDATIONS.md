@@ -1,9 +1,9 @@
 # SIGNAL BENEATH — Chapter 1: Sahara
 ## Continuity Audit and Improvement Recommendations
 
-**Audit revision:** 1.1  
+**Audit revision:** 1.2  
 **Coverage:** Episodes 1–10 and the Chapter Continuity Master  
-**Status:** Narrative/document review completed; production validation not performed.
+**Status:** Narrative/document continuity baseline updated; production validation not performed.
 
 ## 1. Overall assessment
 
@@ -35,10 +35,10 @@ The unresolved identities and affiliations of Thalen, Seraphine, Malachar, the S
 - **Episode 9:** Connected WELL_MARK_FOUND to the safehouse-location investigation and preserved Brannock's pre-existing custody state.
 - **Episode 10:** Made Dmitri's safe transfer explicit on every branch, set DMITRI_INJURED=false throughout, and corrected the Viktor-solo reunion staging.
 
-## 3. Remaining improvements recommended
+## 3. Improvements applied in revision 1.2
 
-### Priority 1 — Chapter chronology and travel continuity
-Create a canonical day/time ledger for all ten episodes. The current scripts provide scene-level times, but not a complete chapter calendar or consistent travel-duration model. In particular, explicitly record the elapsed time between:
+### Completed — Chapter chronology and travel continuity
+Created `CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md` with a relative D1–D9 chapter ledger, transition rules, a Tasila location register, and character-presence constraints. Exact dates, map scale, and numeric travel durations remain TBD rather than fabricated. The E06-to-E07 transition is standardized as later on D6.
 - E03 ending and E04's night opening;
 - E04's afternoon ending and E05's night opening;
 - E05's dawn ending and E06's early-morning opening;
@@ -46,13 +46,13 @@ Create a canonical day/time ledger for all ten episodes. The current scripts pro
 - E08's morning ending and E09's morning opening;
 - E09's night ending and E10's dawn opening.
 
-Do not invent dates or a full-moon date until the intended chapter duration is chosen. The pressure-test reference in E05 and E10 should eventually be placed on that same calendar.
+The pressure-test reference remains a relative timeline item; exact calendar dates and lunar phase remain undecided.
 
-### Priority 1 — Brannock custody as a persistent state
+### Retained invariant — Brannock custody as a persistent state
 Keep BRANNOCK_ESCAPED and BRANNOCK_CAPTURED separate in every future episode. E05 now establishes formal authority custody on the non-escape branches; E09 must preserve it unless a documented later event changes custody. E10 must never stage a captured Brannock physically.
 
-### Priority 1 — Chapter 2 state-consumption table
-Before drafting Chapter 2, map the first use of every Chapter 1 ending state, especially:
+### Completed — Chapter 2 state-consumption table
+Created `../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`, mapping mandatory ending states and the Chapter 1 persistent registry to Chapter 2 first-use requirements. This is a handoff contract, not a Chapter 2 script.
 - ANCHOR_STATE
 - CHAPTER_1_OUTCOME
 - DMITRI_RESCUED
@@ -69,16 +69,16 @@ Before drafting Chapter 2, map the first use of every Chapter 1 ending state, es
 - CIPHER_L1
 - OBSERVATION_DIRECTION
 
-### Priority 2 — State registry hygiene
+### Retained requirements — State registry hygiene
 - CONTRACTOR_ESCAPED is currently true in every E07 route. It is valid as a warning state but does not branch; consider replacing it with an additional CONTRACTOR_IDENTITY_KNOWN flag if a later episode needs to distinguish evidence quality.
 - CROWD_PANIC, DIAGRAM_CORRECT, SIGNAL_DECODED, PHOTON_LESSON_DONE, COLD_CHAIN_LESSON_DONE, and TRACKER_DECODED should be retained as learning/scene states, but should not acquire new story consequences unless those are explicitly authored.
 - Keep all booleans explicitly initialized and all enums constrained to their declared values.
 - Avoid adding duplicate flags for the same fact. In particular, do not use BRANNOCK_ESCAPED as a substitute for custody, location, or network activity.
 
-### Priority 2 — Character and location bible
-Create a compact reference for each recurring character's age range, appearance, voice, relationships, current knowledge, and last known location. Add a location map with approximate travel times between Tasila's clinic, railway district, telegraph station, port, solar field, pump station, and dam. This will reduce continuity drift as the chapter expands.
+### Completed baseline — Character and location bible
+The new timeline/location bible records known roles, presence constraints, location relationships, and unresolved map data. Exact supporting-character appearance/voice sheets and numeric travel times remain TBD where the scripts do not establish them.
 
-### Priority 2 — Learning design
+### Retained requirements — Learning design
 Maintain a consistent learning loop in each episode:
 1. short narrative explanation;
 2. accessible interactive demonstration;
@@ -88,17 +88,17 @@ Maintain a consistent learning loop in each episode:
 
 Keep real medical, electrical, biological, and dam-safety decisions with qualified professionals. Player-facing technical puzzles should remain conceptual and fictional.
 
-### Priority 3 — Platform and production specification
-The episode documents currently vary in platform wording. Consolidate the release target in one production specification and distinguish planned platforms from platforms actually validated. Define PC input parity, Android touch layout, iOS scope, text scaling, subtitles, color-independent cues, save transfer, performance tiers, and store-rating declarations centrally.
+### Completed — Platform scope reconciliation
+Root project documents and the project descriptor consistently define Windows PC and Android as current targets. Episode headers are being normalized to those targets. iOS is outside current scope. Technical implementation and device validation remain unverified.
 
-### Priority 3 — Audio, visual, and localization bible
-Set shared standards for subtitle timing, radio voice processing, loudness targets, UI typography, color accessibility, naming/transliteration, and localization. Current episode-specific notes are useful but do not yet form one enforceable chapter-wide specification.
+### Existing standards — Audio, visual, and localization
+The repository already contains cinematic, spatial-audio, voice/performance, and world-art standards. These remain authoritative; episode-specific notes must not contradict them. Numeric mastering and device budgets remain subject to later measurement.
 
-## 4. Review limitations
+## 4. Blocking canon decision
 
-This review is based on the written episode files and continuity documentation. It does not claim that the game has been built, compiled, played, tested, performance-profiled, or submitted to any store. No tests, builds, QA runs, or paid services were started.
+The root Game Design defines the Vespera Bay campaign and the four-chapter arc The Leak / The Disclosure / Street Diplomacy / The Accord. The ten-episode story package is Chapter 1: Sahara in Tasila and ends by naming Chapter 2: The Green Engine. Their relationship is not established. `docs/CANON_DECISION_REGISTER.md` records this as a blocking story-owner decision and preserves both packages without a silent retcon.
 
-## 5. Completion criteria before Chapter 2
+## 5. Review limitations and completion criteria
 
 - Chapter 1 timeline and travel ledger approved.
 - Character and location bible established.
