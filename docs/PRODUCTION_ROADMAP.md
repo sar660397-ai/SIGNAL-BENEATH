@@ -25,6 +25,12 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Mission state restoration and save migration.
 - Journal and evidence records.
 
+### Phase 2 exit criteria
+- Typed persistent-state contract with explicit defaults, enum domains, and mutually exclusive branch validation.
+- Save schema migration plan and active mission restoration design.
+- Evidence provenance and journal data model.
+- Mission state read/write contracts documented for every authored branch.
+
 ## Phase 3 — Cinematic vertical slice: Harbor
 - Build a compact Harbor blockout with final composition and readable traversal.
 - Create hero props, modular container yard, repair shed, customs gate, damaged container, and pursuit route.
@@ -34,23 +40,27 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Deliver the Harbor first-contact mission with persistent narrative choice consequences.
 - Define PC and Android visual/performance profiles from representative hardware.
 
+### Phase 3 exit criteria
+- A compact Harbor sequence demonstrates traversal, interaction, dialogue consequences, investigation, one authored cinematic beat, save/load continuity, and PC/Android presentation intent.
+- No full-city scope expansion until the slice is reviewed against the quality gates.
+
 ## Phase 4 — Production quality pipeline
 - Character LODs, facial animation pipeline, retargeting, IK, locomotion, and cinematic animation workflow.
 - Audio bus routing, spatialization, attenuation, occlusion, reverb zones, dialogue ducking, dynamic-range presets, and headphone/stereo/supported surround mixes.
 - Dolby Atmos-compatible delivery investigation and platform/licensing verification before any Atmos support or certification claim.
 - Environment modular kits, material library, lighting presets, weather, ambience, and streaming rules.
-- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.
+- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.\n- A bounded living-world prototype: schedule-driven NPC routines, event reactions, and distance-based simulation tiers.\n- Evidence graph and journal presentation with provenance and confidence states.\n- Data-driven faction relationships kept separate from individual character trust.
 - Accessibility, subtitles, dialogue presentation, input remapping, and save reliability.
 - Asset provenance, licensing, naming, source control, and review gates.
 
-## Phase 5 — Full world and campaign
+## Phase 5 — Full world and campaign\n- Use World Partition/HLOD selectively for the Windows PC world after map scale is approved; use a separately profiled streaming strategy for Android.\n- Add authored day/night and weather variations only where they support mission readability and narrative state.
 - Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to the approved art standard.
 - Connect districts through streaming and authored traversal routes.
 - Produce four chapters and the planned 60-mission campaign in approved production batches.
 - Maintain character, costume, prop, location, and story continuity.
 - Add story-state-dependent world changes, crowd responses, radio/PA variations, and environmental staging.
 
-## Phase 6 — Platform optimization
+## Phase 6 — Platform optimization\n- Establish named minimum, recommended, and high-end device tiers before setting numeric performance targets.
 - Separate Windows PC and Android quality profiles.
 - Set device-tier budgets for memory, texture streaming, geometry, shadows, lighting, crowds, effects, and audio.
 - Profile frame pacing, loading, input latency, thermal behavior, stability, and audio voice/memory budgets on representative devices.
@@ -63,11 +73,11 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Save migration and recovery policy.
 - Final platform certification and release candidate review.
 
-## Production gates
+## Production gates\n\n**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The Sahara/Tasila chapter and Vespera Bay campaign relationship must be resolved in the Canon Decision Register before a new scenario is written that crosses them.\n
 - **Gate A — Concept:** approved character sheets, district mood boards, voice references, and visual target.
 - **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, and collision.
 - **Gate C — Scene:** acting, cinematography, lighting, sound, gameplay transition, and narrative continuity.
 - **Gate D — Platform:** measured PC and Android performance and stability on representative hardware.
 - **Gate E — Release:** accessibility, localization, legal/licensing, ratings, store, and support readiness.
 
-A gate is complete only when its deliverables exist and have been reviewed. No phase is considered finished solely because its documentation is written.
+A gate is complete only when its deliverables exist and have been reviewed. No phase is considered finished solely because its documentation is written. The added living-world, evidence, faction, weather, and rendering systems remain planned until their implementation and review evidence exist.
