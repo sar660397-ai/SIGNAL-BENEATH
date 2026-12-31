@@ -50,6 +50,15 @@ A smaller feature remains reproducible. It is not enough to establish origin, bu
 **KENJI (remote):** The updated record clearly separates the confirmed interval from the unresolved interpretation.
 **End card:** EPISODE 52 COMPLETE.
 
+
+## Playable sequence — Independent Replication Review (6–7 min)
+
+**Objective:** Test the timing claim using the documented method and identify the missing normalization note.  
+**Player actions:** Compare the two source records, align the timestamps, and select the correct normalization assumptions. The player sees that one version of the pattern is reproducible while the strongest claim is not.  
+**Choice:** Report partial support or state that the strongest claim was not reproduced.  
+**Recovery:** A method card allows a second attempt; it does not reveal a false positive.  
+**Consequence:** Credibility is updated honestly. The episode treats a scientific setback as meaningful rather than hiding it to preserve a network's reputation.
+
 ## Continuity
 - Open-Exchange Network suffers a meaningful scientific setback.
 - Correction is public; no fabricated success.
