@@ -27,18 +27,18 @@ Parisa reads the four guarantees into the record:
 
 ## S02 — "The Final Objections" (6 min)
 **KETH:** We still believe some information must remain restricted.
-**WARD:** Restrictions can exist, but they must be justified and reviewed.
-**LIN:** Originator consent remains essential.
-**COSTA:** Communities need a way to challenge decisions.
-**MEHR:** No country or visitor group owns the process.
+**PRESIDENT WARD:** Restrictions can exist, but they must be justified and reviewed.
+**PRESIDENT LIN:** Originator consent remains essential.
+**PRESIDENT COSTA:** Communities need a way to challenge decisions.
+**PRESIDENT MEHR:** No country or visitor group owns the process.
 **Interaction:** Add a narrowly defined, reviewable restriction clause.
 
 ## S03 — "The Monitored Commitment" (5 min)
 The participants accept the monitored transparency provisions after the safeguards are specified. Their decision is recorded as an individual or separately mandated commitment, not as membership in a national bloc.
-**VALE:** We accept the audit and review process.
-**LAURENT:** We reserve our position on the disclosure timetable.
-**MOROZOV:** The reciprocal standard must apply to every signatory.
-**RAO:** Civilian service protections must be measurable.
+**PRESIDENT VALE:** We accept the audit and review process.
+**PRESIDENT LAURENT:** We reserve our position on the disclosure timetable.
+**PRESIDENT MOROZOV:** The reciprocal standard must apply to every signatory.
+**PRESIDENT RAO:** Civilian service protections must be measurable.
 **Interaction:** Record each reservation and its review date.
 
 ## S04 — "Independent by Choice" (4 min)
@@ -58,7 +58,7 @@ In either branch, individuals from either concealed network may accept the revie
 **Interaction:** Review signatory scope and the public summary.
 
 ## S06 — "Phase One" (4 min)
-The Accord enters Phase One: independent custody, staged disclosure review, civilian complaint channel, and first audit schedule.
+If `CH4_ACCORD_STATUS = adopted`, the Accord enters full Phase One: independent custody, staged disclosure review, civilian complaint channel, and first audit schedule. If `provisional`, the interim instrument enters limited Phase One: independent custody, non-coercion protections, a civilian complaint channel, and review of the outstanding clauses before full activation.
 **HALDEN:** It takes effect under the published timetable.
 **REY:** Then the work begins.
 **End card:** EPISODE 59 COMPLETE.
