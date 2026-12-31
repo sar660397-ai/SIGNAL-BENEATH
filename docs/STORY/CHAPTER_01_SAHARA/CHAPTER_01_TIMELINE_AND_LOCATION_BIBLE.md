@@ -18,7 +18,7 @@
 | Relative day | Episode | Canonical sequence | Continuity note |
 |---|---|---|---|
 | D1 | E01 — Silent Tremor | Pre-dawn at Rey's room; daytime investigation; evening cipher; night rooftop | The first anomaly and three-line mark are established. |
-| D2 | E02 — The Dam Break | Late-morning town response; authorized dam visit; evening/night episode close | Follows E01's night close on the next relative day. |
+| D2 | E02 — The Dam Alert | Late-morning town response; authorized dam visit; evening/night episode close | Follows E01's night close on the next relative day. |
 | D3 | E03 — Brother's Shadow | Early morning through late afternoon: Viktor's room, market, depot, rail yard, brother decision | E04 begins later the same night. |
 | D3 night → D4 afternoon | E04 — Desert Clinic | Night ward opening; supply investigation; daytime clinic and allocation decision; afternoon close | This episode crosses midnight. Its ending is D4 afternoon, not D3. |
 | D4 night → D5 dawn | E05 — Signal in the Dust | Night telegraph station; eastern road before dawn; relay warehouse; dawn close | Begins on the same day as E04's afternoon ending. |
