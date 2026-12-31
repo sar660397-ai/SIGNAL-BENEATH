@@ -22,6 +22,7 @@
 - `VIKTOR_SOLO` (E03): If true, Viktor is absent from the field. Elara leads the substation approach, and Viktor appears only by radio.
 - `VIKTOR_LEADS` (E03): If true and `VIKTOR_SOLO` is false, Viktor may accompany Rey.
 - `CASE_ROUTE` (E06): `official`, `independent`, or `silent`. An official route provides an authorized technical liaison; an independent route provides a university observer but no government authority; a silent route provides no outside assistance.
+- `REINHARDT_ALLY` (E06): If true, Reinhardt may provide a documentary statement through the appropriate channel. If false, her position remains unresolved; do not treat her as hostile or fabricate testimony.
 
 ### Flags defined
 
@@ -80,6 +81,10 @@ The player follows the marked public service path and reviews a fictional output
 - If `CASE_ROUTE = official`, an authorized grid technician, **Mina Rahal**, meets the team at the entrance and confirms that the official monitoring record should be preserved.
 - If `CASE_ROUTE = independent`, a university energy researcher, **Dr. Elias Venn**, offers to review the public output records but has no authority over the facility.
 - If `CASE_ROUTE = silent`, no outside technician arrives. Elara coordinates the inspection using the records available to the team.
+
+### REINHARDT_ALLY variation
+
+If `REINHARDT_ALLY=true`, the team receives a short written statement from Reinhardt through the selected E06 reporting channel. It corroborates that the transfer authorization was irregular but does not identify who altered the solar-field records. If false, no statement is available and the team relies on the local documentary evidence. This state changes evidence context, not access to safety support.
 
 **Failure State:** None. The player can always proceed.
 
