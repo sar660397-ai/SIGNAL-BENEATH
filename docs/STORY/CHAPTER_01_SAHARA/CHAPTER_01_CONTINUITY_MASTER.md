@@ -77,7 +77,7 @@ All flags must use the exact spelling and value types shown here. Boolean flags 
 | `HARM_MODE` | Legacy enum: `nonlethal` only | Compatibility flag. E01 sets only `nonlethal`; there is no lethal route or weapon-use branch. |
 | `OBSERVATION_DIRECTION` | Enum: `north`, `east` | E01 observation choice; E02 uses it for a non-blocking map/dialogue variation. |
 
-### Episode 2 — The Dam Break
+### Episode 2 — The Dam Alert
 
 | Flag | Type / values | Meaning and downstream use |
 |---|---|---|
