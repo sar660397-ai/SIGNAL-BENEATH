@@ -3,7 +3,7 @@
 ## EPISODE 4: "Desert Clinic"
 
 **Version:** 1.4 — Continuity, Medical Accuracy, and Safety Revision  
-**Platforms:** Windows PC, Android  
+**Platforms:** Windows PC and Android
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 24–28 minutes  
 **Learning Objective:** Distinguish passive immunity provided by antiserum from active immunity developed after vaccination, using Edward Jenner's 1796 cowpox work as a historical case study.  
