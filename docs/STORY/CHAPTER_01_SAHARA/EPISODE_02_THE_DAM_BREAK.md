@@ -2,6 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## EPISODE 2: "The Dam Break"
 
+**Version:** 1.4 — Continuity, Engineering Accuracy, and Safety Revision  
 **Platforms:** PC and mobile (iOS, Android)
 **Target rating:** Mature. Final rating to be set by each store's questionnaire.
 **Runtime:** 24 to 28 minutes
@@ -223,7 +224,7 @@
 
 ---
 
-## Production notes (Episode 2, v1.3)
+## Production notes (Episode 2, v1.4)
 
 - **Names:** Rey Calder and Mara Voss. Preserve the canonical character names across the full chapter.
 - **Kenji:** Remote support only. He reads sensors and sends routes by radio. In S04 he shouts over the roar through the radio, not from inside the dam.
