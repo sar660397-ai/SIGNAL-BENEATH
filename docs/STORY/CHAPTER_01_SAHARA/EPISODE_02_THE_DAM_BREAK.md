@@ -47,6 +47,8 @@
 
 **REY:** Because nobody's ever tried to break it.
 
+**Observation-direction variation:** If `OBSERVATION_DIRECTION=north`, Mara's earlier observation adds a faint point of light above the northern ridge to the map. If `east`, the map records a brief reflection beyond the eastern market. Neither route changes access or removes the shopkeeper clue.
+
 **Interactive:** A shopkeeper mentions a dark plume near the wadi. A journal entry is added: *Plume north of the dam, morning.*
 
 **KENJI (remote, through the radio):** The sensor logs show the reservoir level climbing faster than the season allows. Keep moving.
@@ -56,7 +58,7 @@
 ---
 
 ### C1-E02-S02: THE WADI
-**Objective:** Approach the dam without alerting the guards.
+**Objective:** Reach the authorized dam access point and document the visible seepage concern.
 **Checkpoint:** Autosave at the boulder.
 
 **Environment:** A dry wadi with cracked clay banks and scrub bushes. A thin trickle of water runs along the riverbed. The dam is a concrete gravity wall, about 42 meters high, with mineral stains on its face. The reservoir behind it is a flat blue sheet, fuller than it should be for the season.
@@ -197,8 +199,8 @@
 **SERAPHINE:** I will stay at the spillway. Someone needs to watch the gauges.
 
 **Gameplay: Team decision.**
-- **Option A:** Elara takes the shaft. Rey clears the road of the fleeing crowd. Faster, but the crowd may panic. Flag: `CROWD_PANIC = true` if the crowd dialogue is skipped.
-- **Option B:** The whole team clears the gallery first. Slower, but no one is left behind. Flag: `TEAM_TOGETHER = true`.
+- **Option A:** Elara joins the duty engineer at the marked access point while Rey helps the public-information team guide residents toward the assembly area. Set `TEAM_TOGETHER=false`. Set `CROWD_PANIC=true` only if the player skips the optional reassurance dialogue; otherwise false.
+- **Option B:** The whole team remains together at the authorized assembly point while the duty engineer completes the inspection. Set `TEAM_TOGETHER=true` and `CROWD_PANIC=false`.
 
 **AUDIO (mix):** A low hum rises from beneath the dam, the same pitch as the earthquake in Episode 1. It is felt through the controller or the phone vibration, and heard at a low level.
 
@@ -223,16 +225,12 @@
 
 ## Production notes (Episode 2, v1.3)
 
-- **Names:** Rey Calder and Mara Voss. Episodes 3 and 4 still need the same update.
+- **Names:** Rey Calder and Mara Voss. Preserve the canonical character names across the full chapter.
 - **Kenji:** Remote support only. He reads sensors and sends routes by radio. In S04 he shouts over the roar through the radio, not from inside the dam.
 - **Flags read:** `ELARA_TRUST`, `VIKTOR_TRUST`.
-- **Flags set:** `TIMER_STOPPED`, `GATE_LOCKED`, `DIAGRAM_CORRECT`, `CROWD_PANIC`, `TEAM_TOGETHER`.
+- **Flags set:** `TIMER_STOPPED`, `GATE_LOCKED`, `DIAGRAM_CORRECT`, `CROWD_PANIC`, `TEAM_TOGETHER`. All booleans are explicitly initialized; `DIAGRAM_CORRECT` is an integer count.
 - **Continuity:** `OBSERVATION_DIRECTION` is read as an optional clue. `CROWD_PANIC` and `TEAM_TOGETHER` are explicitly initialized in S06; later episodes may use them for dialogue only unless a defined consequence is added.
 - **Audio QA:** Test the timer tick in the last 10 seconds on headphones, PC speakers, and a phone speaker. Confirm dialogue stays intelligible over the gate roar.
 - **Performance QA:** Test the spillway gallery on a mid-range phone. Confirm spray caps hold 30 fps.
 - **Accessibility QA:** Test the timer and pressure diagram in grayscale. Test the repair with the extended time setting.
 - **Store classification:** Describe the dam emergency and tense investigation accurately in each platform questionnaire. This revision removes explosive-device content and player-operated infrastructure controls.
-
----
-
-Episode 3 ("Brother's Shadow") is next, with the same name update and the same Kenji rule. Should I continue?
