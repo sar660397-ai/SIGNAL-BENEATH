@@ -55,6 +55,15 @@ The Controlled-Disclosure Network challenges one of the Open-Exchange dataset's 
 **REY:** Then the next episode belongs to the evidence.
 **End card:** EPISODE 51 COMPLETE.
 
+
+## Playable sequence — Policy Matrix Negotiation (6 min)
+
+**Objective:** Find clauses that can be negotiated without pretending either network is unanimous.  
+**Player actions:** Compare the two proposals across originator consent, civilian protection, independent audit, data access, and review dates. Mark each clause as shared, negotiable, or unresolved.  
+**Choice:** Submit up to four common clauses or preserve a minority objection for the public record.  
+**Recovery:** The matrix explains why a clause cannot be marked shared when the source summaries disagree.  
+**Consequence:** The number of negotiable clauses and each network's dissent state update independently.
+
 ## Continuity
 - Both networks' aims are clear, but neither is unanimous.
 - Open-Exchange proposals emphasize consent, responsible exchange, and independent review.
