@@ -54,6 +54,15 @@ A second private channel sends a public challenge to the dataset's provenance. I
 **REY:** Then we answer with records, not speculation.
 **End card:** EPISODE 47 COMPLETE.
 
+
+## Playable sequence — Sabalan Signal Observation (6 min)
+
+**Objective:** Record the signal under documented environmental conditions.  
+**Player actions:** Follow a local guide along an authorized route from the fictional research lodge to a designated observation point. Log wind, ambient sound, timestamp, and the sensor's independently recorded interval.  
+**Choice:** Publish a limited signal observation or defer publication until a second independent recording is available.  
+**Recovery:** Missing an environmental reading leaves the record partial; it does not block the next episode.  
+**Consequence:** The exchange remains a scientific offer, not proof of source identity or a claim about any government.
+
 ## Continuity
 - Friendly visitors favor peace, responsible knowledge-sharing, and cooperation.
 - Iranian contact is identified only with consent; other human contacts remain concealed.
