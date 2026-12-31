@@ -40,7 +40,9 @@ The Harbor, Downtown, Swamp Outskirts, Military Black Site, and Conference Cente
 - Dmitri is rescued and uninjured at the Chapter 1 close.
 - Brannock's custody and escape states remain distinct.
 - The public disclosure must emerge from evidence and events. Do not retcon the earlier Sahara events into a fully public first-contact event that every character already knows about.
-- The hidden summit and the two extraterrestrial-aligned movements retain their gradual-reveal rules. No faction identity or membership should be exposed prematurely.
+- Every official national seat in summit and state-to-state decision sessions is occupied by that country's President. Advisers and experts may support but never replace the President.
+- No country, flag, population, or nationality is assigned to a positive or negative faction. The two concealed human movements are defined by policy positions, not national identity; their individual membership remains unverified until the story establishes it.
+- The final Accord is a limited framework considered by all ten Presidents individually. Country membership lists for either concealed movement are prohibited. See `docs/STORY/GLOBAL_DIPLOMATIC_REPRESENTATION_AND_FACTION_NEUTRALITY_STANDARD.md` for the binding protocol.
 
 ## 2. Platform scope reconciliation
 
