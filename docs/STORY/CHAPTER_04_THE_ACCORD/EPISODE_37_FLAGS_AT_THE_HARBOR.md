@@ -52,6 +52,15 @@ Each leader gives a brief private greeting to Halden; these greetings are distin
 The delegations enter through separate doors into the Conference Center. The public arrival record is complete.
 **End card:** EPISODE 37 COMPLETE.
 
+
+## Playable sequence — Harbor Protocol Walk (6 min)
+
+**Objective:** Verify the public arrival record and correct any flag or order discrepancy.  
+**Player actions:** Walk the public harbor-facing route between the arrival viewing area, flag verification display, and press record desk. Compare each official flag with the fixed ten-country protocol and confirm the arrival record. Each President has a distinct public arrival presentation already authored in this episode; the player observes and records it rather than controlling security.  
+**Choice:** Submit the complete verification immediately or request a second independent protocol review.  
+**Recovery:** A missed flag detail can be checked against the official venue record. No President is replaced by an adviser.  
+**Consequence:** The final record writes the verified arrival count and any correction without exposing private security arrangements.
+
 ## Branch and continuity
 - Exact ten-country order is mandatory; Iran tenth; Turkey excluded.
 - Correct flags appear on official vehicles and venue details.
