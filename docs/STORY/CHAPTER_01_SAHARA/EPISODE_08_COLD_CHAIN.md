@@ -21,7 +21,7 @@
 - `FEED_SOURCE` (E07): `lockdown` means the affected distribution area remains under controlled review and the clinic is using its contingency power arrangements until authorized service is restored.
 - `CONTRACTOR_ESCAPED` (E07): If true, at least one unidentified contractor remains free and may have warned the depot.
 - `SAMIR_ARRESTED` (E04): If true, the clinic's usual pharmacy contacts are unavailable, so Dr. Amina relies on her own records and authorized health-service channels.
-- `DISTRIBUTION` (E04): If `priority`, the youngest patients received doses first and the remaining stock is smaller.
+- `DISTRIBUTION` (E04): If `priority`, the youngest patients were prioritized in the earlier allocation; if `equal`, the allocation followed the equal-share policy. The total inventory count is unchanged by this policy choice. Do not alter `COLD_STOCK_SAVED` solely because of `DISTRIBUTION`.
 - `VIKTOR_SOLO` (E03): If true, Viktor is absent from field operations and can appear only by radio.
 - `VIKTOR_LEADS` (E03): If true and `VIKTOR_SOLO` is false, Viktor may accompany Rey.
 
