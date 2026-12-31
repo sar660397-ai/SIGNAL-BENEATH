@@ -59,6 +59,15 @@ The custodian seals two separate summaries and records their provenance.
 **REY:** Good. We compare them without merging them.
 **End card:** MOVEMENT III COMPLETE — THE TWO TABLES ARE REVEALED.
 
+
+## Playable sequence — Anonymized Table Reconstruction (6 min)
+
+**Objective:** Compare the two private policy summaries without exposing or guessing national identities.  
+**Player actions:** Sort the anonymized statements into consent, oversight, staged disclosure, civilian protection, and centralized authority. Remove any draft label that infers a country from accent, flag, office, or geography.  
+**Choice:** Publish a neutral comparison or retain both summaries for a second custodian review.  
+**Recovery:** Every statement links back to its attributed summary; the player can correct an unsupported label before publication.  
+**Consequence:** The two policy-defined networks are confirmed as distinct while individual membership remains concealed.
+
 ## Continuity
 - The Open-Exchange Network favors consent-based research, independent review, and civilian safeguards.
 - The Controlled-Disclosure Network favors restricted access and centralized control, citing stability and protection of vulnerable communities.
