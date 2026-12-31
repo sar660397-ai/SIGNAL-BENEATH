@@ -61,7 +61,7 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - Add authored day/night and weather variations only where they support mission readability and narrative state.
 - Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to the approved art standard.
 - Connect districts through streaming and authored traversal routes.
-- Produce four chapters and the planned 60-mission campaign in approved production batches.
+- Produce the four canonical chapters in approved production batches: Chapter 1 — Sahara (10 authored episodes); Chapter 2 — The Green Engine; Chapter 3 — Street Diplomacy; Chapter 4 — The Accord. The 60-mission ambition remains a planning target and must be reconciled with the actual chapter breakdown before production estimates are locked.
 - Maintain character, costume, prop, location, and story continuity.
 - Add story-state-dependent world changes, crowd responses, radio/PA variations, and environmental staging.
 
@@ -81,7 +81,7 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 
 ## Production gates
 
-**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The Sahara/Tasila chapter and Vespera Bay campaign relationship must be resolved in the Canon Decision Register before a new scenario is written that crosses them.
+**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The canonical story order is Sahara → The Green Engine → Street Diplomacy → The Accord. Vespera Bay is a major setting in the later campaign; the first appearance of each district must be authored in sequence.
 
 - **Gate A — Concept:** approved character sheets, district mood boards, voice references, and visual target.
 - **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, and collision.
