@@ -3,7 +3,7 @@
 ## EPISODE 3: "Brother's Shadow"
 
 **Version:** 1.4 — Continuity and Safety Revision  
-**Platforms:** Windows PC, Android  
+**Platforms:** Windows PC and Android
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 26–30 minutes  
 **Primary Locations:** Viktor's room, Tasila market quarter, abandoned railway depot, and the outer rail yard  
