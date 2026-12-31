@@ -56,6 +56,15 @@ A message arrives from a visitor representative who is not Vael. They request a 
 **REY:** We know. We'll make room for your account.
 **End card:** EPISODE 39 COMPLETE.
 
+
+## Playable sequence — Missing-Minutes Reconstruction (6 min)
+
+**Objective:** Determine what is missing from the public minutes without exposing protected personal data.  
+**Player actions:** Compare the public summary, version history, attachment register, and custodian receipt. Reconstruct the document chain and mark the exact point where the attachment becomes unavailable.  
+**Choice:** Publish a qualified explanation now or wait for a second custodian review.  
+**Recovery:** If the player misidentifies the missing version, the archive timeline allows a reset using the original timestamps.  
+**Consequence:** The player can close the audit gap only when the source record supports it; private contact identities remain protected.
+
 ## Branch and continuity
 - No private civilian data is revealed.
 - The missing attachment is a redacted contact list, not proof of conspiracy.
