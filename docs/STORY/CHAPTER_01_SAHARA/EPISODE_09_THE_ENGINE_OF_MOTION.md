@@ -216,19 +216,21 @@ The puzzle represents a maintenance diagnostic, not a real-world wiring procedur
 
 ### Choice — resolve the safehouse encounter
 
-**A. Secure Brannock for questioning (available only if present).**  
+If `BRANNOCK_CAPTURED=true` on entry from E05, options A–C are unavailable because Brannock is already in local-authority custody. The player selects D and preserves the existing custody record. If `BRANNOCK_CAPTURED=false` and Brannock is present, options A–C are available.
+
+**A. Secure Brannock for questioning (available only if present and not already in custody).**  
 The team uses a calm, non-violent arrest. Brannock is taken into custody and his ledger is logged as evidence. The ledger exposes Ashen funding links that become relevant in Episode 10.  
 - `BRANNOCK_CAPTURED=true`
 - `SECOND_MOTOR_KNOWN=false` unless already established elsewhere.
 - `TRACKER_PLANTED=false` unless already established elsewhere.
 
-**B. Question him about the Watchers (available only if present).**  
+**B. Question him about the Watchers (available only if present and not already in custody).**  
 Elara asks what the network is protecting. Brannock avoids a full answer but reveals that a second, larger motor exists beneath the dam.  
 - `BRANNOCK_CAPTURED=false`
 - `SECOND_MOTOR_KNOWN=true`
 - `TRACKER_PLANTED=false`
 
-**C. Let him leave under observation (available only if present).**  
+**C. Let him leave under observation (available only if present and not already in custody).**  
 Rey allows Brannock to leave while the team records his route through an already established, non-invasive tracking lead. The scene does not depict planting a device or covertly modifying anyone's belongings.  
 - `BRANNOCK_CAPTURED=false`
 - `TRACKER_PLANTED=true`
