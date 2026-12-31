@@ -213,7 +213,7 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
 1. If `BRANNOCK_CAPTURED=true`, he is in custody and must not appear physically in E10.
 2. If `BRANNOCK_CAPTURED=false` and `BRANNOCK_ESCAPED=true`, he may appear only if the E09 route places him at the relevant location.
 3. If `BRANNOCK_ESCAPED=false`, do not assume he is present. Use records/intermediary evidence unless the source explicitly establishes another location.
-4. `BRANNOCK_CAPTURED=false` does not itself mean `BRANNOCK_ESCAPED=true).
+4. `BRANNOCK_CAPTURED=false` does not itself mean `BRANNOCK_ESCAPED=true`.
 5. If Brannock is absent in E09, preserve the incoming custody value. Set `BRANNOCK_CAPTURED=false` only if the story establishes that he is not in custody.
 
 **Other E09 rules:** `SECOND_MOTOR_KNOWN` and `TRACKER_PLANTED` default false unless their exact branches occur. A failed pursuit does not create either flag. The company water contract remains subject to authority approval and conflict-of-interest review.
