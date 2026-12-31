@@ -25,7 +25,7 @@ The following episode files were present in `docs/STORY/CHAPTER_01_SAHARA/` when
 - Episode 9 — `EPISODE_09_THE_ENGINE_OF_MOTION.md`
 - Episode 10 — `EPISODE_10_BENEATH_THE_DAM.md`
 
-**Source status:** All ten episode files are present and numbered in sequence. This master reflects the current revisions to Episodes 1–10. The episode index is maintained in `README.md`.
+**Source status:** All ten episode files are present and numbered in sequence. This master reflects the current revisions to Episodes 1–10. The episode index is maintained in `00_EPISODE_ORDER.md`.
 
 ---
 
@@ -264,15 +264,15 @@ Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.2.
 | E03 | `YARD_FIGHT`, `YARD_TALK`, `VIKTOR_SOLO`, `VIKTOR_LEADS` | E04, E06–E10 | Respect mutual exclusion and roster availability. |
 | E04 | `INFORMANT_ALIVE`, `WAREHOUSE_LEAD` | E05 | Contact availability and warehouse-location knowledge are separate states; false informant availability does not imply death. |
 | E05 | `BRANNOCK_ESCAPED`, `PRESSURE_TEST_KNOWN`, `NETWORK_ACTION`, `ROUTE`, `WELL_MARK_FOUND` | E06–E10, E09 | Preserve explicit E05 branch conditions; false escape state is not custody. |
-| E06 | `CASE_ROUTE`, `REINHARDT_ALLY`, `CONTAINMENT_CHOICE) | E07, Chapter 2, E09 | Preserve exact enum values and evidence/custody implications. |
+| E06 | `CASE_ROUTE`, `REINHARDT_ALLY`, `CONTAINMENT_CHOICE` | E07, Chapter 2, E09 | Preserve exact enum values and evidence/custody implications. |
 | E07 | `SANDLINE_LINK`, `FEED_SOURCE` | E08, Chapter 2 | Confirmed evidence vs unconfirmed lead; exact feed enum. |
 | E07 | `NADIR_TESTIFIES` | E09, E10 | True only after explicit agreement to testify. |
 | E07 | `CONTRACTOR_ESCAPED` | E08 | Exact E07 definition needs confirmation in full scene source. |
 | E08 | `DRIVER_CHOICE`, `WAREHOUSE_9_ROUTE`, `COLD_STOCK_SAVED` | E09, E10 | Exact enum, documentary route proof, numeric verified count. |
 | E09 | `PUMP_2_REPAIRED`, `WATER_PRICING` | E10, Chapter 2 | Service improvement is not equivalent to dam safety; preserve policy outcome. |
 | E09 | `BRANNOCK_CAPTURED`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, `SAFEHOUSE_MAP` | E10 | Apply Brannock custody precedence; route lead is not live tracking. |
-| E10 | `ANCHOR_STATE`, `CHAPTER_1_OUTCOME`, `DMITRI_RESCUED`, `DMITRI_INJURED) | Chapter 2 | These are mandatory chapter-end handoff states. |
-| E10 | `NADIR_TESTIFIES), `BRANNOCK_CAPTURED), `PUMP_2_REPAIRED), `WATER_PRICING) | Chapter 2 | Evidence, custody, water-service and policy context. |
+| E10 | `ANCHOR_STATE`, `CHAPTER_1_OUTCOME`, `DMITRI_RESCUED`, `DMITRI_INJURED` | Chapter 2 | These are mandatory chapter-end handoff states. |
+| E10 | `NADIR_TESTIFIES`, `BRANNOCK_CAPTURED`, `PUMP_2_REPAIRED`, `WATER_PRICING` | Chapter 2 | Evidence, custody, water-service and policy context. |
 
 ---
 
@@ -313,7 +313,7 @@ The Chapter 2 opening must read the following states where relevant and must not
 - `DMITRI_MEMORY`
 - `DRIVER_CHOICE`
 - `SECOND_MOTOR_KNOWN`
-- `TRACKER_PLANTED)
+- `TRACKER_PLANTED`
 
 The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` without erasing the larger mystery. A `flooded` result means lower service areas flooded and a controlled evacuation began; it does not mean the main dam collapsed. A `partial` result means restrictions, monitoring, or unresolved repairs remain. A `stable` result does not mean the Anchor or Ashen threat has been fully explained.
 
@@ -341,6 +341,8 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 3. Keep the current E07 definition of `CONTRACTOR_ESCAPED` consistent if Scene 2 is revised.
 4. Preserve the distinction between `BRANNOCK_ESCAPED` and `BRANNOCK_CAPTURED` in every future episode.
 5. Keep the educational interfaces conceptual and non-operational; technical work remains with qualified personnel.
-6. The Chapter 2 state-consumption table now exists at `../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`; update it whenever a Chapter 1 state or Chapter 2 consumer changes.\n7. The canonical timeline/location bible now exists at `CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md`. Exact dates, map scale, and travel durations remain intentionally TBD.\n8. Resolve the Sahara/Tasila versus Vespera Bay campaign relationship in `docs/CANON_DECISION_REGISTER.md` before writing a scenario that crosses the two story packages.
+6. The Chapter 2 state-consumption table now exists at `../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`; update it whenever a Chapter 1 state or Chapter 2 consumer changes.
+7. The canonical timeline/location bible now exists at `CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md`. Exact dates, map scale, and travel durations remain intentionally TBD.
+8. Resolve the Sahara/Tasila versus Vespera Bay campaign relationship in `docs/CANON_DECISION_REGISTER.md` before writing a scenario that crosses the two story packages.
 
 **Change control:** Update this document whenever an episode's persistent flags, character availability, or ending consequences change. Never alter an established flag's type or meaning without updating every producer and consumer.
