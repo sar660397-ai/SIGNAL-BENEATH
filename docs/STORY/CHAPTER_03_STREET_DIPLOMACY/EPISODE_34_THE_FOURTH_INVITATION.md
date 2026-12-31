@@ -6,14 +6,14 @@
 **Runtime:** 27–30 minutes  
 **Platforms:** Windows PC and Android  
 **Primary locations:** Ardabil civilian research institute; Vespera Bay diplomatic liaison office; secure video conference suite  
-**Cast:** Rey Calder, Mara Voss, Juno Pike, Professor Laleh Farzan, Dr. Amara Sen, Iranian science delegation lead Dr. Parisa Mehr, US science adviser Dr. Evelyn Brooks, Japanese systems researcher Dr. Ren Sato, German standards envoy Dr. Lukas Weber, Director Halden, Kenji Ashford (remote support only), Vael (brief secure channel)  
+**Cast:** Rey Calder, Mara Voss, Juno Pike, Professor Laleh Farzan, Dr. Amara Sen, independent research participants Dr. Parisa Mehr, Dr. Evelyn Brooks, Dr. Ren Sato, Dr. Lukas Weber, Director Halden, Kenji Ashford (remote support only), Vael (brief secure channel)  
 **Learning objective:** Understand scientific peer review, chain-of-custody agreements, and why international research cooperation needs shared standards and independent oversight.  
 **Continuity:** Follows Episode 33. Sirani's civilization remains independent; no one may fold it into a human political bloc.
 
 ## Dramatic premise
-Dr. Parisa Mehr convenes a civilian scientific consultation in Ardabil. She proposes a four-party evidence protocol involving Iranian, US, Japanese, and German researchers. The proposal is not a secret alliance and does not claim that the four governments have identical views. Each delegation has its own internal debate and public accountability obligations.
+Dr. Parisa Mehr convenes a civilian scientific consultation in Ardabil with independent researchers whose professional backgrounds span several countries. They propose a shared evidence protocol. This is a technical workshop, not a meeting of national representatives, not a state alliance, and not a preview of either concealed human network. No researcher speaks for a government. Any national decision is reserved for the ten Presidents at the formal summit.
 
-The four researchers agree on a narrow goal: preserve evidence, publish methods where possible, protect civilian participants, and prevent any single institution from controlling the archive. Halden warns that a ten-country summit will be difficult because the other delegations will demand different forms of access and security. The episode ends with an invitation to the summit, not a revelation of the hidden faction structure.
+The researchers agree on a narrow goal: preserve evidence, publish methods where possible, protect civilian participants, and prevent any single institution from controlling the archive. Halden warns that a ten-country summit will be difficult because the other delegations will demand different forms of access and security. The episode ends with an invitation to the summit, not a revelation of the hidden faction structure.
 
 ## Episode state contract
 **Reads:** `CH3_E33_SIRANI_CONTACT`, `CH3_E33_CIVILIZATION_STATUS`, `CH3_E33_INTERPRETATION`; preserve all previous state.
@@ -94,7 +94,8 @@ The formal invitation is issued. The summit participant order is confirmed in th
 **End card:** EPISODE 34 COMPLETE.
 
 ## Branch and continuity notes
-- The four-party protocol is a civilian scientific initiative, not yet a secret political bloc.
+- The evidence protocol is an independent scientific initiative, not a national political alliance or a secret political bloc.
+- The formal summit's ten national seats belong to the ten Presidents; technical participants do not represent their countries.
 - The ten-country summit list and order are fixed; Iran is tenth and Turkey is excluded.
 - Each country has internal disagreement and varied institutions.
 - Sirani's community is independent and invited separately, if at all.
