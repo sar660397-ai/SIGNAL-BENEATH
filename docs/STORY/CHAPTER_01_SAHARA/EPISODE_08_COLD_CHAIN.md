@@ -2,7 +2,7 @@
 ## CHAPTER 1: SAHARA
 ## EPISODE 8: "Cold Chain"
 
-**Version:** 1.1 — Continuity, Medical Accuracy, and Safety Revision  
+**Version:** 1.2 — Continuity, Medical Accuracy, and Safety Revision  
 **Platforms:** Windows PC, Android  
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 24–27 minutes  
