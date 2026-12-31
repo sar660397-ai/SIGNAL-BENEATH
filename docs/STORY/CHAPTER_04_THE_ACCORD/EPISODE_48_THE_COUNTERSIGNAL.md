@@ -47,6 +47,15 @@ An intermediary requests a closed discussion on the grounds that uncontrolled di
 The team receives two independently authenticated invitation notices. One references a neutral evidence handoff in the Shirvan region; the other references a separate urban venue. No meeting is staged inside protected habitat.
 **End card:** EPISODE 48 COMPLETE.
 
+
+## Playable sequence — Counterclaim Evidence Audit (6 min)
+
+**Objective:** Separate a valid criticism from unsupported accusations in the public counterclaim.  
+**Player actions:** Compare the original dataset, the normalization note, and the public statement. Mark each claim as supported, partly supported, or unsupported.  
+**Choice:** Publish a correction that acknowledges the provenance gap or wait for the expanded independent review.  
+**Recovery:** The evidence board allows the player to revisit each claim and inspect the source before submission.  
+**Consequence:** The network identity remains concealed; the public response is evidence-led and does not label any country or population.
+
 ## Continuity
 - Controlled-Disclosure Network seeks concealment and control, but its identity and membership remain hidden.
 - Its critique contains a legitimate provenance concern.
