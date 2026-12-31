@@ -3,7 +3,7 @@
 ## EPISODE 7: "Solar Field"
 
 **Version:** 1.2 — Continuity, Science, and Safety Revision  
-**Platforms:** Windows PC, Android  
+**Platforms:** Windows PC and Android
 **Target Rating:** Final rating to be determined by each storefront  
 **Estimated Runtime:** 25–28 minutes  
 **Learning Objective:** Explain the photovoltaic effect. The player arranges the stages that convert light into electrical energy and distinguishes photon energy from brightness.  
@@ -49,7 +49,7 @@
 # C1-E07-S01: THE PLATEAU
 **Estimated Duration:** 4 minutes  
 **Objective:** Survey the solar field and identify an output discrepancy.  
-**Location:** Tasila Solar Field, a 40-hectare photovoltaic plant on the desert plateau north of town. Early morning.  
+**Location:** Tasila Solar Field, a 40-hectare photovoltaic plant on the desert plateau north of town. Later morning, following Episode 6's clinic handoff.  
 **Checkpoint:** Autosave at the public field entrance.
 
 ### Environment
