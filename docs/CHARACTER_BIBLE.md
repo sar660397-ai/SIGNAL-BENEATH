@@ -160,4 +160,4 @@ The Chapter 1: Sahara scripts introduce additional recurring characters, includi
 
 The Chapter 1 timeline/location bible records their known story roles and scene-presence constraints. Do not create final character models, voice identities, or biography details for these characters by inference alone. Add approved visual, age-presentation, costume, voice, and animation sheets here when the story owner confirms their campaign relationship to the Vespera Bay cast.
 
-Until the Sahara/Tasila and Vespera Bay relationship is decided in docs/CANON_DECISION_REGISTER.md, this appendix is a continuity boundary, not a claim that every listed character belongs to the same campaign timeline.
+Sahara/Tasila is the canonical Chapter 1 setting. Vespera Bay and its cast remain part of the same campaign and enter in later chapters according to the Canon Decision Register. This appendix does not imply that every character is physically present in every chapter or already knows the Chapter 1 events.
