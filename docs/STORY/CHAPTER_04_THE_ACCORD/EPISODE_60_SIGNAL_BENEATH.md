@@ -11,17 +11,17 @@
 **Tone:** Hopeful, earned resolution, restrained wonder, open-ended continuation.
 
 ## Dramatic premise
-The Accord enters force after all ten Presidents publicly confirm the four guarantees, with individual reservations and review dates preserved. Their shared framework establishes verifiable scientific cooperation, civilian protections, and independent oversight without assigning any country to a faction. The two concealed human networks lose the ability to control the process outside independent review, but their members are not erased or attributed to national populations. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
+The adopted Accord—or the interim instrument, if ratification remains provisional—takes effect after all ten Presidents confirm their respective obligations. The adopted branch activates all four guarantees; the provisional branch activates the interim protections while unresolved clauses remain under dated review. Both branches establish independent oversight and civilian protections without assigning any country to a faction. The two concealed human networks lose the ability to control the process outside independent review, but their members are not erased or attributed to national populations. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
 
 The main conflict is resolved through enforceable commitments, public records, and shared oversight—not military victory or forced unity. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not undo the Accord or reopen the resolved conflict; it opens a new story.
 
 ## Episode state contract
 **Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
-**Writes:** `CH4_ACCORD_ACTIVE` = boolean; `CH4_FOUR_GUARANTEES_ACTIVE` = boolean; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended`; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`.
+**Writes:** `CH4_ACCORD_ACTIVE` = true only if `CH4_ACCORD_STATUS = adopted`; `CH4_INTERIM_FRAMEWORK_ACTIVE` = true only if `provisional`; `CH4_FOUR_GUARANTEES_ACTIVE` = true only if `adopted`; `CH4_GUARANTEE_SCOPE` = `full | interim`; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended`; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`. Preserve the adopted/provisional branch; never force both into the same full-Accord state.
 
 ## Scene S01 — "The First Audit" (5 min)
 **Location:** Vespera Bay public archive.
-The independent custodian publishes the first audit summary. It confirms that the evidence registry has not been altered and that the first access review was completed.
+The independent custodian publishes the first audit summary. If `CH4_ACCORD_STATUS = adopted`, it covers all four guarantees and the full access-review schedule. If `provisional`, it covers the interim protections only and lists the clauses still awaiting review. It confirms that the evidence registry has not been altered and that the first access review was completed.
 
 **SERA:** The audit confirms custody and access logs. It does not certify every scientific interpretation.
 **ELARA:** That distinction stays visible.
@@ -32,7 +32,7 @@ The independent custodian publishes the first audit summary. It confirms that th
 
 ## Scene S02 — "The Four Guarantees in Practice" (6 min)
 **Location:** Conference Center public chamber.
-All ten Presidents announce the implementation milestones, each confirming the obligations accepted by their own office.
+All ten Presidents announce implementation milestones. If the Accord is adopted, the four guarantees enter full Phase One. If the status is provisional, the Presidents confirm the interim protections and publish the outstanding clauses, review owners, and follow-up date.
 
 **PRESIDENT MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
 **PRESIDENT WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
@@ -67,7 +67,7 @@ Individuals associated with the Controlled-Disclosure Network respond. Some acce
 **Location:** Harbor public information center.
 Sirani confirms that their civilization will remain autonomous. They may observe audits and cooperate on specific matters, but do not sign the Accord.
 
-**SIRANI:** We have not joined your coalition. We have chosen to observe a process that now has checks.
+**SIRANI:** We have not joined the Accord. We have chosen to observe a process that now has checks.
 **MARA:** We will report that exactly.
 **REY:** No one has to surrender independence to be treated fairly.
 **Interaction:** Confirm the independent status in the public registry.
@@ -89,7 +89,8 @@ The final scene returns to the region where the historical archive first widened
 
 **LALEH:** The archive is still open. The review team has published its methods. The local community has chosen how much it wants to participate.
 **REY:** And the Accord?
-**LALEH:** Active. Not perfect, not finished—but enforceable.
+**LALEH (if adopted):** Active in full. Not perfect, not finished—but enforceable.
+**LALEH (if provisional):** The interim protections are active. The remaining clauses still have to pass review before the full Accord takes effect.
 A new signal appears on a separate monitor. Its interval does not match the Green Engine, the Sabalan archive layer, or the known visitor records.
 
 **KENJI (remote):** I checked the reference set. It does not match any of the catalogued patterns.
@@ -108,7 +109,8 @@ The camera holds on the Sabalan foothills as the new signal repeats once. Cut to
 
 ## Final branch and continuity resolution
 - The main conflict over secrecy monopoly and unaccountable control is resolved.
-- The four guarantees are active: non-coercion, verifiable exchange, civilian protection, and shared oversight.
+- If adopted: all four guarantees are active—non-coercion, verifiable exchange, civilian protection, and shared oversight.
+- If provisional: interim non-coercion, civilian-protection, and independent-review measures are active; the remaining guarantees stay pending.
 - All ten Presidents confirm the core Accord, with individual reservations and implementation duties preserved.
 - The two concealed networks can no longer control disclosure outside the independent review framework; their members choose monitored participation or external status as individuals, not as national blocs.
 - Independent civilizations retain autonomy and are not forced into the Accord.
