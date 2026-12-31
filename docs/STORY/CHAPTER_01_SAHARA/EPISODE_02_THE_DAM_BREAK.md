@@ -1,6 +1,6 @@
 # SIGNAL BENEATH
 ## CHAPTER 1: SAHARA
-## EPISODE 2: "The Dam Break"
+## EPISODE 2: "The Dam Alert"
 
 **Version:** 1.4 — Continuity, Engineering Accuracy, and Safety Revision  
 **Platforms:** Windows PC and Android
@@ -220,7 +220,7 @@
 
 **Codex entries unlocked:** "Hydrostatic Pressure" and "Uplift and Drainage," with the diagram from S05.
 
-**TITLE CARD:** *EPISODE 2: THE DAM BREAK*
+**TITLE CARD:** *EPISODE 2: THE DAM ALERT*
 
 ---
 
