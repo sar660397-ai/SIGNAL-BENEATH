@@ -49,6 +49,15 @@ Two time windows are confirmed for separate meetings. The team agrees not to mer
 **REY:** Two tables. Two records. No assumptions.
 **End card:** EPISODE 49 COMPLETE.
 
+
+## Playable sequence — Two Invitations, Two Routes (6 min)
+
+**Objective:** Track the two invitations as separate events and preserve local consent.  
+**Player actions:** Use the campaign map to connect the neutral handoff route, the separate meeting route, and the Shirvan consent record. Confirm that the venues and custodians are distinct without revealing the attendees.  
+**Choice:** Accept one invitation, defer one, or request clarification from the neutral custodian.  
+**Recovery:** A declined or delayed invitation remains a valid outcome; the player can continue with the evidence already available.  
+**Consequence:** The two networks remain distinct, but no membership or national affiliation is inferred from the invitation routes.
+
 ## Continuity
 - Shirvan is a neutral evidence handoff, not a secret military site.
 - Local guides and conservation staff control access.
