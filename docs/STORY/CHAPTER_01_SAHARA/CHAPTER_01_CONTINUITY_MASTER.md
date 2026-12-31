@@ -133,7 +133,7 @@ Canonical source: `EPISODE_04_DESERT_CLINIC.md`, version 1.4.
 
 ### Episode 5 — Signal in the Dust
 
-Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.1.
+Canonical source: `EPISODE_05_SIGNAL_IN_THE_DUST.md`, version 1.2.
 
 | Flag | Type / values | Meaning and downstream use |
 |---|---|---|
