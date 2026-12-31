@@ -12,11 +12,11 @@
 
 ## Flags defined in this episode
 
-- `ELARA_TRUST`
-- `VIKTOR_TRUST`
-- `ELARA_SUSPECT_SABOTAGE`
-- `CIPHER_L1`
-- `HARM_MODE` — legacy compatibility flag; this episode now sets only `nonlethal` and contains no weapon-use route.
+- `ELARA_TRUST` — numeric relationship score, initialized to 0.
+- `VIKTOR_TRUST` — numeric relationship score, initialized to 0.
+- `ELARA_SUSPECT_SABOTAGE` — boolean, initialized false.
+- `CIPHER_L1` — boolean, initialized false and set true on successful completion.
+- `HARM_MODE` — legacy compatibility enum; initialized and always set to `nonlethal`. No lethal route is available.
 - `OBSERVATION_DIRECTION` — enum `north` or `east`, set by the final observation choice and read by Episode 2.
 
 ## C1-E01-S01: THE WRONG QUAKE
@@ -164,11 +164,11 @@
 
 ## Production notes (Episode 1, v1.3)
 
-- Names: Rey Calder and Mara Voss. Episodes 2 to 4 must be updated next.
+- Names: Rey Calder and Mara Voss. Use these names consistently across all ten episodes.
 - Kenji: Remote support only, consistent with the master document. In Episode 1 he is at the laptop, not in the field.
 - Flags set: `ELARA_TRUST`, `VIKTOR_TRUST`, `ELARA_SUSPECT_SABOTAGE`, `CIPHER_L1`, `HARM_MODE`, `OBSERVATION_DIRECTION`.
 - Autosaves: Five in total, plus one manual save at the end of S04.
 - Audio QA: Test on PC headphones, PC speakers, and a phone speaker. Confirm no clipping, and check dialogue against music and effects.
 - Mobile QA: Confirm 30 fps on a mid-range phone and readable text on a 6-inch screen.
 - Accessibility QA: Test the seismograph in grayscale. Test the S-wave timing with the extended QTE setting.
-- Store QA: Declare the combat and mature themes accurately in the IARC and Apple questionnaires.
+- Store classification: Describe the tense confrontation and mature themes accurately in each platform questionnaire. No weapon-use route is present in this revision.
