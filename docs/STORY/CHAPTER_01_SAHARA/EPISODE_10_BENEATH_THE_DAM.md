@@ -24,7 +24,7 @@
 - `PUMP_2_REPAIRED` (E09): If true, the town's pumps are operating and the reservoir-side pressure trend is slightly improved on arrival. This does not make the dam safe by itself.
 - `DRIVER_CHOICE` (E08): If `recruit`, Tariq remains at the surface and can assist the authorized rescue crew with communications and access logistics. He does not enter the gallery.
 - `BRANNOCK_CAPTURED` (E09): If true, Brannock is in custody and cannot appear in the chamber. If false, his location depends on the remaining E09 evidence: he may appear only if `BRANNOCK_ESCAPED=true` and `TRACKER_PLANTED=true` establishes the route toward the dam.
-- `BRANNOCK_ESCAPED` (E05/E09 continuity): If true and Brannock is not captured, the team may encounter him below. If false, he is not assumed to be present.
+- `BRANNOCK_ESCAPED` (E05/E09 continuity): If true, Brannock left the earlier site. Physical appearance below still requires `BRANNOCK_CAPTURED=false` and `TRACKER_PLANTED=true`; otherwise his location remains unconfirmed.
 - `ELARA_TRUST` (E01): Changes the tone and trust of the pre-descent conversation; it does not override access permissions or dam-safety procedures.
 - `GALLERY_DRAIN_RESTORED` is not read at episode start; it is defined in S03.
 
@@ -223,7 +223,7 @@
 
 **If BRANNOCK_CAPTURED=true:** Brannock does not appear. Kenji confirms that custody records place him elsewhere. A recorded statement or a ledger entry links his organization to the chamber, but it does not establish that he controls the Anchor.
 
-**If BRANNOCK_CAPTURED=false and BRANNOCK_ESCAPED=true:** Brannock steps from a side passage, unarmed and visibly unsettled.
+**If `BRANNOCK_CAPTURED=false`, `BRANNOCK_ESCAPED=true`, and `TRACKER_PLANTED=true`:** Brannock steps from a side passage, unarmed and visibly unsettled.
 
 **BRANNOCK (conditional):** I told him the test would stay quiet. He stopped listening a long time ago.
 
