@@ -100,8 +100,11 @@ The root Game Design defines the Vespera Bay campaign and the four-chapter arc T
 
 ## 5. Review limitations and completion criteria
 
-- Chapter 1 timeline and travel ledger approved.
-- Character and location bible established.
-- Every Chapter 1 output flag has a named Chapter 2 consumer or is explicitly marked as archive-only.
-- Chapter 2 opening reflects the correct Chapter 1 outcome without resetting persistent state.
-- Platform, accessibility, audio, and localization standards are consolidated.
+- [x] Relative Chapter 1 timeline and transition ledger created.
+- [x] Character-presence and location baseline created; unknown map values are marked TBD.
+- [x] Chapter 2 state-consumption contract created for all registered Chapter 1 flags.
+- [x] Current Windows PC and Android scope reconciled across all ten episode headers.
+- [x] Existing accessibility, audio, visual, voice, and cinematic standards identified as canonical.
+- [ ] Story owner decides the relationship between Sahara/Tasila and Vespera Bay before a cross-package scenario is written.
+
+This remains a documentation-only review. No build, test, playthrough, QA, profiling, or store validation was performed. No paid services were used.
