@@ -4,11 +4,11 @@
 
 **Studio:** HIROSEE STUDIOS | **Runtime:** 29–33 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Conference Center main chamber; observer gallery; interpretation suite  
-**Cast:** Rey Calder, Mara Voss, Director Halden, the ten fictional national leaders, Dr. Parisa Mehr, Dr. Evelyn Brooks, Dr. Ren Sato, Dr. Lukas Weber, Kenji Ashford (remote only)  
+**Cast:** Rey Calder, Mara Voss, Director Halden, the ten fictional national Presidents, Dr. Parisa Mehr, Dr. Evelyn Brooks, Dr. Ren Sato, Dr. Lukas Weber, Kenji Ashford (remote only)  
 **Learning objective:** Understand negotiation positions, common ground, and the difference between consensus on process and consensus on conclusions.
 
 ## Dramatic premise
-The ten leaders meet for the first formal session. The dialogue is in English, with interpretation available for public access. Each leader has a distinct concern and no one is reduced to a national stereotype. The group does not agree on the origin of the signal or on whether visitor testimony is sufficient. They do agree that evidence custody, civilian protection, and a process for disagreement must be addressed. Rey is called only to explain the chain of evidence he personally handled.
+All ten Presidents meet for the first formal session. Advisers may provide technical support but do not occupy national seats or speak on behalf of a President. The dialogue is in English, with interpretation available for public access. Each leader has a distinct concern and no one is reduced to a national stereotype. The group does not agree on the origin of the signal or on whether visitor testimony is sufficient. They do agree that evidence custody, civilian protection, and a process for disagreement must be addressed. Rey is called only to explain the chain of evidence he personally handled.
 
 ## State contract
 **Reads:** `CH4_ARRIVAL_VERIFICATION`, `CH4_PROTOCOL_RECORD`, `CH4_WITNESS_SCOPE`; preserve all prior states.  
@@ -25,16 +25,16 @@ The ten leaders meet for the first formal session. The dialogue is in English, w
 
 ## Scene S02 — "Ten Positions" (8 min)
 The leaders state distinct positions:
-- **Ward (US):** supports a transparent evidence registry, with careful protection of vulnerable witnesses.
-- **Vale (UK):** wants strict limits on premature public claims and a review process for sensitive disclosures.
-- **Laurent (France):** insists that scientific review remain independent from political conclusions.
-- **Adler (Germany):** asks for measurable commitments, audit trails, and correction procedures.
-- **Lin (China):** emphasizes sovereignty, originator consent, and non-interference.
-- **Morozov (Russia):** warns that verification could be selectively applied and demands reciprocal standards.
-- **Rao (India):** prioritizes civilian services, public trust, and equitable access to benefits.
-- **Senda (Japan):** supports reproducibility and careful technical exchange under clear consent.
-- **Costa (Brazil):** insists that affected communities and independent observers have a voice.
-- **Mehr (Iran):** argues that evidence must remain connected to the researchers and communities who collected it.
+- **President Eleanor Ward (United States):** supports a transparent evidence registry, with careful protection of vulnerable witnesses.
+- **President Adrian Vale (United Kingdom):** wants strict limits on premature public claims and a review process for sensitive disclosures.
+- **President Camille Laurent (France):** insists that scientific review remain independent from political conclusions.
+- **President Markus Adler (Germany):** asks for measurable commitments, audit trails, and correction procedures.
+- **President Lin Wei (China):** emphasizes sovereignty, originator consent, and non-interference.
+- **President Alexei Morozov (Russia):** warns that verification could be selectively applied and demands reciprocal standards.
+- **President Anika Rao (India):** prioritizes civilian services, public trust, and equitable access to benefits.
+- **President Haruto Senda (Japan):** supports reproducibility and careful technical exchange under clear consent.
+- **President Marina Costa (Brazil):** insists that affected communities and independent observers have a voice.
+- **President Darya Mehr (Iran):** argues that evidence must remain connected to the researchers and communities who collected it.
 All dialogue is in English. Each position is a leader's authored view, not a statement about all people in that country.
 
 ## Scene S03 — "Rey's Evidence" (5 min)
