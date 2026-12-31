@@ -7,7 +7,7 @@ SIGNAL BENEATH is an original satirical open-world sci-fi crime-adventure set in
 ## Project Status
 This repository contains the initial Unreal Engine 5 C++ source foundation and production documentation. It is an early development project, not a finished or playable release.
 
-The ten-episode Sahara story package has a continuity baseline, timeline/location reference, and Chapter 2 state handoff specification. Its relationship to the separate Vespera Bay campaign is tracked as an explicit canon decision and must not be assumed.
+The ten-episode Sahara story is the official Chapter 1 of the main campaign. The canonical order is Chapter 1 — Sahara, Chapter 2 — The Green Engine, Chapter 3 — Street Diplomacy, and Chapter 4 — The Accord. Vespera Bay remains a major setting in the later campaign.
 
 ## Target Platforms
 - Windows PC
@@ -20,7 +20,7 @@ The ten-episode Sahara story package has a continuity baseline, timeline/locatio
 - Platform-specific presentation and input profiles
 
 ## Core Premise
-After a leak makes extraterrestrial contact public, Vespera Bay becomes the center of a chaotic diplomatic crisis. Courier Rey Calder is drawn into the conflict alongside Vael, an alien ambassador, as government agencies, media figures, and local factions compete to shape the future.
+Beginning with the Sahara events in Tasila, courier Rey Calder uncovers an anomalous infrastructure mystery that gradually expands into a public extraterrestrial disclosure crisis. Vespera Bay becomes a major center of the later diplomatic conflict, alongside Vael, an alien ambassador, as government agencies, media figures, and local factions compete to shape the future.
 
 ## Key Locations
 - Downtown
