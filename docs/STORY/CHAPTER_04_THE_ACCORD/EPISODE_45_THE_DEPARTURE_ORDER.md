@@ -56,6 +56,15 @@ The team sees two separate calendar references, both authentic but redacted.
 **ELARA:** Or two proposed channels. We need more evidence.
 **End card:** MOVEMENT II COMPLETE.
 
+
+## Playable sequence — Presidential Departure Record (6 min)
+
+**Objective:** Complete the public departure record in the established ten-President order.  
+**Player actions:** Move through the public concourse and observation points, match each President's distinct departure presentation to the correct record, and verify the flags and order. The scene focuses on public protocol, not tactical security arrangements.  
+**Choice:** Close the record with all verified departures or retain a correction notice for any unresolved entry.  
+**Recovery:** A missed departure is checked against the official public manifest. No adviser or minister substitutes for a President.  
+**Consequence:** The departure record and technical-channel status determine how the next private invitation is handled.
+
 ## Continuity
 - Summit ends without final agreement.
 - Distinct departures preserve the exact ten-country order, Iran tenth.
