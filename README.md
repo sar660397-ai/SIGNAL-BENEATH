@@ -2,7 +2,7 @@
 
 **A game by HIROSEE STUDIOS**
 
-SIGNAL BENEATH is an original satirical open-world sci-fi crime-adventure set across the Sahara/Tasila story and the coastal city of Vespera Bay.
+SIGNAL BENEATH is an original narrative-driven sci-fi mystery and adventure, combining educational investigation, character drama, institutional satire, and diplomatic conflict across the Sahara/Tasila story and the coastal city of Vespera Bay.
 
 ## Project status
 This private repository contains an early Unreal Engine 5 C++ source foundation and a substantial production/story documentation set. It is not a finished, playable, visually complete, optimized, or release-ready game. No AAA status is claimed.
