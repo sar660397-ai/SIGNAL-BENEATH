@@ -59,21 +59,34 @@ bool USBDialogueComponent::SelectChoice(int32 ChoiceIndex)
         }
     }
 
-    if (UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr)
-    {
-        if (USBSaveSubsystem* SaveSubsystem = GameInstance->GetSubsystem<USBSaveSubsystem>())
-        {
-            if (!SelectedChoice.StoryFlagId.IsNone())
-            {
-                SaveSubsystem->SetStoryFlag(SelectedChoice.StoryFlagId, SelectedChoice.StoryFlagValue);
-            }
+    const bool bHasPersistentConsequence =
+        !SelectedChoice.StoryFlagId.IsNone() ||
+        (!SelectedChoice.RelationshipCharacterId.IsNone() && SelectedChoice.RelationshipDelta != 0);
 
-            if (!SelectedChoice.RelationshipCharacterId.IsNone() && SelectedChoice.RelationshipDelta != 0)
-            {
-                SaveSubsystem->AdjustCharacterRelationship(
-                    SelectedChoice.RelationshipCharacterId,
-                    SelectedChoice.RelationshipDelta);
-            }
+    if (bHasPersistentConsequence)
+    {
+        UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+        USBSaveSubsystem* SaveSubsystem = GameInstance
+            ? GameInstance->GetSubsystem<USBSaveSubsystem>()
+            : nullptr;
+
+        // Do not advance the conversation if a required persistent consequence
+        // cannot be committed; this avoids silently losing player decisions.
+        if (!SaveSubsystem)
+        {
+            return false;
+        }
+
+        if (!SelectedChoice.StoryFlagId.IsNone())
+        {
+            SaveSubsystem->SetStoryFlag(SelectedChoice.StoryFlagId, SelectedChoice.StoryFlagValue);
+        }
+
+        if (!SelectedChoice.RelationshipCharacterId.IsNone() && SelectedChoice.RelationshipDelta != 0)
+        {
+            SaveSubsystem->AdjustCharacterRelationship(
+                SelectedChoice.RelationshipCharacterId,
+                SelectedChoice.RelationshipDelta);
         }
     }
 
