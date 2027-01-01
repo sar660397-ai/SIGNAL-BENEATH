@@ -59,6 +59,7 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Harbor Environment Asset Plan](docs/HARBOR_ENVIRONMENT_ASSET_PLAN.md)
 - [Production Roadmap](docs/PRODUCTION_ROADMAP.md)
 - [First Vertical Slice](docs/FIRST_VERTICAL_SLICE.md)
+- [Eight Critical Quality-Gap Closure Specification](docs/AAA_QUALITY_GAP_CLOSURE.md)
 - [Canon Decision Register](docs/CANON_DECISION_REGISTER.md)
 - [Chapter 1 Episode Order](docs/STORY/CHAPTER_01_SAHARA/00_EPISODE_ORDER.md)
 - [Chapter 1 Timeline and Location Bible](docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md)
