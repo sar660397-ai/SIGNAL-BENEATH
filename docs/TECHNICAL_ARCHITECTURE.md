@@ -1,7 +1,7 @@
 # Technical Architecture
 
 ## Runtime module
-The initial C++ runtime module is `SignalBeneath`. The project descriptor targets Windows and Android. This is an evolving source foundation, not a complete playable game.
+The initial C++ runtime module is `SignalBeneath`. The project descriptor targets Windows and Android and pins the Unreal Engine association to 5.5, matching the target include-order baseline. Enhanced Input is enabled as a project plugin, but the current player bindings remain transitional legacy mappings. This is an evolving source foundation, not a complete playable game.
 
 ## Current source layout
 - `SignalBeneath.uproject` — Unreal project descriptor.
@@ -13,7 +13,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - `Public/Dialogue` and `Private/Dialogue` — branching dialogue, choice consequences, and per-line performance metadata.
 - `Public/Missions` and `Private/Missions` — mission records, objective progression, and save-subsystem persistence hooks.
 - `Public/Save` and `Private/Save` — local save model, story flags, character relationship values, mission history, and save subsystem.
-- `Config/` — initial engine and transitional input defaults.
+- `Config/` — shared game-mode defaults plus platform-specific Windows and Android renderer baselines; transitional legacy input defaults.
 - `docs/` — design, architecture, character bible, world art direction, cinematic standard, voice workflow, Harbor asset plan, roadmap, and vertical-slice definition.
 
 ## Runtime system boundaries
@@ -57,8 +57,9 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
 - Mission state is copied into the in-memory save model. The current source now broadcasts a successful save-load event and mission components subscribe to restore the active mission record, including when a save is loaded after the component begins play. This source integration remains uncompiled and unverified.
 - The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migrates version-2 saves, validates canonical chapter and mission/objective data, and uses one last-known-good backup slot. The migrated data is persisted on the next successful SaveProgress call. Version-1 and unknown legacy formats are rejected rather than guessed.
-- Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, backup-slot fallback, save-data validation, dialogue graph validation, linear continuation, destination and atomic in-memory consequence guard, transactional mission-state updates, active-mission restoration on save-load, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
+- Initial keyboard mappings are transitional. Enhanced Input is enabled but mapping contexts, input actions, remapping, and Android touch bindings are not yet integrated.
+- Windows and Android now have separate renderer ini baselines; these are configuration starting points, not evidence of performance or device compatibility.
+- No build, test, or runtime verification has been performed. The version-3 save migration, backup-slot fallback, save-data validation, dialogue graph validation, linear continuation, destination and atomic in-memory consequence guard, transactional mission-state updates, active-mission restoration on save-load, objective-ID validation, throttled interaction focus events, stale-target revalidation, configured jump input binding, and platform-specific renderer ini baselines are source-authored but remain unverified.
 
 
 ---
@@ -129,7 +130,7 @@ The following systems extend the existing C++/Blueprint foundation. They are des
 ### 15.9 Save integrity and migration
 - Current save schema is version 3. A narrow source migration maps legacy version-2 THE_LEAK chapter IDs to SAHARA. Future persistent-field changes still require explicit versioned migrations.
 - Extend the current single-backup strategy with atomic checkpoint writes, multi-generation backup/restore, corruption-injection coverage, and a clear user-facing save status before release.
-- Restore active mission runtime state after load; this is a known gap in the current architecture.
+- Complete authored checkpoint orchestration and verify mission restoration on target devices; the source foundation now restores the active mission record after a successful load, but the integration remains unverified.
 - Validate chapter-end state contracts before transition.
 - Do not make cloud saves or online account services a hard dependency.
 
