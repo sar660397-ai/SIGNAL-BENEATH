@@ -88,3 +88,4 @@ Do not promote a status without evidence.
 - [Campaign Episodes 11–60 Master Roadmap](docs/STORY/CAMPAIGN_EPISODES_11-60_MASTER_ROADMAP.md)
 - [Campaign Episodes 1–60 Static Inventory](docs/STORY/CAMPAIGN_01_60_STATIC_INVENTORY.md)
 - [Chapter 4 Static Consistency Audit](docs/STORY/CHAPTER_04_THE_ACCORD/CHAPTER_04_STATIC_CONSISTENCY_AUDIT.md)
+- [Chapters 2–3 Static Continuity Audit](docs/STORY/CHAPTER_02_03_STATIC_CONTINUITY_AUDIT.md)
