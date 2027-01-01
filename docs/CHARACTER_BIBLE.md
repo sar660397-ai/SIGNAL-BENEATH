@@ -68,6 +68,7 @@ This document is the source of truth for character continuity. Every concept she
 ## 4. Juno Pike — harbor mechanic
 
 **Role:** Male harbor mechanic and Rey's practical contact  
+**Pronouns:** he/him  
 **Narrative function:** A grounded local who knows the harbor's routines and recognizes when the official story does not add up.  
 **Age presentation:** Late 30s.  
 **Silhouette:** Male, sturdy medium-tall working build; broad hands, strong forearms, and a grounded stance shaped by years of mechanical work.  
