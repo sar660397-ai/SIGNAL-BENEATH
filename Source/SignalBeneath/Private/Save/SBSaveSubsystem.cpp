@@ -82,6 +82,14 @@ namespace
             MissionIds.Add(Mission.MissionId);
         }
 
+        // A stale current-mission pointer must not be interpreted as an active
+        // mission if its record is absent from the validated history.
+        if (!Candidate->CurrentMissionId.IsNone() &&
+            !MissionIds.Contains(Candidate->CurrentMissionId))
+        {
+            Candidate->CurrentMissionId = NAME_None;
+        }
+
         Candidate->SaveVersion = CurrentSaveVersion;
         return true;
     }
