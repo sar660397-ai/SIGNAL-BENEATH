@@ -35,7 +35,7 @@ The review covered the Unreal project descriptor, engine/input configuration, mo
 - Interaction scanning is called from the player Tick path. It needs a designed scan cadence, focus-change notification, target prioritization, and UI feedback before production.
 - Dialogue data does not yet have a complete authoring validator for duplicate node IDs, unreachable nodes, choice cycles, missing text, invalid consequence IDs, and orphaned content.
 - Dialogue presentation metadata is not yet consumed by a cinematic/animation director.
-- Mission runtime state is not restored into the active mission component after loading a save.
+- Active mission restoration is now wired to the save subsystem's successful-load event and also attempted at component BeginPlay; this source integration remains uncompiled and unverified.
 - Save writes are explicit; state changes are not automatically checkpointed. Atomic writes, backup/recovery, corruption handling, slot metadata, and interruption recovery remain open.
 - Campaign state is currently represented by integer flags and relationship maps in the source foundation. The complete typed campaign-state service, evidence provenance model, faction state, consent model, and migration registry are not implemented as one authoritative runtime system.
 - No authored maps, final meshes, character rigs, animation libraries, final UI, voice recordings, music, sound effects, cinematic sequences, traffic, crowd AI, or living-world simulation are included in the source foundation.
