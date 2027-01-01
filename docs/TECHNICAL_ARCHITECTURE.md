@@ -55,10 +55,10 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Cinematic action standards are documented, but no final choreographed sequences, camera tracks, synchronized foley, or action animation assets are included yet.
 - Character and district C++ Data Asset schemas exist, but editor-authored instances, final models, rigs, materials, animation, voice recordings, and levels do not yet exist in the repository.
 - Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
-- Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
+- Mission state is copied into the in-memory save model. The current source now broadcasts a successful save-load event and mission components subscribe to restore the active mission record, including when a save is loaded after the component begins play. This source integration remains uncompiled and unverified.
 - The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
+- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, active-mission restoration on save-load, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
 
 
 ---
