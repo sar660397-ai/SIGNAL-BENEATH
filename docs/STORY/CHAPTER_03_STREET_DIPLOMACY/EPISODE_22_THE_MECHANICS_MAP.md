@@ -194,11 +194,11 @@ All paths preserve the distinction between the three service responsibilities. T
 **JUNO:** That might work. But I want to review the wording.
 
 **Player choice:**
-- Credit Juno with a precise scope and her approval.
+- Credit Juno with a precise scope and his approval.
 - Include her input anonymously.
 - Leave her out of the public note.
 
-The choice writes `CH3_E22_JUNO_AGENCY`. No option punishes Juno or makes her a lesser character.
+The choice writes `CH3_E22_JUNO_AGENCY`. No option punishes Juno or diminishes his agency.
 
 **JUNO:** Good. That's my decision. Let's keep moving.
 
