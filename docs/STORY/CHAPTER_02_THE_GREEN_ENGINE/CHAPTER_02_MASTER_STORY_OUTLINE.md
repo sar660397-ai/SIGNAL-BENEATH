@@ -48,16 +48,16 @@ At the end of Episode 20, Rey should understand that Tasila was one point in a m
 
 | Episode | Title | Primary location | Narrative function |
 |---|---|---|---|
-| 11 | Lost City Gate | Nazca region, Peru; fictional lost city in the Amazon basin | Follow a documented lead from Sahara to the Nazca puquio survey and the fictional Amazon gate; teach gravity-fed water flow and introduce Thalen |
-| 12 | Green Poison | Fictional lost city terraces, seed vault, black creek landing, Ucayali river research station | Continue from the opened gate; protect a living seed archive, document a contaminated channel, and trace an Ashen-linked cargo route |
-| 13 | The Second Motor | Pump House 2 records annex, old quarter | Revisit the second-motor clue and distinguish physical fact from inference |
-| 14 | A Quiet Frequency | Old Telegraph Station, Ashen evidence archive | Corroborate a recurring signal pattern without explaining its origin |
-| 15 | Terms of Recovery | Tasila civic hall, regional coordination office | Introduce the political and commercial contest over recovery |
-| 16 | The Cost of Green | Solar Field, town service points | Show the human consequences of energy policy and incomplete evidence |
-| 17 | The Witness Problem | Tasila press room, records repository | Bring Mara Voss into the investigation and begin a responsible disclosure conflict |
-| 18 | Coastal Transfer | Tasila transit corridor, coastal freight terminal | Earn the move toward Vespera Bay through a traceable records lead |
-| 19 | A Face in the Crowd | Vespera Bay Harbor, repair district | Introduce Juno Pike and a concealed visitor presence without a public reveal |
-| 20 | Signal Beneath the City | Vespera Bay Harbor, restricted civic meeting site | Private first contact with Vael; establish the larger network and the Chapter 3 handoff |
+| 11 | Lost City Gate | Nazca region, Peru; fictional lost city in the Amazon basin | Follow the documented survey lead to the Nazca puquio and fictional Amazon gate; teach gravity-fed water flow and introduce Thalen |
+| 12 | Green Poison | Fictional lost-city terraces, seed vault, black-creek landing, Ucayali river research station | Protect the living seed archive, document a contaminated channel through approved records, and trace an Ashen-linked logistics lead |
+| 13 | The Second Motor | Ucayali river research station, station archive, observation gallery beside the lower pump house, radio room | Compare the 62 Hz archive, resonance model, and maintenance index without operating the equipment |
+| 14 | A Quiet Frequency | Lima relay records office, public communications archive, river-station remote link | Reconcile independent datasets and amendment history; strengthen pattern confidence without confirming source identity |
+| 15 | Terms of Recovery | Regional Coordination Office, Riverside Community Hall, Records Annex, temporary field reception point | Negotiate recovery support, research access, consent, and non-exclusive data rights |
+| 16 | The Cost of Green | Riverside settlements, community service desk, public utility records room, elevated observation path, regional coordination office | Compare energy allocation data with lived service impact and publish a qualified explanation |
+| 17 | The Witness Problem | Tasila Records Office, regional press room, public archive reading room, riverside interview space | Evaluate a source's claim, protect consent, and distinguish a credible account from a verified conclusion |
+| 18 | Coastal Transfer | Regional passenger terminal, public freight records office, coastal transit town, authorized terminal visitor center | Follow a traceable public transfer record while respecting restricted freight access and evidentiary limits |
+| 19 | A Face in the Crowd | Vespera Bay Harbor, public repair desk, Juno's workshop, harbor market promenade, municipal service records kiosk | Introduce Juno's independent goals and the harbor investigation; treat the distant figure as an unconfirmed lead |
+| 20 | Signal Beneath the City | Vespera Bay Harbor, authorized municipal service entrance, underground civic archive chamber, exterior harbor overlook | Establish Rey's private first contact with Vael and hand off the consent and disclosure limits to Chapter 3 |
 
 The location list is a proposed story sequence, not a completed map. Exact distances, travel times, and city geography remain subject to an approved location bible. Use clear travel transitions and do not imply instantaneous travel.
 
@@ -413,3 +413,8 @@ Do not invent answers while writing individual episodes. Escalate these for a de
 - The eventual public disclosure mechanism and the later secret summit structure.
 
 **End of Chapter 2 Master Story Outline.**
+
+
+## 12. Research-led mission-design alignment
+
+All ten episodes must follow docs/MISSION_PRODUCTION_STANDARD.md and use docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md. Each episode's primary gameplay verb, location route, evidence source, meaningful choice, character change, recovery path, and state handoff must be specified together. The current authored episode files contain episode-specific research-aligned review sections; this outline's location and narrative-function table is the canonical index and must remain synchronized with them.

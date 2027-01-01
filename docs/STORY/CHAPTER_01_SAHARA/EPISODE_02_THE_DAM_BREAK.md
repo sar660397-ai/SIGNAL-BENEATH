@@ -244,4 +244,4 @@
 
 **Agency and recovery:** choices should change which evidence is recorded, who receives the update, or which lower-service route is prioritized. Missing an optional observation must not prevent the main alert response. Preserve the distinction between a real infrastructure condition and the unexplained voice.
 
-**Continuity:** keep the filename/document title mismatch visible for later canonical cleanup; the in-document title remains “The Dam Alert.”
+**Continuity:** the filename EPISODE_02_THE_DAM_BREAK.md is retained as a legacy path for existing references; the canonical in-document and player-facing title is “The Dam Alert.” Do not use “The Dam Break” as a story title.
