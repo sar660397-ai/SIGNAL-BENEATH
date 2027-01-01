@@ -15,6 +15,19 @@ bool USBMissionComponent::StartMission(const FSBMissionRecord& Mission)
         return false;
     }
 
+    // Mission/objective IDs are persistent keys. Reject missing or duplicate
+    // objective IDs before changing the active mission or writing save state.
+    TSet<FName> ObjectiveIds;
+    for (const FSBAObjective& Objective : Mission.Objectives)
+    {
+        if (Objective.ObjectiveId.IsNone() || ObjectiveIds.Contains(Objective.ObjectiveId))
+        {
+            return false;
+        }
+
+        ObjectiveIds.Add(Objective.ObjectiveId);
+    }
+
     ActiveMission = Mission;
     ActiveMission.Status = ESBMissionStatus::Active;
 
