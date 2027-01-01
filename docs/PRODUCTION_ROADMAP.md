@@ -70,7 +70,7 @@ The target is a premium, cinematic game on Windows PC and a deliberately optimiz
 
 ## Phase 6 — Platform engineering and optimization
 - Establish named minimum/recommended/high-end PC tiers and a named Android device matrix before numeric performance targets.
-- Separate PC and Android quality profiles.
+- Separate PC and Android quality profiles; keep desktop Lumen and mesh-distance-field features out of Android defaults.
 - Set per-tier budgets for frame time, memory, texture streaming, geometry, shadows, lighting, crowds, effects, audio, loading, and thermal behavior.
 - Measure frame pacing, loading, input latency, thermal behavior, stability, and audio budgets on representative devices.
 - Preserve art direction and character identity across tiers.
