@@ -4,11 +4,11 @@
 
 **Runtime:** 27–30 minutes | **Platforms:** Windows PC and Android  
 **Locations:** Vespera Bay restricted records annex; public evidence desk; Conference Center media room  
-**Cast:** Rey, Mara, Juno, Elara, Halden, Sera, Arel (secure statement), unidentified opposing intermediary, Kenji (remote only)  
+**Cast:** Rey, Mara, Juno, Elara, Halden, Sera, Arel (secure statement), unidentified Controlled-Disclosure intermediary, Kenji (remote only)  
 **Learning objective:** Evaluate competing claims, detect selective quotation, and preserve the distinction between criticism and disinformation.
 
 ## Premise
-An Controlled-Disclosure Network attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
+The Controlled-Disclosure Network attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
 
 ## State contract
 **Reads:** `CH4_OPEN_EXCHANGE_STATUS`, `CH4_EXCHANGE_REPLICATION`, `CH4_OPEN_EXCHANGE_AIMS`. The legacy aliases `CH4_FRIENDLY_EXCHANGE` and `CH4_FRIENDLY_AIMS` are deprecated and must not be written.  
@@ -59,7 +59,7 @@ The team receives two independently authenticated invitation notices. One refere
 ## Continuity
 - Controlled-Disclosure Network seeks concealment and control, but its identity and membership remain hidden.
 - Its critique contains a legitimate provenance concern.
-- Friendly exchange remains partial, not proven in full.
+- The Open-Exchange dataset remains partially replicated, not fully validated.
 - Kenji remains remote-only.
 
 ## Production notes
