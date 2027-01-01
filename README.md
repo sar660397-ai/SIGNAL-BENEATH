@@ -80,6 +80,7 @@ Do not promote a status without evidence.
 - [AAA Evaluation and Evidence Matrix](docs/AAA_EVALUATION_AND_EVIDENCE_MATRIX.md)
 - [Production Execution Control](docs/PRODUCTION_EXECUTION_CONTROL.md)
 - [Source Foundation Static Review](docs/SOURCE_FOUNDATION_STATIC_REVIEW.md)
+- [Project Delivery Readiness](docs/PROJECT_DELIVERY_READINESS.md)
 - [Canon Decision Register](docs/CANON_DECISION_REGISTER.md)
 - [Campaign State Registry](docs/STORY/CAMPAIGN_STATE_REGISTRY.md)
 - [Chapter 1 Episode Order](docs/STORY/CHAPTER_01_SAHARA/00_EPISODE_ORDER.md)
