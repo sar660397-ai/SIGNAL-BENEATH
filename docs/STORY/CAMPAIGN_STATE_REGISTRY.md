@@ -242,3 +242,14 @@ Whenever a state key is added, renamed, removed, or changes meaning:
 6. Do not run tests, builds, playthroughs, QA, profiling, or store submissions as part of a documentation-only state change unless separately authorized.
 
 **Implementation status:** This registry is a narrative design contract. It does not claim that the state schema, save migration, or game systems have been implemented or verified.
+
+## 10. Runtime save schema alignment
+
+- Current source save schema version: **3**.
+- Canonical chapter identifiers: SAHARA, THE_GREEN_ENGINE, STREET_DIPLOMACY, THE_ACCORD.
+- Legacy version-2 chapter identifier THE_LEAK maps to SAHARA during load migration.
+- The migration changes only the chapter identifier and schema version; mission history, story flags, relationship values, and other serialized fields are preserved by the current source routine.
+- A save whose version is newer than the running source is rejected rather than loaded and later overwritten.
+- A migrated save is marked version 3 in memory and is persisted on the next successful SaveProgress call.
+- This is a narrow source-level migration, not a complete save-integrity solution. Atomic writes, backup slots, corruption recovery, active mission/objective restoration, and platform interruption handling remain open engineering requirements.
+- Migration source has not been compiled or runtime-verified. Do not mark the migration verified until a separately authorized validation stage produces retained evidence.
