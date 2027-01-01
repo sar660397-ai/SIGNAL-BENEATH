@@ -16,6 +16,7 @@ public:
 
     UFUNCTION(BlueprintCallable, Category="Dialogue") bool StartDialogue(USBDialogueAsset* Dialogue, FName StartNodeId);
     UFUNCTION(BlueprintCallable, Category="Dialogue") bool SelectChoice(int32 ChoiceIndex);
+    UFUNCTION(BlueprintCallable, Category="Dialogue") bool ContinueDialogue();
     UFUNCTION(BlueprintCallable, Category="Dialogue") void EndDialogue();
 
     UFUNCTION(BlueprintPure, Category="Dialogue") bool IsDialogueActive() const { return bDialogueActive; }
