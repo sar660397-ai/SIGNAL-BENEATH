@@ -28,16 +28,15 @@ void ASignalBeneathPlayerController::SetupInputComponent()
 void ASignalBeneathPlayerController::CaptureMouse()
 {
 	FInputModeGameOnly InputMode;
-	InputMode.SetConsumeCaptureMouseDown(true);
 	SetInputMode(InputMode);
 	bShowMouseCursor = false;
+	SetInputMode(FInputModeGameOnly());
 }
 
 void ASignalBeneathPlayerController::ReleaseMouse()
 {
 	FInputModeGameAndUI InputMode;
 	InputMode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);
-	InputMode.SetHideCursorDuringCapture(false);
 	SetInputMode(InputMode);
 	bShowMouseCursor = true;
 }
@@ -46,15 +45,10 @@ void ASignalBeneathPlayerController::OnPausePressed()
 {
 	if (bShowMouseCursor)
 	{
-		if (UGameplayStatics::IsGamePaused(this))
-		{
-			UGameplayStatics::SetGamePaused(this, false);
-		}
 		CaptureMouse();
 	}
 	else
 	{
-		UGameplayStatics::SetGamePaused(this, true);
 		ReleaseMouse();
 	}
 }
