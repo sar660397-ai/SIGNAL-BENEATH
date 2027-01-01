@@ -2,6 +2,7 @@
 
 #include "Engine/GameInstance.h"
 #include "Save/SBSaveSubsystem.h"
+#include "Save/SBSaveGame.h"
 
 USBMissionComponent::USBMissionComponent()
 {
@@ -47,7 +48,7 @@ void USBMissionComponent::HandleSaveProgressLoaded()
 
 void USBMissionComponent::RestoreActiveMission()
 {
-    const UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
     USBSaveSubsystem* SaveSubsystem = GameInstance
         ? GameInstance->GetSubsystem<USBSaveSubsystem>()
         : nullptr;
