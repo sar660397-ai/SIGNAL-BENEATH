@@ -21,9 +21,9 @@ The review covered the Unreal project descriptor, engine/input configuration, mo
 |---|---|---|
 | Player movement and camera | Basic C++ foundation | Not a complete traversal system |
 | Jump input | Binding added | Not compiled or runtime-verified |
-| Interaction | Trace/interface foundation | No final prompt UI, focus-change event, or accessibility presentation |
-| Dialogue | Node/choice foundation with routing and persistence guards | No complete dialogue UI or animation/voice presentation layer |
-| Mission | Transactional objective progression, unique-ID validation, active mission restore on load | No full mission orchestration, prerequisites, branch graph, or runtime validation |
+| Interaction | 10 Hz trace scan, focus-change event, interaction-time target refresh | No final prompt UI, prioritization policy, or integrated accessibility presentation |
+| Dialogue | Validated graph, linear continuation, branching, and guarded consequence commits | No complete dialogue UI or animation/voice presentation layer |
+| Mission | Transactional objective progression, unique-ID validation, single-active-mission guard, active mission restore on load | No authored mission-definition pipeline, prerequisites/branch graph, or runtime verification |
 | Save | Version-3 migration, canonical data validation, single last-known-good backup/fallback | No atomic file replacement, multi-generation recovery, cloud sync, corruption-injection evidence, or interruption proof |
 | Character profile | Data-asset schema | No editor-authored final character assets |
 | District profile | Data-asset schema | Does not create or stream levels |
@@ -32,8 +32,8 @@ The review covered the Unreal project descriptor, engine/input configuration, mo
 
 ## 4. Remaining engineering blockers
 - Production controls still use legacy axis/action mappings. Enhanced Input is a module dependency, but mapping contexts, input actions, platform-specific contexts, remapping, and Android touch controls are not integrated.
-- Interaction scanning is called from the player Tick path. It needs a designed scan cadence, focus-change notification, target prioritization, and UI feedback before production.
-- Dialogue data now has a source-level validator for duplicate node IDs, unreachable nodes, missing text/speaker data, invalid destinations, duplicate consequence IDs, and invalid relationship consequences. It does not yet validate choice cycles or every narrative state-key reference.
+- Interaction scanning now runs from a 10 Hz component tick, broadcasts focus changes only when target/prompt changes, and refreshes the trace at input time. Target prioritization and final UI feedback remain production work.
+- Dialogue data now has a source-level validator for duplicate node IDs, unreachable nodes, missing text/speaker data, invalid destinations, duplicate consequence IDs, and invalid relationship consequences. It does not yet validate choice cycles or every narrative state-key reference. Linear continuation and explicit terminal-line advancement are supported.
 - Dialogue presentation metadata is not yet consumed by a cinematic/animation director.
 - Active mission restoration is now wired to the save subsystem's successful-load event and also attempted at component BeginPlay; this source integration remains uncompiled and unverified.
 - Save writes are explicit; state changes are not automatically checkpointed. One last-known-good backup slot and primary-to-backup fallback are source-authored. Atomic file replacement, multi-generation recovery, corruption-injection evidence, slot metadata, and interruption recovery remain open.
