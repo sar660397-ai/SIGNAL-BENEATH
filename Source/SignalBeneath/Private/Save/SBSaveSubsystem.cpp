@@ -15,6 +15,37 @@ namespace
             ChapterId == TEXT("THE_ACCORD");
     }
 
+    bool IsValidMissionRecord(const FSBMissionRecord& Mission)
+    {
+        if (Mission.MissionId.IsNone() || Mission.Objectives.IsEmpty())
+        {
+            return false;
+        }
+
+        switch (Mission.Status)
+        {
+            case ESBMissionStatus::NotStarted:
+            case ESBMissionStatus::Active:
+            case ESBMissionStatus::Completed:
+            case ESBMissionStatus::Failed:
+                break;
+            default:
+                return false;
+        }
+
+        TSet<FName> ObjectiveIds;
+        for (const FSBAObjective& Objective : Mission.Objectives)
+        {
+            if (Objective.ObjectiveId.IsNone() || ObjectiveIds.Contains(Objective.ObjectiveId))
+            {
+                return false;
+            }
+            ObjectiveIds.Add(Objective.ObjectiveId);
+        }
+
+        return true;
+    }
+
     bool NormalizeAndValidateSave(USBSaveGame* Candidate)
     {
         if (!Candidate ||
@@ -43,37 +74,12 @@ namespace
         TSet<FName> MissionIds;
         for (const FSBMissionRecord& Mission : Candidate->MissionHistory)
         {
-            if (Mission.MissionId.IsNone() ||
-                Mission.Objectives.IsEmpty() ||
-                MissionIds.Contains(Mission.MissionId))
+            if (!IsValidMissionRecord(Mission) || MissionIds.Contains(Mission.MissionId))
             {
                 return false;
             }
 
             MissionIds.Add(Mission.MissionId);
-
-            switch (Mission.Status)
-            {
-                case ESBMissionStatus::NotStarted:
-                case ESBMissionStatus::Active:
-                case ESBMissionStatus::Completed:
-                case ESBMissionStatus::Failed:
-                    break;
-                default:
-                    return false;
-            }
-
-            TSet<FName> ObjectiveIds;
-            for (const FSBAObjective& Objective : Mission.Objectives)
-            {
-                if (Objective.ObjectiveId.IsNone() ||
-                    ObjectiveIds.Contains(Objective.ObjectiveId))
-                {
-                    return false;
-                }
-
-                ObjectiveIds.Add(Objective.ObjectiveId);
-            }
         }
 
         Candidate->SaveVersion = CurrentSaveVersion;
@@ -253,41 +259,11 @@ void USBSaveSubsystem::SetStoryLocation(FName ChapterId, FName MissionId)
     CurrentSave->CurrentMissionId = MissionId;
 }
 
-void USBSaveSubsystem::RecordMission(const FSBMissionRecord& MissionRecord)
-{
-    if (MissionRecord.MissionId.IsNone())
-    {
-        return;
-    }
-
-    EnsureSaveObject();
-    if (!CurrentSave)
-    {
-        return;
-    }
-
-    const int32 ExistingIndex = CurrentSave->MissionHistory.IndexOfByPredicate(
-        [&MissionRecord](const FSBMissionRecord& Existing)
-        {
-            return Existing.MissionId == MissionRecord.MissionId;
-        });
-
-    if (ExistingIndex != INDEX_NONE)
-    {
-        CurrentSave->MissionHistory[ExistingIndex] = MissionRecord;
-    }
-    else
-    {
-        CurrentSave->MissionHistory.Add(MissionRecord);
-    }
-}
 
 bool USBSaveSubsystem::CommitMissionRecord(const FSBMissionRecord& MissionRecord)
 {
-    if (MissionRecord.MissionId.IsNone() ||
-        (MissionRecord.Status != ESBMissionStatus::Active &&
-         MissionRecord.Status != ESBMissionStatus::Completed &&
-         MissionRecord.Status != ESBMissionStatus::Failed))
+    if (!IsValidMissionRecord(MissionRecord) ||
+        MissionRecord.Status == ESBMissionStatus::NotStarted)
     {
         return false;
     }
