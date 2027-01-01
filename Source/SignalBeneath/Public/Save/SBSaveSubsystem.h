@@ -7,6 +7,8 @@
 
 class USBSaveGame;
 
+DECLARE_DYNAMIC_MULTICAST_DELEGATE(FSBSaveProgressLoaded);
+
 UCLASS()
 class SIGNALBENEATH_API USBSaveSubsystem : public UGameInstanceSubsystem
 {
@@ -21,6 +23,12 @@ public:
 
     UFUNCTION(BlueprintPure, Category="Save")
     USBSaveGame* GetCurrentSave() const { return CurrentSave; }
+
+    UFUNCTION(BlueprintPure, Category="Save")
+    bool GetMissionRecord(FName MissionId, FSBMissionRecord& OutRecord) const;
+
+    UPROPERTY(BlueprintAssignable, Category="Save")
+    FSBSaveProgressLoaded OnProgressLoaded;
 
     UFUNCTION(BlueprintCallable, Category="Story")
     void SetStoryFlag(FName FlagId, int32 Value);
