@@ -72,21 +72,14 @@ bool USBDialogueComponent::SelectChoice(int32 ChoiceIndex)
 
         // Do not advance the conversation if a required persistent consequence
         // cannot be committed; this avoids silently losing player decisions.
-        if (!SaveSubsystem)
+        if (!SaveSubsystem ||
+            !SaveSubsystem->CommitDialogueChoice(
+                SelectedChoice.StoryFlagId,
+                SelectedChoice.StoryFlagValue,
+                SelectedChoice.RelationshipCharacterId,
+                SelectedChoice.RelationshipDelta))
         {
             return false;
-        }
-
-        if (!SelectedChoice.StoryFlagId.IsNone())
-        {
-            SaveSubsystem->SetStoryFlag(SelectedChoice.StoryFlagId, SelectedChoice.StoryFlagValue);
-        }
-
-        if (!SelectedChoice.RelationshipCharacterId.IsNone() && SelectedChoice.RelationshipDelta != 0)
-        {
-            SaveSubsystem->AdjustCharacterRelationship(
-                SelectedChoice.RelationshipCharacterId,
-                SelectedChoice.RelationshipDelta);
         }
     }
 
