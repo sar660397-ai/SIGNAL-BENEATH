@@ -15,32 +15,32 @@ The team traces Green Engine infrastructure contracts through public procurement
 **Writes:** `CH4_CONTRACT_PATTERN` = `template_reuse_confirmed | partial`; `CH4_RESPONSIBILITY_MAP` = `mixed`; `CH4_DELIBERATE_OMISSION` = `documented | unproven`; `CH4_PUBLIC_RECORD_REQUEST` = boolean; `CH4_ASHEN_AUTHORITY_CORROBORATION` = boolean.  
 **Downstream:** Episode 43 tests the findings with an independent visitor community; E60 may confirm the distributed three-role model only if this corroboration and E39's three-record evidence are both present.
 
-## S01 — "The Index" (4 min)
+## Scene S01 — "The Index" (4 min)
 Imani shows the public contract index.
 **IMANI:** Same template, different projects. That alone is not misconduct.
 **ELARA:** We need approval history and review notes.
 **Interaction:** Filter records by date, approving office, and review status. A cross-reference to E39's three authorization references reveals three distinct role labels in the public provenance trail: logistics/communications, site operation, and records custody. The records-custody authority is a rotating institutional office, not a named individual.
 
-## S02 — "Three Kinds of Failure" (5 min)
+## Scene S02 — "Three Kinds of Failure" (5 min)
 Daniel explains that a rushed approval, a conflict of interest, and a knowingly omitted review are different findings.
 **DANIEL:** I signed one file without reading the annex. That was negligence. I did not know what the annex contained.
 **MARA:** Will you correct the record?
 **DANIEL:** Yes, if the correction includes the full timeline.
 **Interaction:** Classify evidence without collapsing every failure into conspiracy.
 
-## S03 — "The Missing Review" (5 min)
+## Scene S03 — "The Missing Review" (5 min)
 A dated memo shows that one contractor knew an independent review had failed but submitted the older approval anyway.
 **REY:** This is stronger than a pattern. It is a documented omission.
 **ELARA:** For this contract only. Don't extend it to every project.
 **Interaction:** Attach the memo to the specific contract and mark scope limitations. The Anchor site's operation record maps to the site-operation stream; Brannock's documented records map only to logistics/communications. The third stream is records custody. No one record authorizes all three functions.
 
-## S04 — "Who Benefited?" (5 min)
+## Scene S04 — "Who Benefited?" (5 min)
 The team maps payment approvals and decision rights.
 **JUNO:** Some companies benefited from weak controls. That doesn't prove every worker knew.
 **MARA:** We name the decision chain, not an entire workforce.
 **Interaction:** Separate institutional benefit, individual knowledge, and unproven intent.
 
-## S05 — "The Public Request" (4 min)
+## Scene S05 — "The Public Request" (4 min)
 Mara files a narrow request for the missing review history.
 **HALDEN:** There may be lawful redactions.
 **MARA:** Then explain them. Don't erase the record.
@@ -48,7 +48,7 @@ Mara files a narrow request for the missing review history.
 
 **State update:** Set CH4_ASHEN_AUTHORITY_CORROBORATION=true only when the three roles are separately supported by the source records; otherwise false.
 
-## S06 — "A Reply from the Marsh" (4 min)
+## Scene S06 — "A Reply from the Marsh" (4 min)
 A community liaison from the Swamp Outskirts asks to meet about an independent visitor presence.
 **REY:** We'll listen without assuming the contract explains everything.
 **End card:** EPISODE 42 COMPLETE.
