@@ -67,3 +67,14 @@ A notice arrives that the Controlled-Disclosure Network still controls access to
 
 ## Production notes
 The sanctuary is fictional and separate from protected real-world habitats. Dialogue emphasizes consent and neutrality. Narrative design only.
+
+## Accessibility and platform requirements
+- All mandatory information in this episode must be available through readable text and visual presentation; no essential clue may rely on color, audio, or vibration alone.
+- Provide adjustable subtitle size, background opacity, line spacing, speaker identification, and a reviewable dialogue/radio log.
+- Policy matrices, evidence review, negotiation choices, and document comparisons must support keyboard navigation on PC and large touch targets, zoom/readability, and non-time-limited inspection on Android.
+- Provide clear focus/highlight states, plain-language labels, contrast-safe states, and an optional hint/recovery route that preserves the underlying story facts.
+- Support remappable PC controls, configurable Android touch layout, adjustable camera sensitivity, pause/resume at safe points, and reduced camera motion.
+- Mission-critical audio cues receive a visual/text equivalent; captions identify meaningful off-screen and environmental information.
+- Missing an optional clue, taking extra time to read, or using an accessibility option must not remove a required branch or worsen a character relationship.
+- UI text must remain localization-ready; avoid text baked into textures and leave room for text expansion and right-to-left layout where supported.
+- These are episode requirements, not evidence that the relevant UI or accessibility features are already implemented.
