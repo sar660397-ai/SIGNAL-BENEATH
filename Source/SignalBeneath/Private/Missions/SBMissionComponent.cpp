@@ -93,7 +93,7 @@ void USBMissionComponent::RestoreActiveMission()
 
 bool USBMissionComponent::CommitMission(const FSBMissionRecord& Mission) const
 {
-    const UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
     USBSaveSubsystem* SaveSubsystem = GameInstance
         ? GameInstance->GetSubsystem<USBSaveSubsystem>()
         : nullptr;
