@@ -71,6 +71,7 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
 
     LoadedSave->SaveVersion = CurrentSaveVersion;
     CurrentSave = LoadedSave;
+    OnProgressLoaded.Broadcast();
     return true;
 }
 
@@ -249,5 +250,27 @@ bool USBSaveSubsystem::CommitDialogueChoice(
         Relationship = FMath::Clamp(Relationship + RelationshipDelta, -100, 100);
     }
 
+    return true;
+}
+
+bool USBSaveSubsystem::GetMissionRecord(FName MissionId, FSBMissionRecord& OutRecord) const
+{
+    if (!CurrentSave || MissionId.IsNone())
+    {
+        return false;
+    }
+
+    const FSBMissionRecord* Record = CurrentSave->MissionHistory.FindByPredicate(
+        [MissionId](const FSBMissionRecord& Existing)
+        {
+            return Existing.MissionId == MissionId;
+        });
+
+    if (!Record)
+    {
+        return false;
+    }
+
+    OutRecord = *Record;
     return true;
 }
