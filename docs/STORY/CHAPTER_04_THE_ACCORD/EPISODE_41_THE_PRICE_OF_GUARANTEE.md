@@ -17,19 +17,22 @@ The summit moves from broad principles to enforceable guarantees. Delegations di
 
 ## Scene S01 — "Who Pays?" (5 min)
 **PRESIDENT WARD:** Verification cannot depend on the wealth of the institution being reviewed.
-**PRESIDENT MEHR:** Nor should the originating community lose its data because it cannot fund an audit.
+**PRESIDENT VALE:** Every guarantee needs a review date and a usable appeal route.
+**PRESIDENT LAURENT:** Scientific review must remain independent from political conclusions.
 **PRESIDENT ADLER:** A shared fund and reciprocal review can distribute the burden.
-**PRESIDENT COSTA:** Include local observers. Communities should not pay to prove that they deserve protection.
 **Interaction:** Choose a pooled, independently administered review fund with public accounting.
 
 ## Scene S02 — "What Counts as a Breach?" (5 min)
+**PRESIDENT LIN:** The originating community must retain control of its data and consent.
+**PRESIDENT MOROZOV:** An accusation must not become a penalty before independent review.
+**PRESIDENT RAO:** A system that protects archives but leaves residents without recourse is not a safeguard.
 **PRESIDENT SENDA:** A missed deadline is not the same as deliberate falsification.
-**PRESIDENT MOROZOV:** And an accusation must not become a penalty before review.
-**PRESIDENT LAURENT:** Then use a graduated response: notice, independent assessment, remedy, and only then suspension.
+**PRESIDENT COSTA:** Include local observers. Communities should not pay to prove that they deserve protection.
+**PRESIDENT MEHR:** The evidence must remain connected to the researchers and communities who gathered it.
 **Interaction:** Arrange a fair breach-review sequence.
 
 ## Scene S03 — "The Civilian Guarantee" (5 min)
-**PRESIDENT RAO:** A system that protects archives but leaves residents without recourse is not a safeguard.
+**PARISA:** A system that protects archives but leaves residents without recourse is not a safeguard.
 **SIRANI:** Our communities must have a way to refuse contact without losing access to neutral protection.
 **VAEL:** Agreed. Consent cannot be traded for assistance.
 **Interaction:** Add a civilian complaint channel, non-retaliation rule, and independent remedy.
@@ -43,6 +46,17 @@ Halden warns that extensive review may delay urgent exchanges.
 
 ## Scene S05 — "The Compromise" (5 min)
 All ten Presidents accept the framework in principle, while recording individual reservations on implementation cost and scope. Their speaking and decision order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran.
+**PRESIDENTIAL CONFIRMATIONS — FIXED ORDER**
+**PRESIDENT WARD:** The United States accepts the framework for drafting.
+**PRESIDENT VALE:** The United Kingdom accepts, with the appeal route retained.
+**PRESIDENT LAURENT:** France accepts, with independent science protected.
+**PRESIDENT ADLER:** Germany accepts, with measurable audit standards.
+**PRESIDENT LIN:** China accepts, with originator consent preserved.
+**PRESIDENT MOROZOV:** Russia accepts, with reciprocal review.
+**PRESIDENT RAO:** India accepts, with civilian remedies.
+**PRESIDENT SENDA:** Japan accepts, with negative results publishable.
+**PRESIDENT COSTA:** Brazil accepts, with community challenge rights.
+**PRESIDENT MEHR:** Iran accepts, with local researchers' voice protected.
 **MARA:** The dissent belongs beside the agreement.
 **REY:** A guarantee is meaningful only if people can see where it is contested.
 **Interaction:** Finalize a balanced draft or mark it incomplete. Both paths continue; the quality of later negotiations changes.

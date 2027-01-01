@@ -30,14 +30,14 @@ Elara finds that one custodian controls the release schedule for multiple relate
 ## S03 — "The Lawful Route" (5 min)
 Parisa proposes a neutral escrow copy with originator consent, audit logging, and a review panel.
 **PARISA:** No one loses ownership. No one gains unilateral control.
-**PRESIDENT ADLER:** We can verify access without publishing sensitive contents.
+**ELARA:** We can verify access without publishing sensitive contents.
 **Interaction:** Assemble escrow safeguards.
 
 ## S04 — "The Objection" (5 min)
 Keth argues that escrow could still expose sensitive knowledge.
 **KETH:** A copy is a new risk.
-**PRESIDENT SENDA:** Then minimize what is copied and record every access.
-**PRESIDENT WARD:** Reciprocal review applies to everyone.
+**PARISA:** Then minimize what is copied and record every access.
+**MARA:** Reciprocal review applies to everyone.
 **Interaction:** Add scope limitation, independent custodian, access log, and sunset review.
 
 ## S05 — "Temporary Leverage" (4 min)
