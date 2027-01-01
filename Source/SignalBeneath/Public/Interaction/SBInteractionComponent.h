@@ -4,6 +4,7 @@
 #include "Components/ActorComponent.h"
 #include "SBInteractionComponent.generated.h"
 
+class AActor;
 class ISBInteractable;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FSBInteractionFocusChanged, AActor*, FocusedActor, FText, Prompt);
