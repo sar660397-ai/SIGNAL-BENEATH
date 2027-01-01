@@ -21,7 +21,9 @@ The canonical distribution is 10 + 10 + 15 + 25. It supersedes older shorthand t
 - All inspected episode files identify Windows PC and Android as target platforms.
 - Accessibility-related requirements or production notes are present across the 60 episode documents.
 - Chapter 4 has been harmonized with a dedicated Accessibility and platform requirements section in every episode, 36–60.
+- A targeted Chapter 2–3 audit corrected the Harbor vertical slice to use the canonical Episode 20 first private meeting and aligned Juno Pike pronouns in Episodes 18, 19, 21, and 22 with the Character Bible.
 - The Chapter 4 static audit records the episode-level checks, the accessibility harmonization, and the Episode 50 independent-observer state correction.
+- The Chapter 2–3 static audit records first-contact and Juno Pike identity continuity corrections.
 - Episodes 11–60 are supported by a master roadmap and campaign state registry; Chapter 1 has its own continuity master, episode order, audit, and timeline/location bible.
 
 ## 3. What this inventory does not certify
