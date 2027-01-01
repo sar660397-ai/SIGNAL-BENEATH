@@ -85,3 +85,4 @@ Do not promote a status without evidence.
 - [Chapter 1 Timeline and Location Bible](docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md)
 - [Chapter 2 State Consumption Contract](docs/STORY/CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md)
 - [Campaign Episodes 11–60 Master Roadmap](docs/STORY/CAMPAIGN_EPISODES_11-60_MASTER_ROADMAP.md)
+- [Chapter 4 Static Consistency Audit](docs/STORY/CHAPTER_04_THE_ACCORD/CHAPTER_04_STATIC_CONSISTENCY_AUDIT.md)
