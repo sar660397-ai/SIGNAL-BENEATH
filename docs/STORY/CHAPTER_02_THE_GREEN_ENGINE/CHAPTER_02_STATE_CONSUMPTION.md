@@ -100,7 +100,7 @@ Never reset these values at chapter transition. The dam remains standing in ever
 - Validate mutually exclusive route pairs before opening Chapter 2: VIKTOR_LEADS / VIKTOR_SOLO; YARD_FIGHT / YARD_TALK.
 - Distinguish unknown, false, unavailable, unconfirmed, and not applicable. A boolean alone must not be overloaded to mean all five.
 - Keep the original Chapter 1 save immutable as a migration source. Chapter 2 may add new fields but must not silently reinterpret existing ones.
-- Add a save-schema version migration before shipping any schema change. The current technical architecture notes save schema version 2; future changes require explicit migration rules.
+- Add a save-schema version migration before shipping any schema change. The current source save schema is version 3. A narrow version-2 migration maps the retired THE_LEAK chapter identifier to canonical SAHARA; it is source-authored but unverified. Future persistent-field changes still require explicit versioned migration rules.
 - If a legacy field is renamed, preserve a compatibility mapping and update every producer/consumer.
 
 ## 4. Opening presentation requirements
