@@ -84,7 +84,7 @@ Sirani confirms that their civilization will remain autonomous. They may observe
 
 ## Scene S05 — "A City Changes Slowly" (5 min)
 **Location:** Vespera Bay Harbor and Downtown.
-A montage shows practical changes: a public complaint desk opens, researchers publish a corrected methods note, local residents attend a service-continuity meeting, and Mara posts an accessible audit summary. Juno returns to her repair work with new transparency requirements for civic contracts. Halden submits to an independent review of earlier decisions.
+A montage shows practical changes: a public complaint desk opens, researchers publish a corrected methods note, local residents attend a service-continuity meeting, and Mara posts an accessible audit summary. Juno returns to his repair work with new transparency requirements for civic contracts. Halden submits to an independent review of earlier decisions.
 
 **JUNO:** It isn't a perfect city.
 **MARA:** It is a city where the paperwork can be challenged.
