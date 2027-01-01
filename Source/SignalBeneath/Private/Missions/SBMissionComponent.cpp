@@ -8,6 +8,16 @@ USBMissionComponent::USBMissionComponent()
     PrimaryComponentTick.bCanEverTick = false;
 }
 
+bool USBMissionComponent::CommitMission(const FSBMissionRecord& Mission) const
+{
+    const UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    USBSaveSubsystem* SaveSubsystem = GameInstance
+        ? GameInstance->GetSubsystem<USBSaveSubsystem>()
+        : nullptr;
+
+    return SaveSubsystem && SaveSubsystem->CommitMissionRecord(Mission);
+}
+
 bool USBMissionComponent::StartMission(const FSBMissionRecord& Mission)
 {
     if (Mission.MissionId.IsNone() || Mission.Objectives.IsEmpty())
@@ -15,8 +25,6 @@ bool USBMissionComponent::StartMission(const FSBMissionRecord& Mission)
         return false;
     }
 
-    // Mission/objective IDs are persistent keys. Reject missing or duplicate
-    // objective IDs before changing the active mission or writing save state.
     TSet<FName> ObjectiveIds;
     for (const FSBAObjective& Objective : Mission.Objectives)
     {
@@ -28,15 +36,21 @@ bool USBMissionComponent::StartMission(const FSBMissionRecord& Mission)
         ObjectiveIds.Add(Objective.ObjectiveId);
     }
 
-    ActiveMission = Mission;
-    ActiveMission.Status = ESBMissionStatus::Active;
-
-    for (FSBAObjective& Objective : ActiveMission.Objectives)
+    FSBMissionRecord CandidateMission = Mission;
+    CandidateMission.Status = ESBMissionStatus::Active;
+    for (FSBAObjective& Objective : CandidateMission.Objectives)
     {
         Objective.bCompleted = false;
     }
 
-    PersistActiveMission();
+    // Persist first. If the save service is unavailable, leave the currently
+    // active mission untouched rather than reporting a false successful start.
+    if (!CommitMission(CandidateMission))
+    {
+        return false;
+    }
+
+    ActiveMission = MoveTemp(CandidateMission);
     OnMissionUpdated.Broadcast(ActiveMission);
     return true;
 }
@@ -48,7 +62,8 @@ bool USBMissionComponent::CompleteObjective(FName ObjectiveId)
         return false;
     }
 
-    FSBAObjective* Objective = ActiveMission.Objectives.FindByPredicate(
+    FSBMissionRecord CandidateMission = ActiveMission;
+    FSBAObjective* Objective = CandidateMission.Objectives.FindByPredicate(
         [ObjectiveId](const FSBAObjective& Item)
         {
             return Item.ObjectiveId == ObjectiveId;
@@ -60,8 +75,7 @@ bool USBMissionComponent::CompleteObjective(FName ObjectiveId)
     }
 
     Objective->bCompleted = true;
-
-    const bool bHasIncompleteObjectives = ActiveMission.Objectives.ContainsByPredicate(
+    const bool bHasIncompleteObjectives = CandidateMission.Objectives.ContainsByPredicate(
         [](const FSBAObjective& Item)
         {
             return !Item.bCompleted;
@@ -69,10 +83,15 @@ bool USBMissionComponent::CompleteObjective(FName ObjectiveId)
 
     if (!bHasIncompleteObjectives)
     {
-        ActiveMission.Status = ESBMissionStatus::Completed;
+        CandidateMission.Status = ESBMissionStatus::Completed;
     }
 
-    PersistActiveMission();
+    if (!CommitMission(CandidateMission))
+    {
+        return false;
+    }
+
+    ActiveMission = MoveTemp(CandidateMission);
     OnMissionUpdated.Broadcast(ActiveMission);
     return true;
 }
@@ -84,26 +103,15 @@ bool USBMissionComponent::FailActiveMission()
         return false;
     }
 
-    ActiveMission.Status = ESBMissionStatus::Failed;
-    PersistActiveMission();
+    FSBMissionRecord CandidateMission = ActiveMission;
+    CandidateMission.Status = ESBMissionStatus::Failed;
+
+    if (!CommitMission(CandidateMission))
+    {
+        return false;
+    }
+
+    ActiveMission = MoveTemp(CandidateMission);
     OnMissionUpdated.Broadcast(ActiveMission);
     return true;
-}
-
-void USBMissionComponent::PersistActiveMission()
-{
-    UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
-    if (!GameInstance)
-    {
-        return;
-    }
-
-    USBSaveSubsystem* SaveSubsystem = GameInstance->GetSubsystem<USBSaveSubsystem>();
-    if (!SaveSubsystem)
-    {
-        return;
-    }
-
-    SaveSubsystem->SetStoryLocation(NAME_None, ActiveMission.MissionId);
-    SaveSubsystem->RecordMission(ActiveMission);
 }
