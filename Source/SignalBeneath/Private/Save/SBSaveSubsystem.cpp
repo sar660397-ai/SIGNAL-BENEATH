@@ -6,6 +6,79 @@
 namespace
 {
     constexpr int32 CurrentSaveVersion = 3;
+
+    bool IsCanonicalChapter(FName ChapterId)
+    {
+        return ChapterId == TEXT("SAHARA") ||
+            ChapterId == TEXT("THE_GREEN_ENGINE") ||
+            ChapterId == TEXT("STREET_DIPLOMACY") ||
+            ChapterId == TEXT("THE_ACCORD");
+    }
+
+    bool NormalizeAndValidateSave(USBSaveGame* Candidate)
+    {
+        if (!Candidate ||
+            Candidate->SaveVersion < 2 ||
+            Candidate->SaveVersion > CurrentSaveVersion)
+        {
+            return false;
+        }
+
+        if (Candidate->SaveVersion == 2 &&
+            Candidate->CurrentChapterId == TEXT("THE_LEAK"))
+        {
+            Candidate->CurrentChapterId = TEXT("SAHARA");
+        }
+
+        if (Candidate->CurrentChapterId.IsNone())
+        {
+            Candidate->CurrentChapterId = TEXT("SAHARA");
+        }
+
+        if (!IsCanonicalChapter(Candidate->CurrentChapterId))
+        {
+            return false;
+        }
+
+        TSet<FName> MissionIds;
+        for (const FSBMissionRecord& Mission : Candidate->MissionHistory)
+        {
+            if (Mission.MissionId.IsNone() ||
+                Mission.Objectives.IsEmpty() ||
+                MissionIds.Contains(Mission.MissionId))
+            {
+                return false;
+            }
+
+            MissionIds.Add(Mission.MissionId);
+
+            switch (Mission.Status)
+            {
+                case ESBMissionStatus::NotStarted:
+                case ESBMissionStatus::Active:
+                case ESBMissionStatus::Completed:
+                case ESBMissionStatus::Failed:
+                    break;
+                default:
+                    return false;
+            }
+
+            TSet<FName> ObjectiveIds;
+            for (const FSBAObjective& Objective : Mission.Objectives)
+            {
+                if (Objective.ObjectiveId.IsNone() ||
+                    ObjectiveIds.Contains(Objective.ObjectiveId))
+                {
+                    return false;
+                }
+
+                ObjectiveIds.Add(Objective.ObjectiveId);
+            }
+        }
+
+        Candidate->SaveVersion = CurrentSaveVersion;
+        return true;
+    }
 }
 
 void USBSaveSubsystem::EnsureSaveObject()
@@ -25,15 +98,26 @@ bool USBSaveSubsystem::SaveProgress(const FString& SlotName, int32 UserIndex)
     }
 
     EnsureSaveObject();
-    if (!CurrentSave)
+    if (!NormalizeAndValidateSave(CurrentSave))
     {
         return false;
     }
 
-    CurrentSave->SaveVersion = CurrentSaveVersion;
-    if (CurrentSave->CurrentChapterId.IsNone())
+    const FString BackupSlotName = SlotName + TEXT("_Backup");
+
+    // Preserve the last known-good primary before replacing it. If the old
+    // primary cannot be read/validated or the backup write fails, do not
+    // overwrite the only known recovery copy.
+    if (UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex))
     {
-        CurrentSave->CurrentChapterId = TEXT("SAHARA");
+        USBSaveGame* PreviousSave = Cast<USBSaveGame>(
+            UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
+
+        if (!NormalizeAndValidateSave(PreviousSave) ||
+            !UGameplayStatics::SaveGameToSlot(PreviousSave, BackupSlotName, UserIndex))
+        {
+            return false;
+        }
     }
 
     CurrentSave->LastSavedAt = FDateTime::UtcNow();
@@ -42,34 +126,53 @@ bool USBSaveSubsystem::SaveProgress(const FString& SlotName, int32 UserIndex)
 
 bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
 {
-    if (SlotName.IsEmpty() || !UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex))
+    if (SlotName.IsEmpty())
     {
         return false;
     }
 
-    USBSaveGame* LoadedSave = Cast<USBSaveGame>(
-        UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
+    const FString BackupSlotName = SlotName + TEXT("_Backup");
+    USBSaveGame* LoadedSave = nullptr;
 
-    if (!LoadedSave || LoadedSave->SaveVersion < 2 || LoadedSave->SaveVersion > CurrentSaveVersion)
+    if (UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex))
     {
-        // Never overwrite a save created by a newer, incompatible build.
+        USBSaveGame* PrimarySave = Cast<USBSaveGame>(
+            UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
+
+        // A future-version primary is not a corruption fallback case. Refuse
+        // to load an older backup and risk silently downgrading newer progress.
+        if (PrimarySave && PrimarySave->SaveVersion > CurrentSaveVersion)
+        {
+            return false;
+        }
+
+        if (NormalizeAndValidateSave(PrimarySave))
+        {
+            LoadedSave = PrimarySave;
+        }
+    }
+
+    if (!LoadedSave && UGameplayStatics::DoesSaveGameExist(BackupSlotName, UserIndex))
+    {
+        USBSaveGame* BackupSave = Cast<USBSaveGame>(
+            UGameplayStatics::LoadGameFromSlot(BackupSlotName, UserIndex));
+
+        if (BackupSave && BackupSave->SaveVersion > CurrentSaveVersion)
+        {
+            return false;
+        }
+
+        if (NormalizeAndValidateSave(BackupSave))
+        {
+            LoadedSave = BackupSave;
+        }
+    }
+
+    if (!LoadedSave)
+    {
         return false;
     }
 
-    // Version 2 used the retired chapter label THE_LEAK. Preserve all other
-    // stored state and migrate only this chapter identifier to canonical SAHARA.
-    if (LoadedSave->SaveVersion <= 2 &&
-        LoadedSave->CurrentChapterId == TEXT("THE_LEAK"))
-    {
-        LoadedSave->CurrentChapterId = TEXT("SAHARA");
-    }
-
-    if (LoadedSave->CurrentChapterId.IsNone())
-    {
-        LoadedSave->CurrentChapterId = TEXT("SAHARA");
-    }
-
-    LoadedSave->SaveVersion = CurrentSaveVersion;
     CurrentSave = LoadedSave;
     OnProgressLoaded.Broadcast();
     return true;
