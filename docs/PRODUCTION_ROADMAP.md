@@ -1,5 +1,7 @@
 # Production Roadmap
 
+- [Chapter 4 Episodes 36–60 Consistency Audit](STORY/CHAPTER_04_EPISODE_36_60_CONSISTENCY_AUDIT.md) — cross-episode canon, state-schema, scene-structure, ratification and remaining script-completion gates.
+
 ## Master quality standard
 
 See [AAA Quality & Production Completion Standard](AAA_QUALITY_AND_PRODUCTION_COMPLETION_STANDARD.md) for the project-wide quality definition, discipline requirements, production gates, risk register, and remaining documentation backlog. This standard is a specification, not evidence that assets or playable systems have been implemented.
