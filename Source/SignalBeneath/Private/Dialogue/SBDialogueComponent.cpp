@@ -10,7 +10,7 @@ USBDialogueComponent::USBDialogueComponent()
 
 bool USBDialogueComponent::StartDialogue(USBDialogueAsset* Dialogue, FName StartNodeId)
 {
-    if (!IsValid(Dialogue) || StartNodeId.IsNone())
+    if (bDialogueActive || !IsValid(Dialogue) || StartNodeId.IsNone())
     {
         return false;
     }
