@@ -204,7 +204,7 @@ The scene durations declared in each episode are the total mission runtime. Any 
 
 ### E60 — Signal Beneath
 **Mission verb:** audit, implement, observe.  
-**Sequence:** (1) inspect public audit and the Ashen authority finding; (2) visit the four guarantees in fixed Presidential order where authorized; (3) record individual monitored/external status; (4) confirm Sirani's autonomy; (5) observe bounded city changes and character payoffs; (6) return to Sabalan and detect a new unclassified signal.  
+**Sequence:** (1) inspect the public audit and its exact scope; (2) verify the Ashen three-role finding only when both E39 evidence and E42 corroboration are present; (3) visit the four guarantees only to the extent authorized by adopted or provisional status; (4) record each human-network participant's monitored/external status individually; (5) confirm Sirani's autonomy and observe bounded city changes; (6) return to Sabalan and log the new signal as an unclassified first observation. In the deferred branch, no new instrument or Presidential pledge is staged.  
 **Choice:** audit full report or summary; publish gaps now or with dated appendix; Rey's full or limited final testimony.  
 **Recovery:** unavailable station yields verified summary; deferred branch never activates an unauthorized guarantee; non-repeatable signal remains preliminary.  
 **Character beat:** Rey becomes an accountable witness; Mara publishes correction history; Juno returns to independent civic work; Elara's oversight is reviewable; Halden accepts limits; Vael respects separate mandates; Sirani remains independent.  
@@ -237,3 +237,15 @@ The scene durations declared in each episode are the total mission runtime. Any 
 | E60 — Signal Beneath | No new formal session in deferred branch | Adopted/provisional branches may present the ten Presidents' statements in fixed order. Deferred branch displays the previously recorded decisions in that order and does not stage a new meeting or imply a new pledge. |
 
 **No substitution rule:** an ambassador, minister, adviser, general, scientist, clerk, or visitor cannot occupy a national seat, cast a national vote, sign for a country, or speak on behalf of a President. Technical advisers may explain evidence in their own professional capacity only. The player never chooses a President's vote.
+
+
+## Revision alignment note — 2027-01-01
+
+The episode files remain the source for authored dialogue. The following corrections are now authoritative across the companion package:
+
+- E42 uses the same six-scene heading convention as the other Chapter 4 episode files.
+- E43 uses Open-Exchange Network and Controlled-Disclosure Network as the canonical names; the legacy labels are not story terminology.
+- E48 corrects the grammar and identifies the Controlled-Disclosure Network without assigning its membership to a country or population. Deprecated `CH4_FRIENDLY_*` aliases are not written.
+- E59 is a six-scene ratification episode. Its status is derived only after the ten authenticated Presidential decisions are recorded. A missing decision is pending; unanimous full ratification is adopted; unanimous acceptance of the defined interim instrument is provisional; all other complete decision sets are deferred.
+- E60 distinguishes full Accord scope, interim-instrument scope, and deferred status. It does not imply that provisional ratification activates every guarantee.
+- Juno Pike remains male and uses he/him pronouns.
