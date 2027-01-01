@@ -29,7 +29,7 @@ The target is a premium, cinematic game on Windows PC and a deliberately optimiz
 - Choice consequence routing to typed campaign state and character relationships.
 - Mission transitions with stable IDs, prerequisites, objective states, terminal outcomes, and recovery paths.
 - Journal/evidence records with provenance, confidence, consent, and chronology.
-- Versioned save migration, atomic-write strategy, backup/recovery, slot metadata, and active mission restoration.
+- Versioned save migration, canonical data validation, last-known-good backup/fallback, atomic-write strategy, slot metadata, and active mission restoration.
 **Exit gate:** typed persistent-state contract, migration table, branch matrix, evidence model, and save/restore design approved.
 
 ## Phase 3 — Harbor cinematic vertical slice
