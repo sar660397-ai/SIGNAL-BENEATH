@@ -65,6 +65,14 @@ bool USBDialogueAsset::Validate(FName StartNodeId, FText& OutError) const
         return Fail(TEXT("Dialogue start node does not exist."));
     }
 
+    for (const FSBDialogueNode& Node : Nodes)
+    {
+        if (!Node.NextNodeId.IsNone() && !NodeById.Contains(Node.NextNodeId))
+        {
+            return Fail(TEXT("Dialogue linear node points to a missing next node."));
+        }
+    }
+
     TSet<FName> ConsequenceIds;
     for (const FSBDialogueNode& Node : Nodes)
     {
@@ -73,6 +81,11 @@ bool USBDialogueAsset::Validate(FName StartNodeId, FText& OutError) const
             if (Choice.ChoiceText.IsEmpty())
             {
                 return Fail(TEXT("Dialogue contains a choice with no display text."));
+            }
+
+            if (!Node.NextNodeId.IsNone())
+            {
+                return Fail(TEXT("Dialogue node cannot define both a linear next node and player choices."));
             }
 
             if (!Choice.NextNodeId.IsNone() && !NodeById.Contains(Choice.NextNodeId))
@@ -115,6 +128,11 @@ bool USBDialogueAsset::Validate(FName StartNodeId, FText& OutError) const
         if (!NodePtr || !*NodePtr)
         {
             return Fail(TEXT("Dialogue graph contains an invalid node reference."));
+        }
+
+        if (!(*NodePtr)->NextNodeId.IsNone() && !Visited.Contains((*NodePtr)->NextNodeId))
+        {
+            Pending.Add((*NodePtr)->NextNodeId);
         }
 
         for (const FSBDialogueChoice& Choice : (*NodePtr)->Choices)
