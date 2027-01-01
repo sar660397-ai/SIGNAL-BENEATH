@@ -246,3 +246,13 @@ A harbor announcement interrupts the conversation. The city map on a nearby publ
 ## Research notes for production
 
 Review informed-consent and research-participant principles with authoritative ethics guidance. The fictional contact protocol is a narrative device, not a real-world first-contact policy.
+
+## Research-aligned mission review
+
+**Primary player verbs:** define contact boundaries, verify consent, and communicate a qualified public statement. The debrief, rules room, reply, public line, ordinary work, and shared map should alternate interpersonal scenes with an explorable harbor route.
+
+**Agency:** the player sets what may be recorded, who may receive the record, and which claims remain private. Vael's mandate is limited to the authorized topics; no private conversation becomes public proof by default. A refusal or pause is a valid outcome, not a failed mission.
+
+**Character transformation:** Rey moves from private contact to accountable witness. Mara must balance public interest with source protection. Juno's ordinary work keeps the story grounded in the city rather than making every scene about first contact.
+
+**Recovery:** if the player misses a consent condition, the contact protocol can be reviewed before publication. Kenji remains remote-only.

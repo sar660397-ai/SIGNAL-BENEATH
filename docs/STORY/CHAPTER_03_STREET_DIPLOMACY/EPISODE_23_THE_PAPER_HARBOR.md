@@ -234,3 +234,13 @@ Each option preserves the evidence gap. A choice to publish cannot omit the cave
 ## Research notes for production
 
 Review property, lease, public procurement, and records-retention terminology with a jurisdiction-appropriate legal or municipal records consultant. Vespera Bay agencies and documents are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** reconstruct a property chain, compare documentary rights, and request a missing record. The index, four rights, old notice, missing page, contractor interview, and public gap record should form a clear archive-to-location investigation.
+
+**Evidence discipline:** ownership, lease, operational responsibility, and contractor access are separate relationships. Proximity or overlapping dates do not prove coordination. The player must be able to state exactly what the records establish and what remains unknown.
+
+**Agency:** choose a narrow clarification request or a broader public-record request with additional privacy review. Both retain the missing-page gap and carry a follow-up obligation into E24.
+
+**Recovery:** a certified index can preserve progress if the original attachment is unavailable; it must not be treated as the missing page itself.

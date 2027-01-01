@@ -257,3 +257,13 @@ A notification arrives: the municipal archive has opened a public index of recen
 ## Research notes for production
 
 Verify map scale, metadata, public works responsibility, and contract-boundary concepts with authoritative municipal GIS and procurement guidance. All Vespera Bay maps and agencies are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** navigate, compare map layers, and validate a service route. The three maps, legend, worker interviews, shared segment, name on the map, and corrected map should be integrated into the physical Harbor repair district.
+
+**Spatial design:** use landmarks and visible route geometry to teach scale, date, source, and uncertainty. The player should be able to walk the shared segment and discover why different service boundaries leave a maintenance gap. Avoid relying only on a waypoint marker.
+
+**Agency:** the player decides which map layer receives a qualified correction and which worker testimony is attributed. Juno's technical knowledge helps interpret the route but does not make him an all-purpose expert.
+
+**Recovery:** a missed route detail can be checked at the public map archive. The corrected map carries forward as a usable record in E23.

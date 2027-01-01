@@ -106,3 +106,13 @@ A local conservation liaison offers an authorized visit to a nearby interpretive
 
 ## Research notes
 Production should verify geographic and geological descriptions with authoritative regional and geological references and consult local experts. Real Sabalan features must be depicted accurately; the archive and signal anomaly are explicitly fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** inspect an archive, compare a measurement with its interpretation, and document geological context. The research invitation, mountain record, appendix, interval comparison, independent review, and second landscape should provide a clear transition from urban evidence to regional science.
+
+**Geographic and cultural accuracy:** the archive and anomaly are fictional; Mount Sabalan and Ardabil Province are real. Consult regional geoscience sources and local cultural reviewers for landscape, weather, architecture, and pronunciation. Do not portray the real mountain as a secret facility or imply that local institutions made fictional discoveries.
+
+**Agency:** the player chooses the confidence label and publication scope. The raw record remains unchanged, and independent review can confirm custody without confirming cause.
+
+**Continuity:** explicit travel transition, authorized local guide, and remote-only Kenji are mandatory.

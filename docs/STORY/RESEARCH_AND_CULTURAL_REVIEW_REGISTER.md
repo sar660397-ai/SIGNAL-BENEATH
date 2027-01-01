@@ -79,3 +79,21 @@ The following subjects appear in the campaign and require source-level review be
 ## 6. Production gate
 
 No factual or cultural claim is approved for final release solely because it appears in an authored script. A claim is release-ready only after its source, wording, uncertainty, and reviewer are recorded. This register does not claim that subject-matter or cultural reviews have already been completed.
+
+
+## 7. Game-design research sources and application
+
+The following peer-reviewed and practitioner sources inform the campaign's mission-design methodology. They are design references, not factual sources for the game's fictional events:
+
+| Reference | Design principle applied | Project application |
+|---|---|---|
+| Smith et al. (2011), UC Santa Cruz, Situating Quests | Quest and level design are interdependent | Mission route and spatial layout authored with the quest |
+| Carmichael & Mould (2014), Carleton University, Coherent Emergent Stories | Nonlinear content needs narrative coherence | Branch graph, reconvergence, and state-backed callbacks |
+| Winters & Zhu (2014), Drexel University, Structural Composition Patterns | Spatial composition can guide without removing agency | Landmarks, readable routes, and optional exploration |
+| Gómez-Maureira et al. (2021), University of Twente, Curiosity-Driven Exploration | Level patterns can encourage exploration | Optional discoveries with evidence payoffs |
+| Harris & Caldwell (2024), University of Suffolk, Transfiguration Paradigm | Quests can focus on character transformation, not only tasks | Each episode records character entry/exit state and causal change |
+| Tanenbaum & Tanenbaum (2009), Simon Fraser University, Commitment to Meaning | Agency is more than option count | Choice intent, known/unknown information, and persistent consequence |
+| Pichlmair & Johansen (2020), Designing Game Feel | Physicality, feedback, and input support shape interaction | Feedback, animation, camera, audio, and input specifications |
+| Techland (2024), Places and their Stories | Quest, level design, and art are integrated disciplines | Cross-discipline mission review before production lock |
+
+Full bibliography and URLs: docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md.

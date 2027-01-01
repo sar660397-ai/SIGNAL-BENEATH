@@ -235,3 +235,13 @@
 - **Performance QA:** Test the spillway gallery on a mid-range phone. Confirm spray caps hold 30 fps.
 - **Accessibility QA:** Test the timer and pressure diagram in grayscale. Test the repair with the extended time setting.
 - **Store classification:** Describe the dam emergency and tense investigation accurately in each platform questionnaire. This revision removes explosive-device content and player-operated infrastructure controls.
+
+## Research-aligned mission review
+
+**Primary player verb:** assess a public infrastructure alert and coordinate a safe, evidence-led response. The siren, wadi, spillway house, gate lesson, and voice in the spray should form a spatial progression from warning to verification to decision.
+
+**World and factual boundary:** the dam remains standing in every branch. Any flooded outcome refers only to lower service areas under controlled evacuation. The player observes and communicates; qualified personnel retain responsibility for real infrastructure operations. The water/flow lesson should be taught through a safe diagram or environmental comparison, not an unsafe procedure.
+
+**Agency and recovery:** choices should change which evidence is recorded, who receives the update, or which lower-service route is prioritized. Missing an optional observation must not prevent the main alert response. Preserve the distinction between a real infrastructure condition and the unexplained voice.
+
+**Continuity:** keep the filename/document title mismatch visible for later canonical cleanup; the in-document title remains “The Dam Alert.”

@@ -313,3 +313,13 @@ A low vibration passes through the roof. Mara looks toward the dam. The sound fa
 - **Mobile production note:** Keep the pressure check, symbolic phase puzzle, and pursuit controls readable and operable on a 6-inch screen.
 - **Store classification note:** Describe the non-graphic pursuit, public-infrastructure sabotage theme, and arrest accurately in each platform's content questionnaire. Final ratings are platform-determined.
 - **Scope note:** Audio, mobile, and store notes are production requirements for later review; no QA or execution checks are claimed in this revision.
+
+## Research-aligned mission review
+
+**Primary player verbs:** interpret a symbolic motor model, compare pump records, and reconstruct a lawful route to the next evidence location. The pump house, rotor lesson, repair scene, old-quarter lead, and safehouse must feel like connected spaces rather than unrelated set pieces.
+
+**Learning and safety:** teach electromagnetic rotation through an abstract visual model. Any infrastructure restoration remains expert-led; the player identifies a fictional record discrepancy and communicates it, not performs electrical or mechanical repair steps.
+
+**Agency and continuity:** DRIVER_CHOICE and WAREHOUSE_9_ROUTE determine which character or record supplies the next lead. Preserve Brannock's independent custody/escape flags and the Viktor roster branch. A missing route clue can be replaced by a verified public record, not a fabricated live-tracking capability.
+
+**Pacing:** use the pump-room soundscape and quieter safehouse scene as contrast. The episode should end with a clear personal cost and a concrete handoff into the dam finale.

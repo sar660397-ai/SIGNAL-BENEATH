@@ -63,3 +63,11 @@ Implemented foundations include a third-person player character, follow camera, 
 - [Chapter 1 Episode Order](docs/STORY/CHAPTER_01_SAHARA/00_EPISODE_ORDER.md)
 - [Chapter 1 Timeline and Location Bible](docs/STORY/CHAPTER_01_SAHARA/CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md)
 - [Chapter 2 State Consumption Contract](docs/STORY/CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md)
+
+
+## Narrative design standards
+
+- [Academic Game-Design Benchmark](docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md)
+- [Mission Production Standard](docs/MISSION_PRODUCTION_STANDARD.md)
+- [Campaign State Registry](docs/STORY/CAMPAIGN_STATE_REGISTRY.md)
+- [Research and Cultural Review Register](docs/STORY/RESEARCH_AND_CULTURAL_REVIEW_REGISTER.md)

@@ -22,7 +22,7 @@ Nadiya sets the observation rules.
 **Interaction:** Identify wetland functions from a field guide; no off-route movement.
 
 ## S02 — "Not Your Evidence" (5 min)
-**SIRANI:** The friendly movement says our caution proves we support secrecy. The opposing movement says our independence proves their control is necessary. Both are wrong.
+**SIRANI:** The Open-Exchange Network says our caution proves we support secrecy. The Controlled-Disclosure Network says our independence proves their control is necessary. Both are wrong.
 **REY:** What do you want recorded?
 **SIRANI:** That we decide for ourselves, and that we may refuse both.
 **Interaction:** Record the statement exactly within consent scope.
@@ -69,3 +69,23 @@ Sirani offers to facilitate a neutral conversation if both principal movements a
 
 ## Production notes
 Boardwalk route is accessible and conservation-led. The ecology sequence uses a visual field guide. No wildlife handling. Narrative design only.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene states its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Guided wetland observation
+The player remains on an accessible boardwalk with Nadiya and records three visible habitat indicators. The field guide explains water storage, habitat value, and seasonal variation without turning the wetland into an obstacle course. Sirani authorizes one limited statement about being misrepresented by both networks. The player chooses whether to publish that attributed statement or only the environmental context. Correlation between field recording and signal timestamp is not treated as causation.
+
+### Terminology correction
+Replace legacy phrases such as "friendly movement" and "opposing movement" with Open-Exchange Network and Controlled-Disclosure Network. Neither is a moral label or a country proxy.

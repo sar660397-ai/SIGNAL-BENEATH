@@ -283,3 +283,13 @@ In every path, the source's identity remains outside the public evidence packet.
 ## Research notes for production
 
 Verify newsroom source-protection practices, public archive catalogue processes, and evidence provenance using authoritative journalism and archival guidance. The fictional source protocol must not be presented as legal advice.
+
+## Research-aligned mission review
+
+**Primary player verbs:** assess testimony, corroborate a claim, and define a safe publication scope. The incoming message, editor discussion, missing number, face in the crowd, right-to-wait choice, and route ledger should each advance the evidence chain.
+
+**Agency and ethics:** the player may publish a verified narrow claim, delay pending corroboration, or withhold the source's identity while publishing the public-interest finding. Consent and source-safety states must travel with every quotation. No choice should reveal private contact details or turn an allegation into a confirmed conclusion.
+
+**Narrative consequence:** Mara's editorial decision changes public trust and the next source route. The source's right to wait must be respected even if it delays the investigation.
+
+**Recovery:** a missing source detail can be corroborated from public records; if not, it remains explicitly unresolved. Kenji stays remote-only.

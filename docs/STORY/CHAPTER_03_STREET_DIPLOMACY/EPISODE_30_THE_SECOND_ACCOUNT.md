@@ -219,3 +219,13 @@ The game marks the anonymous note as dependent, not independent.
 ## Research notes for production
 
 Review source corroboration, document provenance, archival metadata, and responsible reporting with relevant professional consultants. All records and institutions are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** test source independence, reconstruct a room-booking chain, and compare phrase specificity. The second note, booking record, chain reconstruction, common phrase, evidence conclusion, and forum transition should build a rigorous corroboration puzzle.
+
+**Evidence discipline:** two accounts are not independent if they derive from the same original source. The player traces who could have seen the event, who received a summary, and when the phrase entered public circulation. Similar wording alone is not proof of coordination.
+
+**Agency:** the player can classify the second account as independent, dependent, or unresolved. This changes confidence and the questions asked at the forum, not the identity of the participants.
+
+**Recovery:** a missing booking detail can be recovered from a public index, but it cannot substitute for the original record.

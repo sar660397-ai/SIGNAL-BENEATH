@@ -112,6 +112,14 @@ The opening recap should be concise and state-driven:
 - The Anchor remains mysterious according to ANCHOR_STATE; no route should imply the wider extraterrestrial mystery is solved.
 - Educational completion flags affect the codex, not character morality or access to essential services.
 
-## 5. Not yet decided
+## 5. Authored Chapter 2 consumption and continuity status
 
-This document does not author Chapter 2 missions, decide the relationship between the Sahara chapter and the Vespera Bay campaign, or assign consequences to archive-only learning flags. Those require deliberate story design.
+Chapter 2 Episodes 11–20 are authored in the chapter folder and form the direct continuation of Chapter 1. The Chapter 2 State Consumption Contract remains authoritative for how Chapter 1 state is read; individual episode scripts own their new Chapter 2 state writes. This contract does not imply that any mission or state system is implemented or playable.
+
+- Episode 11 begins the Nazca/Amazon investigation through a documented survey lead. It must not reset Chapter 1 outcomes or treat the puquio as an alien machine.
+- Episodes 12–14 expand the ecological, station, and Lima record trails. Each new finding remains bounded by its source and confidence.
+- Episodes 15–20 carry the recovery agreement, public-service consequences, witness consent, coastal transfer, Juno's trust, and first contact with Vael.
+- The relationship between the Sahara/Tasila opening and Vespera Bay is resolved by the Canon Decision Register: Vespera Bay becomes a major later-campaign setting, and its characters enter only when their knowledge, travel, and motivation are authored.
+- Learning flags affect the codex and player understanding; they do not automatically establish character morality, source identity, or scientific truth.
+
+All new Chapter 2 keys require defaults, allowed values, writers, readers, and explicit migration notes in the Campaign State Registry before implementation.

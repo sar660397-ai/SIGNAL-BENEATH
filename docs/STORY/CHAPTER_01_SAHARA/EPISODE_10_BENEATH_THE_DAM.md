@@ -362,3 +362,13 @@ Seraphine offers to take responsibility for the Anchor and remove it from the da
 - **Episode 9 connections:** `PUMP_2_REPAIRED`, `SECOND_MOTOR_KNOWN`, `TRACKER_PLANTED`, and `BRANNOCK_CAPTURED` are integrated into the finale.
 - **Chapter 2 connections:** `ANCHOR_STATE`, `CHAPTER_1_OUTCOME`, `DMITRI_RESCUED`, `DMITRI_INJURED`, and `NADIR_TESTIFIES` should be read by the Chapter 2 opening where relevant. The exact Chapter 2 state table should be maintained in its own continuity document.
 - **Production review note:** Audio, performance, accessibility, and store-classification notes are requirements for later production review. No QA, build, or execution checks are claimed in this revision.
+
+## Research-aligned mission review
+
+**Primary player verbs:** navigate an authorized inspection route, interpret a simplified foundation-monitoring model, and make a consequential disclosure/response choice. The road, gallery entrance, curtain lesson, Dmitri scene, Anchor reveal, Warden encounter, and final choice should escalate from public infrastructure stakes to personal and campaign stakes.
+
+**Engineering and safety boundary:** seepage, uplift, grout curtains, and drainage galleries are explained through diagrams and monitoring records. Qualified authorities direct any real restoration. The player does not perform hazardous work or receive operational engineering instructions.
+
+**Canon and agency:** the dam remains standing in every ending. The flooded outcome means lower service areas flooded under controlled evacuation. Dmitri is rescued alive and uninjured at the handoff. The Anchor remains only partially understood; the ending should answer the immediate question while preserving the larger mystery.
+
+**Continuity:** carry every Chapter 1 choice into Chapter 2 without reset. Brannock custody and escape remain separate, Viktor's field availability follows the mutually exclusive roster flags, and Kenji remains remote-only.

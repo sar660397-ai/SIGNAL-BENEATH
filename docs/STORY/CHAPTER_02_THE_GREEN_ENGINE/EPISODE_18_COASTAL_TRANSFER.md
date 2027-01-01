@@ -289,3 +289,13 @@ The passenger service pulls away. On the route display, the destination changes 
 ## Research notes for production
 
 Verify the educational treatment of bills of lading, manifests, receiving acknowledgements, chain of custody, and public procurement records with authoritative logistics and public-records sources. Fictional contractor codes and shipment references must not resemble active real shipment identifiers.
+
+## Research-aligned mission review
+
+**Primary player verbs:** plan a public transit route, compare freight metadata, and verify chain of custody. The passenger route, crate code, boundary, ordinary explanation, local introduction, and city transition should create a grounded travel investigation.
+
+**Evidence boundary:** a manifest or transfer code does not prove the contents of a shipment. The player compares authorized records and speaks with public-facing staff; restricted freight areas and cargo operations remain off-limits.
+
+**Agency:** the player can choose which record to request first and which discrepancy to flag for follow-up. The choice affects the strength and timing of the harbor lead, not the unverified cargo contents.
+
+**World design:** use the passenger terminal and coastal town as navigable spaces with landmarks, optional worker stories, and readable exit routes. Do not make a restricted gate the only route forward.

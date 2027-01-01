@@ -118,3 +118,13 @@ A distant signal appears on the public monitoring display. It is logged without 
 
 ## Research notes
 Review public communication of scientific uncertainty, civic consultation, summit protocol, and accessible interpretation. All institutions, statements, and events are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** prepare a qualified public statement, listen to community responses, and record disagreement without forcing consensus. The statement, square, open microphone, Sirani's choice, summit invitation, and witness invitation should create a public-facing chapter finale.
+
+**Agency:** the player chooses the scope and wording of the disclosure. Public questions may change the order of follow-up topics and the trust of individual characters, but no option can turn limited evidence into certainty. Sirani's decision to decline a public appearance must be respected and must not be treated as an endorsement or rejection of the human process.
+
+**Diplomatic handoff:** the summit invitation is addressed to the ten Presidents in the canonical order. The formal national representatives in Chapter 4 are Presidents only; technical experts and civilian advisers support them without replacing them.
+
+**Continuity:** carry the disclosure level, public response, witness role, and independent status into E36. The next chapter begins with a new procedural problem, not a reset.

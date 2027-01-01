@@ -71,3 +71,20 @@ The delegations enter through separate doors into the Conference Center. The pub
 
 ## Production and accessibility
 Each arrival has a unique camera composition and music motif. Ensure flag designs are accurate and never use color alone for identification. All arrival routes are accessible and non-tactical. This is a narrative design script.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene must state its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus. Never silently upgrade an unresolved claim.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Harbor protocol walk
+The player follows public viewing points and verifies each arrival after it occurs. For every President, compare flag, nameplate, and arrival record; never use color alone. A broadcast graphic contains one documented mismatch. The player chooses immediate transparent correction or an independent second review. Every leader has a unique arrival route, receiving arrangement, camera composition, pause, and English line. The ten Presidents remain in fixed order, Iran tenth. The player does not control escorts or private security.

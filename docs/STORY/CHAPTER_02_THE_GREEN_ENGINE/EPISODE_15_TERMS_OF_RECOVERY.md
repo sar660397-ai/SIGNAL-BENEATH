@@ -347,3 +347,13 @@ A service notice is pinned to the board. Two nearby settlements have received di
 ## Research notes for production
 
 During later research, verify the distinction between emergency procurement, data custodianship, informed consent, research reuse, and publication correction rights using authoritative public-sector and research-ethics sources. Do not present the fictional clauses as legal advice or as a description of any real consortium.
+
+## Research-aligned mission review
+
+**Primary player verbs:** negotiate access terms, compare public-interest safeguards, and reconstruct a consent-based data agreement. The coordination office, community hall, records annex, and field reception point should each represent a different stakeholder's needs.
+
+**Agency:** the player must compare recovery funding, research access, exclusivity, data ownership, originator consent, retention, and appeal rights. A community may accept urgent support while refusing exclusive control of its archives. Record that distinction explicitly.
+
+**Character and world:** community delegates need distinct objectives and constraints; they must not exist only to approve Rey's preferred policy. Juno's remote contribution remains limited to his authorized role, and Kenji stays remote-only.
+
+**Recovery:** a rejected clause should return to the negotiation table with a clear reason. A partial agreement may preserve essential services while leaving research access unresolved. No branch should imply that aid must be traded for private data.

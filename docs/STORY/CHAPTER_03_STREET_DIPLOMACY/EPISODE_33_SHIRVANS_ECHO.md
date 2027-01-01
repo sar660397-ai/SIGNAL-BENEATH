@@ -108,3 +108,13 @@ Laleh receives an invitation to join an upcoming scientific and diplomatic evide
 
 ## Research notes
 Verify the geography and visitor access practices for Shirvan Darreh-Si with local authorities and regional experts. The fictional acoustic event must not be presented as an actual phenomenon at the site.
+
+## Research-aligned mission review
+
+**Primary player verbs:** observe, control comparison conditions at a conceptual level, and interpret an acoustic record. The visitor route, first echo, environmental controls, second voice, no-flag discussion, and invitation should escalate from ordinary acoustics to a bounded anomaly.
+
+**Science and safety:** teach reflection, absorption, and environmental variation through a safe visual/audio model. Do not ask the player to enter unstable terrain, leave marked routes, disturb wildlife, or operate field equipment. Local guides and conservation staff control access.
+
+**Agency:** the player chooses which recordings meet the comparison standard and whether the source remains unresolved. The presence of Sirani does not establish their civilization's origin or align them with a political network.
+
+**Accessibility:** every important sound cue has captions and a visual equivalent; the audio puzzle is never audio-only.

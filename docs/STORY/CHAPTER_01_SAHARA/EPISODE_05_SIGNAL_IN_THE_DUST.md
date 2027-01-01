@@ -280,3 +280,13 @@ Mara Voss stands outside the station with her notebook, looking east toward the 
 - **Mobile interaction:** Circuit diagram and Morse drill support one-thumb input, adjustable timing, text alternatives, and shape-based cues.
 - **Store classification:** Describe the episode's suspense, trespass/investigation themes, and non-graphic confrontation accurately in each platform's rating questionnaire.
 - **Production status:** Audio, mobile, and store checks are future production tasks; none are represented as completed here.
+
+## Research-aligned mission review
+
+**Primary player verbs:** observe, compare a pattern, and choose a disclosure scope. The sounder, line lesson, trace, caravan road, and signal room should connect as one investigation with a visible route and a clear reason to move between locations.
+
+**Evidence and agency:** the player may choose to broadcast a qualified observation or retain it for another comparison, but must not be able to turn an uncertain signal into a confirmed source identity. Keep raw readings, environmental context, and interpretation as separate journal layers.
+
+**Curiosity and recovery:** optional roadside traces should deepen the mystery and be recoverable through a later archive summary. The main route must remain completable without every optional discovery.
+
+**Character continuity:** each character should react to the disclosure choice according to their established knowledge and motive. Preserve all earlier campaign state and record exactly what was shared publicly.

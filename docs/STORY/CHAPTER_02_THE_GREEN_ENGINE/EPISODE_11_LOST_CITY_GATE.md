@@ -403,3 +403,13 @@ The camera follows the newly revealed stairway into darkness. A faint light appe
 - **State integrity:** Do not overwrite Chapter 1 states. Write every new Episode 11 state on all routes.
 - **Status:** This is a narrative design document. It does not claim the episode is implemented, playable, tested, or performance-verified.
 - **No execution:** No build, test, playthrough, QA, profiling, or store submission is authorized by this document.
+
+## Research-aligned mission review
+
+**Primary player verbs:** survey, map, and interpret. The Nazca-region puquio, spiral well, underground gallery, river/canopy route, and gate must form a spatial discovery chain. Use sightlines, water-level markers, and local guide commentary to direct exploration without turning an archaeological site into a platforming obstacle course.
+
+**Learning integration:** explain gravity-fed water movement through a safe diagram and observation of the existing system. The puquio is a human achievement, not an alien machine. Local specialists control site access and technical interpretation.
+
+**Agency and continuity:** the player may record different levels of survey completeness, but cannot change the historical function of the puquio or claim an origin for the signal. Preserve Chapter 1 state and distinguish a newly discovered pattern from proof of source identity.
+
+**Recovery:** missed optional survey details can be recovered from the authorized site log, marked as secondary evidence.

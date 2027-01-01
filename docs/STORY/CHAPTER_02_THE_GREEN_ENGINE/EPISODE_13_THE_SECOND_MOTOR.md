@@ -305,3 +305,13 @@ The third category remains unconfirmed.
 ## 8. Status
 
 This is a full narrative design draft. It does not claim the episode is implemented, playable, tested, or performance-verified. No build, test, playthrough, QA, profiling, or store submission is authorized.
+
+## Research-aligned mission review
+
+**Primary player verbs:** compare records, model resonance, and verify an archived claim. The station, 62 Hz record, paper motor, resonance lesson, lower observation gallery, and report room should build from a measurable pattern to a cautious conclusion.
+
+**Learning integration:** teach resonance through a symbolic visualization in which repeated input changes a model's response. The player does not operate or alter real station equipment. The station hydrologist and technician retain professional authority.
+
+**Agency:** STATION_TRUST and the archive-copy choice should affect what records the team may quote and who receives the report, not whether the signal is declared extraterrestrial. A missing maintenance record remains a documented gap.
+
+**Character arc:** station staff must have credible reasons to cooperate or hesitate. Their funding concern should change the interview and report terms, not make them obstructive by default.

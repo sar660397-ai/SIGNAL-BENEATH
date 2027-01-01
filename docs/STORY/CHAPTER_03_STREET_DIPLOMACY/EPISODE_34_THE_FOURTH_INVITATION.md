@@ -110,3 +110,13 @@ The formal invitation is issued. The summit participant order is confirmed in th
 
 ## Research notes
 Consult experts in research governance, data stewardship, international science agreements, and civilian oversight. All named delegates and diplomatic events are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** design an evidence protocol, compare research standards, and define a visitor boundary. The civilian table, research questions, evidence charter, visitor boundary, summit invitation, and city response should distinguish scientific collaboration from state-level diplomacy.
+
+**Diplomatic rule:** this episode is a technical workshop. Researchers and civilian participants may recommend methods, but they do not represent countries or make national commitments. Any later formal summit seat belongs only to the relevant country's President.
+
+**Agency:** the player selects chain-of-custody, independent review, publication, and correction clauses. The invitation is to a formal Presidential summit, not to a meeting where scientists or envoys substitute for Presidents.
+
+**Character and continuity:** Sirani remains independent. Parisa's role is an independent researcher, not the President of Iran. Kenji remains remote-only.

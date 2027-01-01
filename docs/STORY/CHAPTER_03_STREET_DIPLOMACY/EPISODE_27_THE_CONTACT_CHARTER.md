@@ -227,3 +227,13 @@ As the group leaves, a sealed invitation is delivered to the committee. It reque
 ## Research notes for production
 
 Review public governance, consent, independent oversight, privacy, and treaty-drafting concepts with legal and ethics consultants. The charter is fictional and should not be presented as actual international law.
+
+## Research-aligned mission review
+
+**Primary player verbs:** negotiate charter clauses, assign oversight, and test an appeal route. The room, five guarantees, record custodian, challenge process, limited signature, and closing charter should each be a distinct interaction.
+
+**Agency:** the player chooses which clauses are complete, which require revision, and whether a participant signs a limited charter or remains outside it. A signature is not consent to every future contact or disclosure.
+
+**Character and world:** the civic committee must include different priorities and internal disagreement. Vael's mandate is separate from human institutions; no one may sign on his behalf. The public plaza and archive should make the charter's public-facing nature tangible.
+
+**Continuity:** a provisional or unsigned charter must remain provisional or unsigned in later state. Do not upgrade it through a scene transition.

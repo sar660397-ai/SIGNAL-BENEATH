@@ -14,7 +14,7 @@ The official ten-country summit is a separate process represented only by the te
 
 ## State contract
 **Reads:** `CH4_NETWORKS_DISTINCT`, `CH4_INVITATION_A`, `CH4_INVITATION_B`, `CH4_MEMBERSHIP_REVEAL`.  
-**Writes:** `CH4_OPEN_EXCHANGE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_NETWORK_MEMBERSHIP_DISCLOSURE` = `concealed | individual_verified`; `CH4_NATIONAL_ATTRIBUTION` = `prohibited`; `CH4_OPEN_EXCHANGE_VISITOR_CONTACT` = `peaceful_distinct_civilization`; `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT` = `distinct_control_oriented_civilization`; `CH4_INDEPENDENT_VISITOR_STATUS` = `none`; `CH4_FACTION_REVEAL` = `partial`. Preserve all prior state.  
+**Writes:** `CH4_OPEN_EXCHANGE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_NETWORK_MEMBERSHIP_DISCLOSURE` = `concealed | individual_verified`; `CH4_NATIONAL_ATTRIBUTION` = `prohibited`; `CH4_OPEN_EXCHANGE_VISITOR_CONTACT` = `peaceful_distinct_civilization`; `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT` = `distinct_visitor_civilization_with_staged_disclosure_mandate`; `CH4_INDEPENDENT_VISITOR_STATUS` = `independent_observer | declined`; `CH4_FACTION_REVEAL` = `partial`. Preserve all prior state.  
 **Downstream:** Episode 51 compares the groups' actual terms and internal disagreements.
 
 ## Scene S01 — "The First Table" (5 min)
@@ -80,3 +80,20 @@ The custodian seals two separate summaries and records their provenance.
 
 ## Production notes
 Use parallel scene grammar but distinct environments and sound design. Never imply all members of a nation share one position. This is a narrative design script.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene states its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Anonymized table reconstruction
+Two consented meeting summaries are reconstructed in separate rooms. The player classifies policy statements under consent, independent review, staged disclosure, civilian protection, and centralized authority. Internal dissent is retained for both networks. A draft label that infers a country from accent, flag, office, or geography must be removed. Sirani's status is independent observer, not absent or aligned. Individual membership remains concealed.

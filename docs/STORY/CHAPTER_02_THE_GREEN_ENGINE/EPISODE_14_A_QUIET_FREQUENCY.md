@@ -236,3 +236,13 @@ If the player chooses either of the first two and consents to a journalist brief
 ## 8. Status
 
 This is a full narrative design draft. It does not claim that the episode is implemented, playable, tested, or performance-verified. No build, test, playthrough, QA, profiling, or store submission is authorized.
+
+## Research-aligned mission review
+
+**Primary player verbs:** reconcile datasets, reconstruct an amendment history, and choose a disclosure scope. Lima's records office, three-record comparison, amendment, river-station call, and public statement should be one urban investigation with a readable route.
+
+**Evidence discipline:** separate recurring timing pattern, timestamp quality, record classification, and source identity. A repeated pattern can strengthen confidence that the records are related without proving who or what produced it.
+
+**Agency:** LIMA_DISCLOSURE changes which qualified summary is public and who receives the full provenance note. The player must not be able to publish private contact details or silently upgrade SIGNAL_SOURCE_CONFIDENCE into source confirmation.
+
+**Pacing:** use the city archive's physical layout and public research spaces for exploration between interviews. Kenji remains remote-only.

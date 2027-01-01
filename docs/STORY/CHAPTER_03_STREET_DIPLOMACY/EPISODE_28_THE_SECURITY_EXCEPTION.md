@@ -223,3 +223,13 @@ A message arrives from a community liaison: a witness to an unusual event wants 
 ## Research notes for production
 
 Review privacy, emergency governance, proportionality, and independent oversight concepts with legal and ethics consultants. All institutions and events are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** evaluate an exception request, test proportionality, and set review limits. The mailbox, proposed exception, clock, blank-cheque clause, dissent, and temporary decision should form an institutional investigation.
+
+**Agency:** compare scope, necessity, duration, independent authorization, appeal, public logging, and post-event review. The player may approve a narrow temporary exception, reject it, or defer pending independent authorization. No option grants unlimited secrecy.
+
+**Safety and production boundary:** this episode concerns governance and accountability only. Do not include practical security vulnerabilities, operational procedures, or ways to bypass access controls.
+
+**Recovery:** a missing authorizing record leaves the request pending; it does not permit an assumed approval. Preserve the right to challenge the exception after it expires.

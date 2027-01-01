@@ -531,3 +531,13 @@ Episode 4 must use the following roster logic:
 - Keep the mutually exclusive branch flags mutually exclusive.
 - Episode 4 must read the handoff conditions above.
 - Do not create an injury consequence from `TIMER_STOPPED = false`; that flag changes Elara's energy and caution only.
+
+## Research-aligned mission review
+
+**Primary player verbs:** interview, investigate, and reconstruct. Viktor's room, the market alley, and the abandoned depot should each provide a different evidence mode: personal history, witness testimony, and environmental/transport records.
+
+**Agency:** Viktor's trust and field availability must affect what the player can learn and who accompanies the next route. The VIKTOR_SOLO and VIKTOR_LEADS states remain mutually exclusive. A witness interview should preserve the difference between memory, inference, and corroborated record.
+
+**Learning integration:** railway history is best taught through a contextual object or timeline the player inspects during depot exploration, not a detached lecture. The player should understand why the transport detail matters to the current investigation.
+
+**Recovery and pacing:** if the player misses one depot clue, a later certified record can preserve progression while lowering evidence confidence. Keep Kenji remote-only and do not place him in the field.

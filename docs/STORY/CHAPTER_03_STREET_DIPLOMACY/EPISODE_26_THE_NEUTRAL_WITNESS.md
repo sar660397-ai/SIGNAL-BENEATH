@@ -241,3 +241,13 @@ A notification arrives: the municipal civic committee has offered a public sessi
 ## Research notes for production
 
 Consult research-ethics and conflict-of-interest guidance for independent review, disclosure, and measurement reporting. All characters and institutions are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** verify observer credentials, disclose conflicts, and define observation scope. The name list, observation gallery, grant review, Vael's condition, and final record should create a clear chain from qualification to bounded testimony.
+
+**Agency:** the player chooses which observation claims the witness is qualified to make and which require independent corroboration. A grant or institutional affiliation is disclosed as a possible conflict, not treated as proof of bias. Vael's consent condition must be recorded precisely.
+
+**Narrative consequence:** the witness can strengthen process credibility without becoming a verdict on the signal's origin. The record must preserve what was seen, what was inferred, and what was not observed.
+
+**Recovery:** missing credentials can be checked through the public institution's register; unresolved conflict information remains visible as a limitation.

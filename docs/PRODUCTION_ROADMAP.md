@@ -90,3 +90,8 @@ The target is a premium, cinematic game presentation on Windows PC and a deliber
 - **Gate E — Release:** accessibility, localization, legal/licensing, ratings, store, and support readiness.
 
 A gate is complete only when its deliverables exist and have been reviewed. No phase is considered finished solely because its documentation is written. The added living-world, evidence, faction, weather, and rendering systems remain planned until their implementation and review evidence exist.
+
+
+## Research-led mission design gate
+
+Before any episode enters pre-production, review it against docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md and docs/MISSION_PRODUCTION_STANDARD.md. The review must include quest/level integration, primary gameplay verb, player agency, evidence provenance, character transformation, state defaults and readers, failure/recovery, runtime accounting, accessibility, and cross-discipline dependencies. This is a paper-design gate; it does not authorize or imply tests, builds, playthroughs, profiling, or QA.

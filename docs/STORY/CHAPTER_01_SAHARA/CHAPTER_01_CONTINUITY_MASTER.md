@@ -343,6 +343,6 @@ The Chapter 2 opening should reflect the consequences of `CHAPTER_1_OUTCOME` wit
 5. Keep the educational interfaces conceptual and non-operational; technical work remains with qualified personnel.
 6. The Chapter 2 state-consumption table now exists at `../CHAPTER_02_THE_GREEN_ENGINE/CHAPTER_02_STATE_CONSUMPTION.md`; update it whenever a Chapter 1 state or Chapter 2 consumer changes.
 7. The canonical timeline/location bible now exists at `CHAPTER_01_TIMELINE_AND_LOCATION_BIBLE.md`. Exact dates, map scale, and travel durations remain intentionally TBD.
-8. Resolve the Sahara/Tasila versus Vespera Bay campaign relationship in `docs/CANON_DECISION_REGISTER.md` before writing a scenario that crosses the two story packages.
+8. The Sahara/Tasila and Vespera Bay relationship is resolved by `docs/CANON_DECISION_REGISTER.md`: Sahara is Chapter 1, Vespera Bay enters in the later campaign, and every character's first appearance, knowledge, and travel must be authored rather than assumed.
 
 **Change control:** Update this document whenever an episode's persistent flags, character availability, or ending consequences change. Never alter an established flag's type or meaning without updating every producer and consumer.

@@ -168,3 +168,11 @@ Rotate mission structures across episodes. Do not repeat the same hearing → do
 - The fixed summit order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran; Iran is tenth and Turkey is excluded.
 - No country or population is assigned to a positive or negative faction. The concealed human networks are defined by policy positions and verified individual actions, not national identity.
 - See `docs/STORY/GLOBAL_DIPLOMATIC_REPRESENTATION_AND_FACTION_NEUTRALITY_STANDARD.md` for the binding story protocol.
+
+
+## Canonical research and mission standards
+
+- Research basis: docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md
+- Mandatory mission authoring: docs/MISSION_PRODUCTION_STANDARD.md
+
+These documents translate university research and published developer practice into authoring requirements. They are design references, not certification of implementation or parity with commercial AAA products.

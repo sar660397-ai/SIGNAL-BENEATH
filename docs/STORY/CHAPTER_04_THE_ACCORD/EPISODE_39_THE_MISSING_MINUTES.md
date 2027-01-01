@@ -74,3 +74,20 @@ A message arrives from a visitor representative who is not Vael. They request a 
 
 ## Production and accessibility
 Document comparison must work with keyboard, controller, and touch. Redactions are explained in plain language. No hacking or unauthorized access mechanics. This is a narrative design script.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene must state its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus. Never silently upgrade an unresolved claim.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Missing-minutes reconstruction
+The player reconstructs the document timeline from signed minutes, public packet, attachment index, and custodian receipt. The withheld attachment is classified without displaying personal details. The player drafts a redaction note with category, privacy reason, preserved-source location, and review date. Publishing before the second custodian review is allowed only with a pending-verification label. No route exposes civilian contact details. The finding is a poorly explained redaction, not proof of a wider conspiracy.

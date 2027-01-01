@@ -263,3 +263,12 @@ Every full episode script must include:
 7. Do not run builds, tests, playthroughs, QA, profiling, or store submissions unless separately requested.
 
 **Current status (2027-01-01):** Full narrative design scripts for Episodes 11–60 are authored in the chapter folders. Episodes 36–60 now include distinct playable investigation or traversal sequences with player objectives, choices, and recovery paths. Episodes 1–10 remain the Chapter 1 source material. The canonical diplomatic standard, campaign state registry, world location/travel bible, research/cultural review register, and international release/accessibility standard are maintained as companion documents. All scripts and standards remain design documents, not proof of playable implementation. No builds, tests, playthroughs, QA, profiling, or store submissions have been run.
+
+
+## 12. Research-led mission design update
+
+The authoring standard for all 60 episodes is now linked to two canonical documents:
+- docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md — peer-reviewed research and documented developer practice translated into project rules.
+- docs/MISSION_PRODUCTION_STANDARD.md — mandatory mission, agency, state, pacing, accessibility, and production-readiness contract.
+
+Chapter 4 Episodes 36–60 have received an episode-specific mission architecture layer that identifies the primary player loop, agency, consequence, recovery, and continuity requirements. The rest of the campaign must be brought through the same review standard before any episode is considered pre-production ready. The campaign's 60-episode count remains 10 + 10 + 15 + 25; it is not 15 per chapter.

@@ -11,19 +11,19 @@
 **Tone:** Hopeful, earned resolution, restrained wonder, open-ended continuation.
 
 ## Dramatic premise
-The adopted Accord—or the interim instrument, if ratification remains provisional—takes effect after all ten Presidents confirm their respective obligations. The adopted branch activates all four guarantees; the provisional branch activates the interim protections while unresolved clauses remain under dated review. Both branches establish independent oversight and civilian protections without assigning any country to a faction. The two concealed human networks lose the ability to control the process outside independent review, but their members are not erased or attributed to national populations. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
+The outcome recorded in Episode 59 governs the finale. If adopted, the full Accord takes effect after all ten Presidents ratify it. If provisional, the interim instrument takes effect after all ten Presidents accept it. If deferred, no new instrument takes effect; previously authorized public-record and civilian protections continue only within their existing scope. The adopted branch activates all four guarantees; the provisional branch activates only the interim protections; the deferred branch keeps the wider settlement pending. Both branches establish independent oversight and civilian protections without assigning any country to a faction. In adopted and provisional branches, the two concealed human networks lose the ability to control the process outside independent review. In the deferred branch, the verified public record is no longer exclusively controlled, but some restricted records remain contested. Their members are never attributed to national populations. Independent visitor civilizations retain autonomy and may cooperate selectively or remain outside the agreement.
 
-The main conflict is resolved through enforceable commitments, public records, and shared oversight—not military victory or forced unity. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not undo the Accord or reopen the resolved conflict; it opens a new story.
+In the adopted and provisional branches, the main conflict is resolved or constrained through enforceable commitments, public records, and shared oversight—not military victory or forced unity. In the deferred branch, the immediate disclosure bottleneck is contained by the independent public record, but the wider political settlement remains pending. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not change the adopted, provisional, or deferred result; it opens a new story.
 
 ## Episode state contract
-**Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
-**Writes:** `CH4_ACCORD_ACTIVE` = true only if `CH4_ACCORD_STATUS = adopted`; `CH4_INTERIM_FRAMEWORK_ACTIVE` = true only if `provisional`; `CH4_FOUR_GUARANTEES_ACTIVE` = true only if `adopted`; `CH4_GUARANTEE_SCOPE` = `full | interim`; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended`; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`. Preserve the adopted/provisional branch; never force both into the same full-Accord state.
+**Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_RATIFICATION_DEFERRED`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
+**Writes:** `CH4_ACCORD_ACTIVE` = true only if `CH4_ACCORD_STATUS = adopted`; `CH4_INTERIM_FRAMEWORK_ACTIVE` = true only if `provisional`; `CH4_FOUR_GUARANTEES_ACTIVE` = true only if `adopted`; `CH4_GUARANTEE_SCOPE` = `full | interim | none`; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended | reduced_not_ended`; `CH4_RATIFICATION_DEFERRED` = boolean; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved | contained_pending_ratification`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`. Preserve the adopted/provisional/deferred branch; never force all routes into the same full-Accord state.
 
-**Branch mapping:** `CH4_PUBLIC_AUDIT_ACTIVE = true` and `CH4_CIVILIAN_REMEDY_ACTIVE = true` in both branches. Map `CH4_NETWORK_REVIEW_STATUS = accepted` to `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS = monitored_participant`; map `declined` or `pending` to `external` until acceptance is verified.
+**Branch mapping:** In `adopted`, activate the full Accord and all four guarantees. In `provisional`, activate only the interim framework and its explicitly listed protections. In `deferred`, set both Accord-active flags false, set `CH4_RATIFICATION_DEFERRED = true`, preserve only public audit and civilian remedies already authorized by earlier records, set the disclosure monopoly to `reduced_not_ended`, and set the campaign conflict to `contained_pending_ratification`. In adopted and provisional branches, the verified public audit and civilian remedy are active. Map `CH4_NETWORK_REVIEW_STATUS = accepted` to `monitored_participant`; map `declined` or `pending` to `external` until acceptance is verified.
 
 ## Scene S01 — "The First Audit" (5 min)
 **Location:** Vespera Bay public archive.
-The independent custodian publishes the first audit summary. If `CH4_ACCORD_STATUS = adopted`, it covers all four guarantees and the full access-review schedule. If `provisional`, it covers the interim protections only and lists the clauses still awaiting review. It confirms that the evidence registry has not been altered and that the first access review was completed.
+The independent custodian publishes the first audit summary. If `CH4_ACCORD_STATUS = adopted`, it covers all four guarantees and the full access-review schedule. If `provisional`, it covers the interim protections only and lists the clauses still awaiting review. If `deferred`, it covers only the custodian functions already authorized before ratification and explicitly states that no Accord audit has begun. It confirms only the records and access logs within its reviewed scope.
 
 **SERA:** The audit confirms custody and access logs. It does not certify every scientific interpretation.
 **ELARA:** That distinction stays visible.
@@ -34,7 +34,7 @@ The independent custodian publishes the first audit summary. If `CH4_ACCORD_STAT
 
 ## Scene S02 — "The Four Guarantees in Practice" (6 min)
 **Location:** Conference Center public chamber.
-All ten Presidents announce implementation milestones. If the Accord is adopted, the four guarantees enter full Phase One. If the status is provisional, the Presidents confirm the interim protections and publish the outstanding clauses, review owners, and follow-up date.
+All ten Presidents issue individual statements in the fixed order. If the Accord is adopted, the four guarantees enter full Phase One. If the status is provisional, the Presidents confirm the interim protections and publish the outstanding clauses, review owners, and follow-up date. If ratification is deferred, no new implementation pledge is announced; the Presidents' individual decisions and the next review session are published.
 
 **PRESIDENT MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
 **PRESIDENT WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
@@ -62,7 +62,7 @@ Individuals associated with the Controlled-Disclosure Network respond. Some acce
 **CONTROLLED-DISCLOSURE PARTICIPANT D:** Civilian service continuity will be measured, not assumed.
 **CONTROLLED-DISCLOSURE PARTICIPANT E:** Communities will retain the right to question implementation.
 
-**REY:** The old monopoly is over. What replaces it is a choice under rules.
+**REY:** In adopted/provisional branches, the unreviewed monopoly over the verified public record is over. In the deferred branch, independent public access has reduced the monopoly over verified records, but some restricted records remain contested.
 **Interaction:** Record which delegates enter monitored participation and which remain external. Both paths preserve the Accord's core operation.
 
 ## Scene S04 — "The Independent Choice" (4 min)
@@ -93,6 +93,7 @@ The final scene returns to the region where the historical archive first widened
 **REY:** And the Accord?
 **LALEH (if adopted):** Active in full. Not perfect, not finished—but enforceable.
 **LALEH (if provisional):** The interim protections are active. The remaining clauses still have to pass review before the full Accord takes effect.
+**LALEH (if deferred):** The Presidents did not ratify an instrument today. The independent archive and existing civilian safeguards remain, but the Accord is still open.
 A new signal appears on a separate monitor. Its interval does not match the Green Engine, the Sabalan archive layer, or the known visitor records.
 
 **KENJI (remote):** I checked the reference set. It does not match any of the catalogued patterns.
@@ -104,7 +105,7 @@ A final text record is created: `ORIGIN: UNKNOWN`, `CIVILIZATION: UNCLASSIFIED`,
 
 **REY:** We know how to begin this time. We ask, we verify, and we do not claim ownership of the answer.
 
-The camera holds on the Sabalan foothills as the new signal repeats once. Cut to black.
+The camera holds on the Sabalan foothills as the new signal repeats once. The image remains observational and calm; no threat is inferred. Cut to black.
 
 **End card:** SIGNAL BENEATH — CHAPTER 4 COMPLETE.  
 **Post-credit text:** "A new signal has been detected beyond the known visitor civilizations."
@@ -116,14 +117,14 @@ The camera holds on the Sabalan foothills as the new signal repeats once. Cut to
 **Player actions:** Visit the public audit desk, civilian complaint point, and one community-selected implementation milestone. Review the status of each guarantee and then return to the Sabalan research terrace through an explicit travel transition.  
 **Choice:** Follow the public audit, community remedy, or independent research milestone first.  
 **Recovery:** All three milestones remain accessible from the journal after the first visit.  
-**Consequence:** The finale preserves the adopted/provisional branch, keeps visitor civilizations autonomous, and introduces the new signal without undoing the resolved main conflict.
+**Consequence:** The finale preserves the adopted/provisional/deferred branch, keeps visitor civilizations autonomous, and introduces the new signal without undoing the resolved main conflict.
 
 ## Final branch and continuity resolution
-- The main conflict over secrecy monopoly and unaccountable control is resolved.
+- The main conflict over secrecy monopoly and unaccountable control is resolved in adopted/provisional branches, or contained pending ratification in the deferred branch.
 - If adopted: all four guarantees are active—non-coercion, verifiable exchange, civilian protection, and shared oversight.
 - If provisional: interim non-coercion, civilian-protection, and independent-review measures are active; the remaining guarantees stay pending.
-- All ten Presidents confirm the core Accord, with individual reservations and implementation duties preserved.
-- The two concealed networks can no longer control disclosure outside the independent review framework; their members choose monitored participation or external status as individuals, not as national blocs.
+- All ten Presidents' decisions remain individually recorded. Their ratification status and implementation duties follow the adopted, provisional, or deferred branch.
+- In adopted/provisional branches, the two concealed networks can no longer control disclosure outside the independent review framework; in deferred, their influence over the verified public record is reduced but the wider settlement remains pending. Their members choose monitored participation or external status as individuals, not as national blocs.
 - Independent civilizations retain autonomy and are not forced into the Accord.
 - Scientific uncertainty remains where evidence is incomplete; the new signal's origin is unknown.
 - The Sabalan epilogue is a fictional research setting in a real landscape. No real Iranian institution is represented as having discovered extraterrestrial technology.
@@ -139,3 +140,20 @@ The camera holds on the Sabalan foothills as the new signal repeats once. Cut to
 
 ## Research notes
 Verify all real Sabalan landscape depictions with regional and geological consultants. All research infrastructure, signal events, visitor characters, and diplomatic proceedings are fictional.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene states its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Accord implementation walk
+The player visits the public audit desk, civilian remedy point, and one community-selected milestone before an explicit transition to the Sabalan foothills. The audit confirms only its stated scope; it cannot certify signal origin. The adopted/provisional/deferred state from E59 is preserved without reset. Juno's return to repair work uses masculine pronouns. The ten Presidents appear in fixed order. The new signal is classified as unrecognized, not as a threat or confirmed civilization.

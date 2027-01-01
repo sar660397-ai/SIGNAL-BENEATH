@@ -173,3 +173,13 @@
 - Mobile QA: Confirm 30 fps on a mid-range phone and readable text on a 6-inch screen.
 - Accessibility QA: Test the seismograph in grayscale. Test the S-wave timing with the extended QTE setting.
 - Store classification: Describe the tense confrontation and mature themes accurately in each platform questionnaire. No weapon-use route is present in this revision.
+
+## Research-aligned mission review
+
+**Primary player verb:** investigate and triangulate an anomalous event. The northern ridge, call location, Viktor encounter, first message, and distant light should form one navigable clue chain rather than disconnected cutscenes. Give the player at least two independently readable environmental clues before the first interpretation is offered.
+
+**Agency and evidence:** distinguish the player's direct observation from Viktor's account and the message's interpretation. Any choice about what to report must preserve the raw observation and record the player's confidence separately. The light is a mystery hook, not proof of a specific source.
+
+**Level and pacing:** use the ridge's silhouette and sightlines to guide movement; the player should be able to pause, inspect, and return to a missed optional clue. The final reveal should change the player's understanding of the route, not merely add another unexplained visual.
+
+**Continuity:** preserve all existing Chapter 1 flags and roster conditions. The mission is paper design until its route, interactions, and state writes are implemented.

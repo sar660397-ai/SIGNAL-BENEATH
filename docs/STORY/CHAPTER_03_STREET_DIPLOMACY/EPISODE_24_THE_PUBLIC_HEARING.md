@@ -218,3 +218,13 @@ On Juno's wall, the old harbor map is replaced by the new public version. A hand
 ## Research notes for production
 
 Review public-hearing procedure and municipal consultation terminology with a civic-governance consultant. All hearing participants and Vespera Bay institutions are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** prepare testimony, listen to competing accounts, and assemble an actionable public record. The waiting room, three accounts, difficult question, action list, post-hearing discussion, and follow-up date should form a single civic event with visible spatial staging.
+
+**Agency:** the player chooses whether Rey speaks from firsthand observation, submits a document, or declines to speculate. The hearing outcome must distinguish public comment from a binding decision. Every action item needs an owner, due date, evidence of completion, and review route.
+
+**Character and world:** residents, planning staff, and contractor representatives have different incentives and legitimate limits. Do not reduce the hearing to a villain reveal or a popularity vote.
+
+**Recovery:** a missed oral statement remains available in the official transcript with an attribution and consent status.

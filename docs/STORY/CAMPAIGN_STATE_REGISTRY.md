@@ -152,10 +152,10 @@ E34's researchers are independent technical participants, not national represent
 | E44 — `EPISODE_44_THE_PUBLIC_RECORD.md` | `CH4_MARA_REPORT`, `CH4_FALSE_LEAK_STATUS`, `CH4_SOURCE_ATTRIBUTION`, `CH4_PUBLIC_TRUST` |
 | E45 — `EPISODE_45_THE_DEPARTURE_ORDER.md` | `CH4_SUMMIT_OUTCOME`, `CH4_TECHNICAL_CHANNEL`, `CH4_DEPARTURE_RECORD`, `CH4_UNLISTED_INVITATION` |
 | E46 — `EPISODE_46_THE_UNLISTED_ROOM.md` | `CH4_PRIVATE_CHANNELS`, `CH4_MEETING_IDENTITIES`, `CH4_VENUE_LINKS`, `CH4_INVESTIGATION_METHOD` |
-| E47 — `EPISODE_47_THE_FRIENDLY_SIGNAL.md` | `CH4_FRIENDLY_EXCHANGE`, `CH4_EXCHANGE_REPLICATION`, `CH4_IRAN_CONTACT`, `CH4_OTHER_HUMAN_CONTACTS`, `CH4_FRIENDLY_AIMS` |
+| E47 — `EPISODE_47_THE_FRIENDLY_SIGNAL.md` | `CH4_OPEN_EXCHANGE_STATUS`, `CH4_EXCHANGE_REPLICATION`, `CH4_IRAN_CONTACT`, `CH4_OTHER_HUMAN_CONTACTS`, `CH4_OPEN_EXCHANGE_AIMS` |
 | E48 — `EPISODE_48_THE_COUNTERSIGNAL.md` | `CH4_COUNTERCLAIM_STATUS`, `CH4_PROVENANCE_REVIEW`, `CH4_CONTROLLED_DISCLOSURE_IDENTITY`, `CH4_PUBLIC_RESPONSE` |
 | E49 — `EPISODE_49_TWO_INVITATIONS.md` | `CH4_INVITATION_A`, `CH4_INVITATION_B`, `CH4_NETWORKS_DISTINCT`, `CH4_MEMBERSHIP_REVEAL`, `CH4_SHIRVAN_CONSENT` |
-| E50 — `EPISODE_50_THE_TWO_TABLES.md` | `CH4_OPEN_EXCHANGE_NETWORK_STATUS`, `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS`, `CH4_NETWORK_MEMBERSHIP_DISCLOSURE`, `CH4_NATIONAL_ATTRIBUTION`, `CH4_OPEN_EXCHANGE_VISITOR_CONTACT`, `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT`, `CH4_INDEPENDENT_VISITOR_STATUS`, `CH4_FACTION_REVEAL` |
+| E50 — `EPISODE_50_THE_TWO_TABLES.md` | `CH4_OPEN_EXCHANGE_NETWORK_STATUS`, `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS`, `CH4_NETWORK_MEMBERSHIP_DISCLOSURE`, `CH4_NATIONAL_ATTRIBUTION`, `CH4_OPEN_EXCHANGE_VISITOR_CONTACT`, `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT`, `CH4_INDEPENDENT_VISITOR_STATUS` (independent_observer | declined), `CH4_FACTION_REVEAL` |
 | E51 — `EPISODE_51_THE_TERMS_THEY_HID.md` | `CH4_POLICY_COMPARISON`, `CH4_OPEN_EXCHANGE_DISSENT`, `CH4_CONTROLLED_DISCLOSURE_DISSENT`, `CH4_NEGOTIABLE_CLAUSES` |
 | E52 — `EPISODE_52_THE_PRICE_OF_PROOF.md` | `CH4_CLAIM_REVIEW`, `CH4_METHOD_CORRECTION`, `CH4_OPEN_EXCHANGE_CREDIBILITY`, `CH4_RESEARCH_PAUSE` |
 | E53 — `EPISODE_53_THE_QUIET_DEFEAT.md` | `CH4_PARTNER_PAUSE`, `CH4_DATA_TRANSFER`, `CH4_NIMA_ROLE`, `CH4_NONCOERCION_TEST`, `CH4_TIMELINE_SLIP` |
@@ -164,8 +164,8 @@ E34's researchers are independent technical participants, not national represent
 | E56 — `EPISODE_56_THE_FOUR_GUARANTEES.md` | `CH4_GUARANTEE_1_NONCOERCION`, `CH4_GUARANTEE_2_VERIFIABLE_EXCHANGE`, `CH4_GUARANTEE_3_CIVILIAN_PROTECTION`, `CH4_GUARANTEE_4_SHARED_OVERSIGHT`, `CH4_PRESIDENTIAL_POSITIONS`, `CH4_PRESIDENTIAL_RESERVATIONS`, `CH4_VISITOR_ENDORSEMENT` |
 | E57 — `EPISODE_57_THE_WITNESS_NETWORK.md` | `CH4_WITNESS_NETWORK`, `CH4_SABALAN_REVIEW`, `CH4_SHIRVAN_REVIEW`, `CH4_CAUSE_STATUS`, `CH4_LOCAL_CONSENT` |
 | E58 — `EPISODE_58_THE_FINAL_OBJECTION.md` | `CH4_FINAL_OBJECTION`, `CH4_STAGED_DISCLOSURE`, `CH4_EMERGENCY_CONTINUITY`, `CH4_SECRECY_REVIEW`, `CH4_CONTROLLED_DISCLOSURE_ENTRY` |
-| E59 — `EPISODE_59_THE_ACCORD_SESSION.md` | `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_PRESIDENTIAL_POSITIONS`, `CH4_PRESIDENTIAL_RESERVATIONS`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, `CH4_REMEDY_MECHANISM` |
-| E60 — `EPISODE_60_SIGNAL_BENEATH.md` | `CH4_ACCORD_ACTIVE`, `CH4_INTERIM_FRAMEWORK_ACTIVE`, `CH4_FOUR_GUARANTEES_ACTIVE`, `CH4_GUARANTEE_SCOPE`, `CH4_PUBLIC_AUDIT_ACTIVE`, `CH4_CIVILIAN_REMEDY_ACTIVE`, `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY`, `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS`, `CH4_INDEPENDENT_CIVILIZATIONS`, `CH4_NEW_SIGNAL`, `CAMPAIGN_MAIN_CONFLICT`, `CAMPAIGN_CONTINUATION_HOOK` |
+| E59 — `EPISODE_59_THE_ACCORD_SESSION.md` | `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_PRESIDENTIAL_POSITIONS`, `CH4_PRESIDENTIAL_RESERVATIONS`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, `CH4_REMEDY_MECHANISM`, `CH4_RATIFICATION_DEFERRED` |
+| E60 — `EPISODE_60_SIGNAL_BENEATH.md` | `CH4_ACCORD_ACTIVE`, `CH4_INTERIM_FRAMEWORK_ACTIVE`, `CH4_RATIFICATION_DEFERRED`, `CH4_FOUR_GUARANTEES_ACTIVE`, `CH4_GUARANTEE_SCOPE`, `CH4_PUBLIC_AUDIT_ACTIVE`, `CH4_CIVILIAN_REMEDY_ACTIVE`, `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY`, `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS`, `CH4_INDEPENDENT_CIVILIZATIONS`, `CH4_NEW_SIGNAL`, `CAMPAIGN_MAIN_CONFLICT`, `CAMPAIGN_CONTINUATION_HOOK` |
 
 ### 6.1 Diplomatic state constraints
 
@@ -186,9 +186,11 @@ E34's researchers are independent technical participants, not national represent
 ### E59 ratification
 
 - `CH4_ACCORD_STATUS = adopted` only if all four guarantee clauses are complete and all ten Presidents ratify the core Accord.
-- `CH4_ACCORD_STATUS = provisional` if one or more guarantee clauses remain incomplete but all ten Presidents accept an interim instrument.
+- `CH4_ACCORD_STATUS = provisional` if one or more guarantee clauses remain incomplete but all ten Presidents explicitly accept an interim instrument.
+- `CH4_ACCORD_STATUS = deferred` if the ten Presidents do not ratify the full Accord and do not unanimously accept the interim instrument. In this branch no Accord or interim instrument is active; previously authorized public-record and civilian protections continue only within their existing scope.
 - The adopted branch sets `CH4_IMPLEMENTATION_PHASE = phase_one_full`.
 - The provisional branch sets `CH4_IMPLEMENTATION_PHASE = phase_one_limited`.
+- The deferred branch sets `CH4_IMPLEMENTATION_PHASE = deferred` and `CH4_RATIFICATION_DEFERRED = true`.
 - All ten Presidents' positions and reservations are recorded individually. A President's reservation is not a country's membership in a concealed network.
 
 ### E60 outcome mapping
@@ -197,12 +199,12 @@ E34's researchers are independent technical participants, not national represent
 |---|---|---|
 | `adopted` | `CH4_ACCORD_ACTIVE = true`; `CH4_INTERIM_FRAMEWORK_ACTIVE = false`; `CH4_FOUR_GUARANTEES_ACTIVE = true`; `CH4_GUARANTEE_SCOPE = full` | Full Accord and all four guarantees enter Phase One. |
 | `provisional` | `CH4_ACCORD_ACTIVE = false`; `CH4_INTERIM_FRAMEWORK_ACTIVE = true`; `CH4_FOUR_GUARANTEES_ACTIVE = false`; `CH4_GUARANTEE_SCOPE = interim` | Non-coercion, civilian protection, and independent review operate under an interim instrument; incomplete clauses remain pending. |
+| `deferred` | `CH4_ACCORD_ACTIVE = false`; `CH4_INTERIM_FRAMEWORK_ACTIVE = false`; `CH4_RATIFICATION_DEFERRED = true`; `CH4_GUARANTEE_SCOPE = none` | No new instrument takes effect; previously authorized protections remain within their existing scope and ratification remains pending. |
 
-In both branches:
-- `CH4_PUBLIC_AUDIT_ACTIVE` and `CH4_CIVILIAN_REMEDY_ACTIVE` remain true because they are required interim protections.
-- `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY = ended`.
+In adopted/provisional branches, `CH4_PUBLIC_AUDIT_ACTIVE` and `CH4_CIVILIAN_REMEDY_ACTIVE` remain true. In the deferred branch, these flags are true only if their earlier independent authorization remains valid; do not infer new Accord authority.
+- `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY = ended` for adopted/provisional, or `reduced_not_ended` for deferred.
 - `CH4_NEW_SIGNAL = detected_unclassified`.
-- `CAMPAIGN_MAIN_CONFLICT = resolved`; the new signal is a continuation hook, not a reversal of the resolved conflict.
+- `CAMPAIGN_MAIN_CONFLICT = resolved` for adopted/provisional, or `contained_pending_ratification` for deferred; the new signal is a continuation hook, not a reversal of the campaign outcome.
 - `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` is derived from `CH4_NETWORK_REVIEW_STATUS`: `accepted` maps to `monitored_participant`; `declined` maps to `external`; `pending` remains `external` until verified acceptance.
 
 ## 8. Deprecated keys and save migration
@@ -219,6 +221,8 @@ The following old keys must not be written by new narrative content or exposed i
 | `CH4_OPPOSITION_SECRECY_MONOPOLY` | `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY`. |
 | `CH4_OPPOSING_CONCESSION` | `CH4_CONTROLLED_DISCLOSURE_CONCESSION`. |
 | `CH4_OPPOSITION_IDENTITY` | `CH4_CONTROLLED_DISCLOSURE_IDENTITY`. |
+| `CH4_FRIENDLY_EXCHANGE` | `CH4_OPEN_EXCHANGE_STATUS`. |
+| `CH4_FRIENDLY_AIMS` | `CH4_OPEN_EXCHANGE_AIMS`. |
 | `CH4_FRIENDLY_DISSENT` | `CH4_OPEN_EXCHANGE_DISSENT`. |
 | `CH4_FRIENDLY_CREDIBILITY` | `CH4_OPEN_EXCHANGE_CREDIBILITY`. |
 | `CH4_FRIENDLY_CONCESSION` | `CH4_OPEN_EXCHANGE_CONCESSION`. |
@@ -242,3 +246,8 @@ Whenever a state key is added, renamed, removed, or changes meaning:
 6. Do not run tests, builds, playthroughs, QA, profiling, or store submissions as part of a documentation-only state change unless separately authorized.
 
 **Implementation status:** This registry is a narrative design contract. It does not claim that the state schema, save migration, or game systems have been implemented or verified.
+
+
+### E50 independent-observer semantics
+
+`CH4_INDEPENDENT_VISITOR_STATUS` defaults to `declined` when no independent observer has consented. If Sirani attends in an observer capacity, it must be `independent_observer`. It must never be `none` while the scene depicts Sirani as present. This state does not imply Accord membership or network alignment.

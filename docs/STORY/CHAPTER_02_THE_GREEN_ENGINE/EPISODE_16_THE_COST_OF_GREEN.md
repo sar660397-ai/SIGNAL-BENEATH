@@ -321,3 +321,13 @@ A distant maintenance light blinks. This time, it does not repeat the 62 Hz rhyt
 ## Research notes for production
 
 Before final production, verify the educational explanations of demand, capacity, availability, service restoration metrics, and public utility reporting against authoritative energy-system and public-sector sources. All numerical dashboard values in this episode are fictional examples and must be labelled as such in any production-facing UI.
+
+## Research-aligned mission review
+
+**Primary player verbs:** compare service data, inspect a public dashboard, and negotiate a fair allocation rule. The two-number comparison, dashboard, community impact route, allocation model, and final statement should alternate data reasoning with human-scale exploration.
+
+**Agency:** the player chooses which service indicator to prioritize in the public explanation and whether to publish a qualified mismatch now or after a second record review. Do not imply that one metric alone captures lived impact. Keep measured demand, available capacity, priority policy, and reported outage as separate concepts.
+
+**Character and world:** Lila, Farid, Nessa, and community delegates must have distinct needs and knowledge. Their experience should challenge the dashboard rather than serve as decorative testimony.
+
+**Recovery:** if the player misses one settlement record, a public service summary preserves the main investigation with lower confidence. The consortium's terms from E15 remain unchanged unless a documented clause is explicitly amended.

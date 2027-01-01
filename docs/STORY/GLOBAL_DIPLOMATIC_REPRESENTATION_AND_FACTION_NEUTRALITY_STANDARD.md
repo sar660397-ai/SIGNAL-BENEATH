@@ -64,3 +64,10 @@
 ## 6. Supersession
 
 Where an older episode, outline, roadmap, character note, or state contract names countries as members of a positive/friendly or negative/opposing bloc, this standard supersedes that wording. Update the affected source documents rather than treating both versions as simultaneously canonical.
+
+
+## 7. Fixed Presidential order and ratification outcomes
+
+Whenever the ten-country summit is staged, the order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran. Iran is always tenth; Turkey is excluded. All formal national seats and decisions belong to Presidents only. The formal decision dialogue is in English. Advisers and researchers may explain technical matters but may not commit a country.
+
+Chapter 4 has three distinct ratification outcomes: adopted, provisional, and deferred. A deferred outcome does not activate the Accord or an interim instrument. It preserves only previously authorized public-record and civilian protections and must be carried into Episode 60 without being rewritten as a successful ratification.

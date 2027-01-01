@@ -106,3 +106,13 @@ A message from a Sabalan research archivist confirms that the record can be revi
 
 ## Research notes
 Consult harbor operations and public-records specialists for plausible non-sensitive maintenance logs. All characters, records, and events are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** interview a consenting witness, compare a public quay log, and bound a claim. The notice, quay, log, no-face limitation, pattern boundary, and northwestbound lead should create a coherent public-space investigation.
+
+**Evidence discipline:** Tomas can confirm only the event he personally observed and the limits of his memory. His testimony does not identify the third person, prove the contents of a case, or establish a wider network. The player must keep firsthand observation separate from inference.
+
+**Agency:** the player chooses whether to publish Tomas's authorized statement, request corroboration first, or keep it private. The choice affects the confidence and timing of the next lead, not the witness's safety or the truth of what he saw.
+
+**Recovery:** missing log fields can be requested through the public records office; no private identity search is available.

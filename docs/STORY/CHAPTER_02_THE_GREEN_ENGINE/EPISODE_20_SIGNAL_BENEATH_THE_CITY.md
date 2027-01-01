@@ -364,3 +364,13 @@ By the end of Episode 20:
 ## Research notes for production
 
 Scientific dialogue about periodic signals, correlation, measurement error, and source attribution should be reviewed by a technical consultant. The fictional non-human origin is a story fact communicated through Vael's attributed statement; it is not presented as a real-world scientific claim.
+
+## Research-aligned mission review
+
+**Primary player verbs:** obtain permission, observe a civic archive, and conduct a bounded first-contact conversation. The service entrance, room below, signal interpretation, visitor differences, and team-knowledge scene should build toward the meeting without implying that one visitor speaks for all.
+
+**Agency:** dialogue choices define what Rey asks, what he shares, and which uncertainties he acknowledges. They should affect Vael's trust and the authorized first-contact record. The player cannot force disclosure of private history or turn a pattern into a confirmed origin.
+
+**Narrative payoff:** Chapter 2 answers who Rey meets—Vael—while leaving the wider visitor communities and the signal's origin unresolved. The next chapter must carry the meeting's consent scope and public-disclosure limits forward.
+
+**Continuity:** preserve Chapter 1 and Chapter 2 flags; Juno's participation follows the E19 trust state; Kenji remains remote-only.

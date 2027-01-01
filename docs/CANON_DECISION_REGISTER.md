@@ -72,3 +72,8 @@ The following documents are part of the campaign's current source-of-truth set a
 - `docs/CHARACTER_BIBLE.md` and `docs/VOICE_AND_PERFORMANCE_WORKFLOW.md` — character continuity and performance rules.
 
 These are design and production-control documents. Their existence does not imply that their systems or release gates have been implemented or verified.
+
+
+## 6. Research-led mission and ratification standard
+
+All episodes use docs/MISSION_PRODUCTION_STANDARD.md and docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md as mandatory authoring references. The final Chapter 4 ratification has three distinct states: adopted, provisional, and deferred. A deferred result does not activate the Accord or an interim instrument; it preserves only previously authorized protections and carries an explicit follow-up obligation. Episode 60 must not claim full resolution or implementation when the state registry records deferred ratification.

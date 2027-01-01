@@ -406,3 +406,13 @@ A silent point of light crosses the sky, slower than before, and hovers briefly 
 - Verify triage cards, driving controls, and the immunity diagram on supported mobile screen sizes during the later QA phase.
 - Review dialogue intelligibility on phone speakers during the later audio QA phase.
 - No test, build, or QA run is implied by this document revision.
+
+## Research-aligned mission review
+
+**Primary player verbs:** support triage logistics, plan a supply route, and interpret a water-test record. The fever ward, supply run, and east well provide three distinct play spaces and should not collapse into a single dialogue sequence.
+
+**Learning integration:** active versus passive immunity must be conveyed through a clear, age-appropriate comparison of vaccination and antiserum, with Jenner's historical role presented accurately. The player interprets educational information; qualified medical staff make clinical decisions. Do not present the sequence as personal medical advice.
+
+**Agency and character:** route and supply choices can affect delivery order, clinic confidence, or which record is available later, but should not punish the player for choosing a safe route. Medical privacy remains protected.
+
+**Recovery and accessibility:** essential clinical context is available through captions and a journal summary; touch controls must make route and record interactions readable. Kenji remains remote-only.

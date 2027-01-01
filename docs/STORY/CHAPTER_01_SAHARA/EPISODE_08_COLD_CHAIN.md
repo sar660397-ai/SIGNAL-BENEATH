@@ -449,3 +449,13 @@ Episode 9, "The Engine of Motion", must read:
 - Do not count stock with incomplete temperature records as saved.
 - Do not equate a driver's cooperation with proof of Brannock's full command structure.
 - Preserve the distinction between a documentary lead and a confirmed destination.
+
+## Research-aligned mission review
+
+**Primary player verbs:** interpret a temperature record, reconstruct a cooling-cycle model, and match logistics records. The warm fridge, cold lesson, tracker, and depot should each use a distinct interaction.
+
+**Learning and safety:** vaccine storage is product-specific; the player interprets fictional temperature records and a simplified cooling model. The player never handles compromised stock, changes medical storage settings, or performs refrigeration repairs. Qualified health personnel decide whether stock remains usable.
+
+**Agency:** FEED_SOURCE and DISTRIBUTION alter which records and authorized contacts are available, while the total inventory remains consistent. The player's allocation-related interpretation must not silently change the clinical safety response.
+
+**Recovery:** if a tracker record is missed, a certified depot index can preserve the lead with lower confidence. Keep private patient data out of public records and provide readable, non-color-only status indicators.

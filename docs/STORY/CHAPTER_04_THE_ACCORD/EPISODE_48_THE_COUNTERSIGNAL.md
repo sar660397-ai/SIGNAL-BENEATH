@@ -8,7 +8,7 @@
 **Learning objective:** Evaluate competing claims, detect selective quotation, and preserve the distinction between criticism and disinformation.
 
 ## Premise
-An opposing visitor movement attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
+An Controlled-Disclosure Network attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
 
 ## State contract
 **Reads:** `CH4_FRIENDLY_EXCHANGE`, `CH4_EXCHANGE_REPLICATION`, `CH4_FRIENDLY_AIMS`.  
@@ -64,3 +64,20 @@ The team receives two independently authenticated invitation notices. One refere
 
 ## Production notes
 Avoid a simplistic misinformation meter. The player must preserve valid criticism while rejecting unsupported claims. Narrative design only.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene states its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Counterclaim evidence audit
+The player decomposes a public counterclaim into a valid provenance criticism, an allegation of tampering, and an unsupported claim about network intent. Authorized copies, timestamps, and custody notes are compared. The valid criticism is acknowledged in the public response; unsupported attribution is withheld. The player can publish a qualified correction or wait for expanded review. This is not a simplistic misinformation meter: the player must preserve the strongest valid criticism.

@@ -498,3 +498,13 @@ Episode 9 must read `NADIR_TESTIFIES`.
 - Do not set `NADIR_TESTIFIES = true` until Nadir agrees to provide a statement.
 - Do not imply that a lockdown means the clinic's essential contingency arrangements fail.
 - Do not treat a successful data trace as proof of who ordered the sabotage.
+
+## Research-aligned mission review
+
+**Primary player verbs:** inspect system output, compare records, and reconstruct an event. The plateau, dead row, hut, and light lesson should create a readable route from observed output to documentary evidence and then to a qualified conclusion.
+
+**Learning integration:** the photovoltaic lesson should use a symbolic model that distinguishes light intensity from photon energy. The player assembles conceptual stages and interprets output records; no real electrical repair, bypass, or sabotage instructions are provided.
+
+**Agency and continuity:** CASE_ROUTE and REINHARDT_ALLY change which authorized source is available, not whether the player can progress. A missing source leaves a qualified gap and a later recovery route. Do not turn an unconfirmed Sandline lead into a proven culprit.
+
+**Level design:** use panel rows, terrain lines, and the hut as spatial landmarks. Optional records should explain the field's history or the evidence chain, not merely add collectibles.

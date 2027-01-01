@@ -555,3 +555,13 @@ Episode 7, "Solar Field", must read:
 - Do not make `FREEZER_SEALED` depend on the player physically handling anything.
 - Do not treat `CONTAINMENT_CHOICE = take` as safe or legitimate evidence custody.
 - Episode 7 must preserve the selected branch consequences.
+
+## Research-aligned mission review
+
+**Primary player verbs:** audit provenance, evaluate consent, and choose an accountable reporting route. The manifest, compliance review, ethics interview, and warehouse records should each expose a different part of the institutional chain without making the player handle or operate dangerous material.
+
+**Safety and research boundary:** retain the existing non-operational content boundary. Do not identify real agents or provide production, modification, transport, handling, neutralization, or dissemination procedures. Qualified personnel control containment and safety decisions; the player investigates authorization, documentation, and accountability.
+
+**Agency:** distinguish a verified compliance failure from an allegation about intent. The player's reporting choice changes evidence custody, who receives the report, and later trust—not the underlying safety response. Protect private medical and research data.
+
+**Pacing and recovery:** the player can recover a missed manifest detail from an authorized summary, but it remains secondary evidence. The ethics question should arise from the consequences of consent and oversight, not from procedural hazard detail.

@@ -289,3 +289,13 @@ All three options preserve the original archive and require the custodians' cons
 ## 8. Status
 
 This is a full narrative design draft. It does not claim that the episode is implemented, playable, tested, or performance-verified. No build, test, playthrough, QA, profiling, or store submission is authorized.
+
+## Research-aligned mission review
+
+**Primary player verbs:** identify ecological relationships, trace a documented contamination route, and preserve a community record. The terraces, species lesson, affected channel, barge, and seed vault should form a cause-and-response investigation.
+
+**Safety and ecology:** unknown substances are never handled by Rey. Qualified environmental staff control sampling and containment. The player reviews approved records and communicates the verified scope. Do not provide procedures for identifying, mixing, handling, or neutralizing hazardous materials.
+
+**Agency:** choices may affect which authorized records are preserved, whether a barge movement is delayed through lawful notification, and how the seed archive's custody is documented. The basic safety response is not a reward or punishment.
+
+**Cultural respect:** the garden and seed archive are not exotic props; local knowledge holders retain authority over access and interpretation. The ecological lesson should show relationships, not a simplistic good/evil nature meter.

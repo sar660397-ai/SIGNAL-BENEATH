@@ -302,3 +302,13 @@ A final message appears: "Tomorrow. Bring the signal record. Come prepared to li
 ## Research notes for production
 
 Verify public maintenance status terminology and contractor reporting concepts against authoritative municipal procurement and infrastructure-maintenance sources. Keep all Vespera Bay organizations and records fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** repair-desk conversation, maintenance-record comparison, and public-space observation. The workshop, market promenade, and service kiosk should introduce Juno's independent life and Vespera Bay's working infrastructure before the distant figure appears.
+
+**Agency and character:** Juno's terms must matter. Trust changes the information he shares and whether he joins later scenes; it must not reduce him to a mechanic who simply follows Rey. A distant figure is a lead, not a confirmed identity. The player must not follow or expose a private person.
+
+**Exploration:** optional worker accounts and maintenance records reveal how the harbor functions. These discoveries should pay off in E20 or Chapter 3, not act as unrelated collectibles.
+
+**Continuity:** preserve the availability of Juno, the harbor evidence state, and Vael's limited distant appearance. Kenji remains remote-only.

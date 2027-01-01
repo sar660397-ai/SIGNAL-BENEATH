@@ -230,3 +230,13 @@ A notification confirms the revised public service notice is live. The repair st
 ## Research notes for production
 
 Review public works status reporting, inspection scope, and plain-language communication with infrastructure and civic-accessibility consultants. Vespera Bay and all related records are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** track milestones, inspect a service change, and verify a public commitment. The follow-up date, attachment, public wording, measurable promise, small result, and next appointment should show the difference between an announcement and completed work.
+
+**Agency:** the player chooses which milestone to inspect first and whether the public update is labelled acknowledged, assigned, inspected, completed, or independently verified. A commitment cannot be marked complete merely because an office has responded.
+
+**Character payoff:** Juno and the local residents should see a concrete, limited improvement without implying that every harbor problem is solved. The small result earns trust because it is verifiable.
+
+**Recovery:** if a milestone is not yet complete, the player records the delay and a new review date rather than failing the episode.

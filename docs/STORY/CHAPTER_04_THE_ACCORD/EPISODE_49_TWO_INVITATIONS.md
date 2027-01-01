@@ -68,3 +68,20 @@ Two time windows are confirmed for separate meetings. The team agrees not to mer
 
 ## Production notes
 All movement stays on approved accessible routes. No off-trail or hazardous terrain gameplay. Narrative design only.
+
+## Production-grade mission architecture — Research revision
+
+### Player loop and playable contract
+This episode is experienced through player verbs, not dialogue alone: orient in space, identify an objective, inspect or interact with evidence, make a bounded decision, observe a consequence, and receive a recoverable next step. Every scene states its gameplay purpose, entry state, exit state, and transition.
+
+### Agency and state semantics
+A choice is meaningful only when it changes information, a character's trust or mandate, the public record, optional access, later scene order, or persistent campaign state. Cosmetic choices are labelled presentation-only. Preserve uncertainty: testimony is attributed, a pattern is not a source identity, and procedural agreement is not scientific consensus.
+
+### Production requirements
+Every playable beat defines spatial objective, player action, feedback, completion condition, optional discovery, failure condition, recovery path, and accessibility alternative. Use a distinct gameplay verb; do not repeat a generic hearing-and-document loop. Dialogue scenes require character objectives, subtext, listening reactions, and a deliberate return to gameplay. Runtime includes all scenes and playable sequences.
+
+### Continuity boundary
+State writes match the campaign registry; previous chapter flags and character availability persist. Kenji remains remote-only. Formal national decisions are made only by Presidents; advisers provide technical support. No country, population, flag, or nationality is assigned to a positive or negative network. This is a design specification, not evidence of implementation.
+
+### Episode-specific mission sequence — Two invitations, two routes
+The player receives an explicit Vespera Bay-to-Ardabil travel transition, then meets a local guide at an authorized Shirvan visitor area. A sealed provenance record confirms one neutral handoff. A separate public civic record confirms the urban venue. The player maps two distinct custodians and time windows without inferring nationality or affiliation from geography. The choice to accept, defer, or clarify either invitation does not reveal its participants.

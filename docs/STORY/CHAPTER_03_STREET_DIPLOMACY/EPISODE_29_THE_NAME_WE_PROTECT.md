@@ -230,3 +230,13 @@ A public archive notice appears: a new set of dated building-use summaries is av
 ## Research notes for production
 
 Review journalistic source protection, data minimization, informed consent, and research confidentiality with appropriate professional consultants. All events and institutions are fictional.
+
+## Research-aligned mission review
+
+**Primary player verbs:** obtain informed consent, minimize identifying data, and verify a claim without exposing a witness. The quiet request, memory interview, anonymity lesson, headline, protected record, and closing boundary should form one ethical investigation.
+
+**Agency:** the player chooses whether to publish a narrow attributed claim, an anonymized summary, or no statement. The source may pause or withdraw. Anonymity is not treated as proof; verification uses independent records that do not reveal the witness's identity.
+
+**Character consequence:** Mara's headline and Rey's handling of the interview must demonstrate that source protection is a continuing obligation, not a one-time dialogue choice.
+
+**Recovery:** if the player requests identifying detail beyond consent, the source declines and the record defaults to restricted. The main story continues using other evidence.
