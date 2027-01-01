@@ -15,6 +15,12 @@ bool USBDialogueComponent::StartDialogue(USBDialogueAsset* Dialogue, FName Start
         return false;
     }
 
+    FText ValidationError;
+    if (!Dialogue->Validate(StartNodeId, ValidationError))
+    {
+        return false;
+    }
+
     ActiveDialogue = Dialogue;
     bDialogueActive = true;
 
