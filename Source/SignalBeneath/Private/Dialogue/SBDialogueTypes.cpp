@@ -93,9 +93,9 @@ bool USBDialogueAsset::Validate(FName StartNodeId, FText& OutError) const
                 return Fail(TEXT("Dialogue choice points to a missing next node."));
             }
 
-            if (Choice.RelationshipDelta != 0 && Choice.RelationshipCharacterId.IsNone())
+            if ((Choice.RelationshipDelta != 0) != !Choice.RelationshipCharacterId.IsNone())
             {
-                return Fail(TEXT("Dialogue relationship consequence has no character ID."));
+                return Fail(TEXT("Dialogue relationship consequence must provide both a character ID and a non-zero delta, or neither."));
             }
 
             if (!Choice.ConsequenceId.IsNone())
