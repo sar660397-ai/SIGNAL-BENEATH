@@ -23,8 +23,8 @@ The review covered the Unreal project descriptor, engine/input configuration, mo
 | Jump input | Binding added | Not compiled or runtime-verified |
 | Interaction | Trace/interface foundation | No final prompt UI, focus-change event, or accessibility presentation |
 | Dialogue | Node/choice foundation with routing and persistence guards | No complete dialogue UI or animation/voice presentation layer |
-| Mission | Objective progression with unique-ID guard | No full mission orchestration, prerequisites, branch graph, or active mission restoration |
-| Save | Local save model with version-3 chapter migration | No atomic writes, backup slots, corruption recovery, cloud sync, or interruption proof |
+| Mission | Transactional objective progression, unique-ID validation, active mission restore on load | No full mission orchestration, prerequisites, branch graph, or runtime validation |
+| Save | Version-3 migration, canonical data validation, single last-known-good backup/fallback | No atomic file replacement, multi-generation recovery, cloud sync, corruption-injection evidence, or interruption proof |
 | Character profile | Data-asset schema | No editor-authored final character assets |
 | District profile | Data-asset schema | Does not create or stream levels |
 | Audio profile | Mix-intent schema | No actual submix routing, authored audio, or verified spatial output |
@@ -36,7 +36,7 @@ The review covered the Unreal project descriptor, engine/input configuration, mo
 - Dialogue data does not yet have a complete authoring validator for duplicate node IDs, unreachable nodes, choice cycles, missing text, invalid consequence IDs, and orphaned content.
 - Dialogue presentation metadata is not yet consumed by a cinematic/animation director.
 - Active mission restoration is now wired to the save subsystem's successful-load event and also attempted at component BeginPlay; this source integration remains uncompiled and unverified.
-- Save writes are explicit; state changes are not automatically checkpointed. Atomic writes, backup/recovery, corruption handling, slot metadata, and interruption recovery remain open.
+- Save writes are explicit; state changes are not automatically checkpointed. One last-known-good backup slot and primary-to-backup fallback are source-authored. Atomic file replacement, multi-generation recovery, corruption-injection evidence, slot metadata, and interruption recovery remain open.
 - Campaign state is currently represented by integer flags and relationship maps in the source foundation. The complete typed campaign-state service, evidence provenance model, faction state, consent model, and migration registry are not implemented as one authoritative runtime system.
 - No authored maps, final meshes, character rigs, animation libraries, final UI, voice recordings, music, sound effects, cinematic sequences, traffic, crowd AI, or living-world simulation are included in the source foundation.
 - PC and Android have no measured device matrix, scalability budgets, profiling evidence, or release certification evidence.
