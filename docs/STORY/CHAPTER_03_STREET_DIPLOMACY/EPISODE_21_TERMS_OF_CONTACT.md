@@ -39,7 +39,7 @@ The episode's central question is not whether Rey believes Vael. It is whether t
 - `CH3_E21_PUBLIC_CLAIM`: `none`
 
 ### Downstream consumers
-Episode 22 uses Juno's participation and trust state to determine how she supports the public records investigation. Episode 27 later revisits the visitor protocol and expands the contact rules.
+Episode 22 uses Juno's participation and trust state to determine how he supports the public records investigation. Episode 27 later revisits the visitor protocol and expands the contact rules.
 
 ---
 
@@ -230,7 +230,7 @@ A harbor announcement interrupts the conversation. The city map on a nearby publ
 
 - No branch turns Vael's attributed statements into independently verified facts.
 - The team does not announce extraterrestrial contact publicly.
-- Juno's participation depends on trust and consent. She remains an independent professional.
+- Juno's participation depends on trust and consent. He remains an independent professional.
 - The Episode 19 distant figure and Mateo's witness account remain unrelated and unidentified.
 - The municipal meeting room is used with permission and a public access log.
 - Kenji remains remote-only.
