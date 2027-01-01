@@ -45,9 +45,6 @@ public:
     void SetStoryLocation(FName ChapterId, FName MissionId);
 
     UFUNCTION(BlueprintCallable, Category="Save")
-    void RecordMission(const FSBMissionRecord& MissionRecord);
-
-    UFUNCTION(BlueprintCallable, Category="Save")
     bool CommitMissionRecord(const FSBMissionRecord& MissionRecord);
 
     UFUNCTION(BlueprintCallable, Category="Save")
