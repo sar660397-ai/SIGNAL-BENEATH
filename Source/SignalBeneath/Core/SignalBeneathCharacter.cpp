@@ -4,7 +4,6 @@
 #include "Camera/CameraComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
-#include "TimerManager.h"
 #include "Signal/ScannerComponent.h"
 #include "Signal/InteractionComponent.h"
 #include "Signal/BeatManager.h"
@@ -79,38 +78,6 @@ void ASignalBeneathCharacter::Tick(float DeltaTime)
 			AudioManager->UpdateSignalMix(Strength, Clarity, Scanner->GetFrequency());
 		}
 	}
-
-	CheckBeatProgression();
-}
-
-void ASignalBeneathCharacter::CheckBeatProgression()
-{
-	if (!BeatManager) return;
-	const int32 Beat = BeatManager->GetCurrentBeat();
-
-	if (Beat == 5 && Scanner && Scanner->IsOpen())
-	{
-		if (FMath::Abs(Scanner->GetFrequency() - 440.f) < 40.f)
-		{
-			BeatManager->AdvanceBeat(6);
-		}
-	}
-	else if (Beat == 6 && Scanner && Scanner->IsOpen())
-	{
-		if (Scanner->GetSignalStrength() > 0.6f)
-		{
-			BeatManager->AdvanceBeat(7);
-		}
-	}
-	else if (Beat >= 8 && Beat < 10)
-	{
-		const FVector PlayerLoc = GetActorLocation();
-		const float Dist = FVector::Dist2D(PlayerLoc, RelayBLocation);
-		if (Dist < 800.f)
-		{
-			BeatManager->AdvanceBeat(10);
-		}
-	}
 }
 
 void ASignalBeneathCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
@@ -128,11 +95,6 @@ void ASignalBeneathCharacter::SetupPlayerInputComponent(UInputComponent* PlayerI
 	PlayerInputComponent->BindAction("Decode", IE_Pressed, this, &ASignalBeneathCharacter::OnDecodePressed);
 	PlayerInputComponent->BindAction("Sprint", IE_Pressed, this, &ASignalBeneathCharacter::OnSprintPressed);
 	PlayerInputComponent->BindAction("Sprint", IE_Released, this, &ASignalBeneathCharacter::OnSprintReleased);
-
-	PlayerInputComponent->BindAction("FreqUp", IE_Pressed, this, &ASignalBeneathCharacter::OnFreqUp);
-	PlayerInputComponent->BindAction("FreqDown", IE_Pressed, this, &ASignalBeneathCharacter::OnFreqDown);
-	PlayerInputComponent->BindAction("FilterUp", IE_Pressed, this, &ASignalBeneathCharacter::OnFilterUp);
-	PlayerInputComponent->BindAction("FilterDown", IE_Pressed, this, &ASignalBeneathCharacter::OnFilterDown);
 }
 
 void ASignalBeneathCharacter::MoveForward(float Value)
@@ -175,25 +137,12 @@ void ASignalBeneathCharacter::OnInteractPressed()
 		{
 			if (Focus->ActorHasTag(TEXT("RelayTerminal")))
 			{
-				if (Narrative)
-				{
-					Narrative->ShowSubtitle(NSLOCTEXT("Signal", "DeadTerminal", "Dead. Like everything else out here."), 4.f);
-				}
+				if (Narrative) Narrative->ShowSubtitle(NSLOCTEXT("Signal", "DeadTerminal", "Dead. Like everything else out here."), 4.f);
 				BeatManager->AdvanceBeat(3);
-
-				FTimerHandle Beat4Timer;
-				GetWorldTimerManager().SetTimer(
-					Beat4Timer,
-					FTimerDelegate::CreateUObject(this, &ASignalBeneathCharacter::TriggerBeat4),
-					3.f, false);
+				BeatManager->AdvanceBeat(4);
 			}
 		}
 	}
-}
-
-void ASignalBeneathCharacter::TriggerBeat4()
-{
-	if (BeatManager) BeatManager->AdvanceBeat(4);
 }
 
 void ASignalBeneathCharacter::OnScannerPressed()
@@ -226,38 +175,6 @@ void ASignalBeneathCharacter::OnSprintReleased()
 	if (UCharacterMovementComponent* Move = GetCharacterMovement()) Move->MaxWalkSpeed = WalkSpeed;
 }
 
-void ASignalBeneathCharacter::OnFreqUp()
-{
-	if (Scanner && Scanner->IsOpen())
-	{
-		Scanner->SetFrequency(Scanner->GetFrequency() + 10.f);
-	}
-}
-
-void ASignalBeneathCharacter::OnFreqDown()
-{
-	if (Scanner && Scanner->IsOpen())
-	{
-		Scanner->SetFrequency(Scanner->GetFrequency() - 10.f);
-	}
-}
-
-void ASignalBeneathCharacter::OnFilterUp()
-{
-	if (Scanner && Scanner->IsOpen())
-	{
-		Scanner->SetNoiseFilter(Scanner->GetNoiseFilter() + 0.05f);
-	}
-}
-
-void ASignalBeneathCharacter::OnFilterDown()
-{
-	if (Scanner && Scanner->IsOpen())
-	{
-		Scanner->SetNoiseFilter(Scanner->GetNoiseFilter() - 0.05f);
-	}
-}
-
 void ASignalBeneathCharacter::HandleBeatChanged(int32 OldBeat, int32 NewBeat)
 {
 	ApplyBeat(NewBeat);
@@ -274,7 +191,7 @@ void ASignalBeneathCharacter::HandleDecodeSuccess(FSignalData Signal)
 
 void ASignalBeneathCharacter::HandleDecodeFailure()
 {
-	// no-op
+	// subtle: no-op in code; UI feedback handled by widget
 }
 
 void ASignalBeneathCharacter::ApplyBeat(int32 Beat)
@@ -296,20 +213,16 @@ void ASignalBeneathCharacter::ApplyBeat(int32 Beat)
 			if (Scanner) Scanner->Open();
 			break;
 		case 5:
-			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat5", "Tune the frequency [T / R]"));
+			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat5", "Tune the frequency"));
 			break;
 		case 6:
-			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat6", "Filter the noise [Y / U]"));
+			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat6", "Filter the noise"));
 			break;
 		case 7:
-			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat7", "Decode the signal [Space]"));
+			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat7", "Decode the signal"));
 			break;
 		case 8:
 			Narrative->SetObjective(NSLOCTEXT("Signal", "Beat8", "Follow bearing 047"));
-			break;
-		case 10:
-			bIsEnded = true;
-			Narrative->ClearAll();
 			break;
 		default:
 			break;
