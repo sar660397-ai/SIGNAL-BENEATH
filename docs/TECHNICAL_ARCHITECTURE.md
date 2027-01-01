@@ -38,7 +38,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - The game must still call `SaveProgress` at an appropriate checkpoint or save point to write the in-memory model to a slot.
 - Story flags use integer values so narrative branches can store simple states or compact consequence values.
 - Character relationship values are clamped to the range -100 through 100.
-- The save schema is version 3. Source now includes a narrow version-2-to-version-3 migration that maps the retired THE_LEAK chapter identifier to canonical SAHARA while preserving other serialized fields. This source change has not been compiled or verified. Atomic writes, backup/recovery, corruption handling, and active mission runtime restoration remain open release requirements.
+- The save schema is version 3. Source now includes a narrow version-2-to-version-3 migration that maps the retired THE_LEAK chapter identifier to canonical SAHARA while preserving other serialized fields. This source change has not been compiled or verified. The current source validates canonical chapter IDs and mission/objective record integrity, preserves the previous primary save as a single `_Backup` slot before overwriting, and falls back to that backup when the primary is missing or invalid. Active mission runtime restoration is also wired to successful load. These source safeguards remain uncompiled and unverified. Atomic file replacement, multi-generation recovery, interrupted-write simulation, corruption-injection coverage, and platform interruption handling remain open release requirements.
 
 ## Engineering constraints
 - Keep reusable gameplay behavior in C++; expose tuning and presentation to Blueprints.
@@ -56,9 +56,9 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Character and district C++ Data Asset schemas exist, but editor-authored instances, final models, rigs, materials, animation, voice recordings, and levels do not yet exist in the repository.
 - Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
 - Mission state is copied into the in-memory save model. The current source now broadcasts a successful save-load event and mission components subscribe to restore the active mission record, including when a save is loaded after the component begins play. This source integration remains uncompiled and unverified.
-- The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
+- The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migrates version-2 saves, validates canonical chapter and mission/objective data, and uses one last-known-good backup slot. The migrated data is persisted on the next successful SaveProgress call. Version-1 and unknown legacy formats are rejected rather than guessed.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, active-mission restoration on save-load, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
+- No build, test, or runtime verification has been performed. The version-3 save migration, backup-slot fallback, save-data validation, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, active-mission restoration on save-load, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
 
 
 ---
