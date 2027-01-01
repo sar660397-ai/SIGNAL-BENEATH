@@ -7,42 +7,70 @@
 
 USBInteractionComponent::USBInteractionComponent()
 {
-    PrimaryComponentTick.bCanEverTick = false;
+    PrimaryComponentTick.bCanEverTick = true;
+    PrimaryComponentTick.TickInterval = 0.10f;
+}
+
+void USBInteractionComponent::TickComponent(
+    float DeltaTime,
+    ELevelTick TickType,
+    FActorComponentTickFunction* ThisTickFunction)
+{
+    Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
+    ScanForInteractable();
 }
 
 void USBInteractionComponent::ScanForInteractable()
 {
-    FocusedActor = nullptr;
-    FocusedPrompt = FText::GetEmpty();
+    AActor* CandidateActor = nullptr;
+    FText CandidatePrompt = FText::GetEmpty();
 
     APawn* OwnerPawn = Cast<APawn>(GetOwner());
-    if (!OwnerPawn || !OwnerPawn->GetController())
+    AController* OwnerController = OwnerPawn ? OwnerPawn->GetController() : nullptr;
+    UWorld* World = GetWorld();
+
+    if (OwnerController && World)
     {
-        return;
+        FVector ViewLocation;
+        FRotator ViewRotation;
+        OwnerController->GetPlayerViewPoint(ViewLocation, ViewRotation);
+
+        const FVector TraceEnd = ViewLocation + (ViewRotation.Vector() * InteractionDistance);
+        FCollisionQueryParams QueryParams(SCENE_QUERY_STAT(SBInteractionTrace), false, OwnerPawn);
+        FHitResult Hit;
+
+        if (World->LineTraceSingleByChannel(
+            Hit, ViewLocation, TraceEnd, ECC_Visibility, QueryParams))
+        {
+            AActor* HitActor = Hit.GetActor();
+            if (IsValid(HitActor) &&
+                HitActor->GetClass()->ImplementsInterface(USBInteractable::StaticClass()))
+            {
+                CandidateActor = HitActor;
+                CandidatePrompt = ISBInteractable::Execute_GetInteractionPrompt(HitActor);
+            }
+        }
     }
 
-    FVector ViewLocation;
-    FRotator ViewRotation;
-    OwnerPawn->GetController()->GetPlayerViewPoint(ViewLocation, ViewRotation);
+    const bool bFocusChanged =
+        FocusedActor != CandidateActor ||
+        !FocusedPrompt.EqualTo(CandidatePrompt);
 
-    const FVector TraceEnd = ViewLocation + (ViewRotation.Vector() * InteractionDistance);
-    FCollisionQueryParams QueryParams(SCENE_QUERY_STAT(SBInteractionTrace), false, OwnerPawn);
-    FHitResult Hit;
+    FocusedActor = CandidateActor;
+    FocusedPrompt = CandidatePrompt;
 
-    if (GetWorld() && GetWorld()->LineTraceSingleByChannel(
-        Hit, ViewLocation, TraceEnd, ECC_Visibility, QueryParams))
+    if (bFocusChanged)
     {
-        AActor* HitActor = Hit.GetActor();
-        if (HitActor && HitActor->GetClass()->ImplementsInterface(USBInteractable::StaticClass()))
-        {
-            FocusedActor = HitActor;
-            FocusedPrompt = ISBInteractable::Execute_GetInteractionPrompt(HitActor);
-        }
+        OnFocusChanged.Broadcast(FocusedActor, FocusedPrompt);
     }
 }
 
 void USBInteractionComponent::Interact()
 {
+    // Refresh the trace at the moment of input so a stale focus cannot trigger
+    // an actor that is no longer in range or visible.
+    ScanForInteractable();
+
     if (IsValid(FocusedActor) &&
         FocusedActor->GetClass()->ImplementsInterface(USBInteractable::StaticClass()))
     {
