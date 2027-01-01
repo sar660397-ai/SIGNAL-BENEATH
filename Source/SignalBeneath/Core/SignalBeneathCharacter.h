@@ -4,7 +4,6 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Character.h"
-#include "Signal/SignalData.h"
 #include "SignalBeneathCharacter.generated.h"
 
 class UCameraComponent;
@@ -13,6 +12,7 @@ class UInteractionComponent;
 class UBeatManager;
 class UNarrativeComponent;
 class UAudioManagerComponent;
+struct FSignalData;
 
 UCLASS()
 class SIGNALBENEATH_API ASignalBeneathCharacter : public ACharacter
@@ -50,9 +50,6 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Movement")
 	float SprintSpeed = 550.f;
 
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "State")
-	bool bIsEnded = false;
-
 protected:
 	void MoveForward(float Value);
 	void MoveRight(float Value);
@@ -63,10 +60,6 @@ protected:
 	void OnDecodePressed();
 	void OnSprintPressed();
 	void OnSprintReleased();
-	void OnFreqUp();
-	void OnFreqDown();
-	void OnFilterUp();
-	void OnFilterDown();
 
 	UFUNCTION()
 	void HandleBeatChanged(int32 OldBeat, int32 NewBeat);
@@ -78,8 +71,6 @@ protected:
 	void HandleDecodeFailure();
 
 	void ApplyBeat(int32 Beat);
-	void TriggerBeat4();
-	void CheckBeatProgression();
 
-	FVector RelayBLocation = FVector(8900.f, 400.f, 0.f);
+	float SubtitleHideTime = 0.f;
 };
