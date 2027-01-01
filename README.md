@@ -39,9 +39,14 @@ Beginning with the Sahara events in Tasila, courier Rey Calder uncovers an anoma
 The project targets a premium cinematic presentation through original character design, detailed performance direction, environmental storytelling, deliberate cinematography, layered sound, accessible UI, and separate PC/Android quality profiles. Console-inspired quality is a target, not a claim of parity or completed implementation.
 
 ## Repository structure
-- Source/SignalBeneath — initial runtime gameplay module
-- Config — shared Unreal settings, Windows/Android renderer baselines, and transitional input defaults
-- docs — design, architecture, character/world art, cinematic/voice/audio standards, story canon, state registry, asset plans, and production controls
+- `SignalBeneath.uproject` — Unreal project descriptor
+- `Source/SignalBeneath` — Unreal C++ runtime foundation (see [repository structure](docs/REPOSITORY_STRUCTURE.md))
+- `Config` — shared Unreal settings and Windows/Android platform profiles
+- `Slice` — separate browser/mobile prototype package; not the Unreal runtime
+- `docs` — canonical design, engineering, production, platform, and story documentation
+- `exports` — consolidated campaign reading/delivery snapshots
+
+Start with the [Documentation Index](docs/README.md) and the [Engineering Audit](docs/ENGINEERING_AUDIT_AND_REPOSITORY_MAP.md).
 
 ## Development principles
 1. Build a focused vertical slice before expanding the world.
