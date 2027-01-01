@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a12" />
+  <title>SIGNAL BENEATH — Vertical Slice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="loading" class="screen">
+    <div class="screen-content">
+      <h1>SIGNAL BENEATH</h1>
+      <p class="subtitle">HIROSEE STUDIOS</p>
+      <div class="loading-bar"><div id="loading-fill"></div></div>
+      <p id="loading-text">Initializing...</p>
+    </div>
+  </div>
+  <div id="start" class="screen hidden">
+    <div class="screen-content">
+      <h1>SIGNAL BENEATH</h1>
+      <p class="subtitle">Vertical Slice — VS-01_TASILA</p>
+      <div class="instructions">
+        <p><strong>Desktop:</strong> WASD move · Mouse look · Q scanner · E interact · Esc pause</p>
+        <p><strong>Mobile:</strong> Left stick move · Right drag look · Tap buttons</p>
+      </div>
+      <button id="start-btn" class="primary-btn">BEGIN</button>
+      <p class="small">A quiet sci-fi mystery about what lies beneath.</p>
+    </div>
+  </div>
+  <div id="end" class="screen hidden">
+    <div class="screen-content">
+      <h1>TO BE CONTINUED</h1>
+      <p class="subtitle">SIGNAL BENEATH</p>
+      <p class="end-text">The signal continues beneath.</p>
+      <button id="restart-btn" class="primary-btn">RESTART</button>
+    </div>
+  </div>
+  <div id="pause-menu" class="screen hidden">
+    <div class="screen-content">
+      <h1>PAUSED</h1>
+      <button id="pause-resume" class="primary-btn">RESUME</button>
+      <button id="pause-settings" class="primary-btn" style="margin-top:12px">SETTINGS</button>
+      <button id="pause-quit" class="primary-btn" style="margin-top:12px">SAVE & QUIT</button>
+    </div>
+  </div>
+  <div id="settings-menu" class="screen hidden">
+    <div class="screen-content">
+      <h1>SETTINGS</h1>
+      <div class="settings-list">
+        <label>Master Volume <input type="range" id="setting-volume" min="0" max="1" step="0.05" value="0.5" /></label>
+        <label>Subtitle Size <input type="range" id="setting-subtitle-size" min="12" max="28" step="1" value="18" /></label>
+        <label>Touch Sensitivity <input type="range" id="setting-touch-sens" min="0.001" max="0.02" step="0.001" value="0.005" /></label>
+        <label><input type="checkbox" id="setting-fps" /> Show FPS</label>
+      </div>
+      <button id="settings-close" class="primary-btn" style="margin-top:24px">CLOSE</button>
+    </div>
+  </div>
+  <div id="hud" class="hidden">
+    <div id="objective"></div>
+    <div id="subtitle"></div>
+    <div id="crosshair"></div>
+    <div id="fps" style="display:none"></div>
+  </div>
+  <div id="scanner" class="hidden">
+    <div class="scanner-frame">
+      <div class="scanner-header">
+        <span>SIGNAL SCANNER</span>
+        <span id="scanner-close">×</span>
+      </div>
+      <canvas id="waveform" width="400" height="120"></canvas>
+      <div class="scanner-row">
+        <label>FREQ</label>
+        <input type="range" id="freq" min="200" max="800" value="500" step="1" />
+        <span id="freq-val" class="value">500 Hz</span>
+      </div>
+      <div class="scanner-row">
+        <label>FILTER</label>
+        <input type="range" id="filter" min="0" max="1" value="0.5" step="0.01" />
+        <span id="filter-val" class="value">0.50</span>
+      </div>
+      <div class="scanner-row">
+        <label>SIGNAL</label>
+        <div class="meter"><div class="meter-fill" id="meter"></div></div>
+        <span id="meter-val" class="value">0%</span>
+      </div>
+      <button id="decode-btn" disabled>DECODE</button>
+    </div>
+  </div>
+  <div id="mobile-controls" class="hidden">
+    <div id="joystick-zone"><div id="joystick-base"><div id="joystick-stick"></div></div></div>
+    <div id="action-buttons">
+      <button id="btn-interact" class="action-btn">E</button>
+      <button id="btn-scanner" class="action-btn">Q</button>
+    </div>
+  </div>
+  <div id="fade"></div>
+  <script type="importmap">
+  { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
