@@ -58,6 +58,8 @@ void ASBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputC
     PlayerInputComponent->BindAxis(TEXT("MoveRight"), this, &ASBPlayerCharacter::MoveRight);
     PlayerInputComponent->BindAxis(TEXT("Turn"), this, &ASBPlayerCharacter::Turn);
     PlayerInputComponent->BindAxis(TEXT("LookUp"), this, &ASBPlayerCharacter::LookUp);
+    PlayerInputComponent->BindAction(TEXT("Jump"), IE_Pressed, this, &ACharacter::Jump);
+    PlayerInputComponent->BindAction(TEXT("Jump"), IE_Released, this, &ACharacter::StopJumping);
     PlayerInputComponent->BindAction(TEXT("Interact"), IE_Pressed, this, &ASBPlayerCharacter::PerformInteraction);
 }
 
