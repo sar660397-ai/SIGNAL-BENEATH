@@ -128,7 +128,7 @@ The following systems extend the existing C++/Blueprint foundation. They are des
 
 ### 15.9 Save integrity and migration
 - Current save schema is version 3. A narrow source migration maps legacy version-2 THE_LEAK chapter IDs to SAHARA. Future persistent-field changes still require explicit versioned migrations.
-- Add atomic checkpoint writes, backup/restore behavior, corruption handling, and a clear user-facing save status before release.
+- Extend the current single-backup strategy with atomic checkpoint writes, multi-generation backup/restore, corruption-injection coverage, and a clear user-facing save status before release.
 - Restore active mission runtime state after load; this is a known gap in the current architecture.
 - Validate chapter-end state contracts before transition.
 - Do not make cloud saves or online account services a hard dependency.
