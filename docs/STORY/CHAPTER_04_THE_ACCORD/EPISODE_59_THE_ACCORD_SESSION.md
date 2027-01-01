@@ -28,26 +28,16 @@ Parisa reads the four guarantees into the record:
 ## S02 — "The Final Objections" (6 min)
 **KETH:** We still believe some information must remain restricted.
 **PRESIDENT WARD:** Restrictions can exist, but they must be justified and reviewed.
-**PRESIDENT LIN:** Originator consent remains essential.
-**PRESIDENT COSTA:** Communities need a way to challenge decisions.
-**PRESIDENT MEHR:** No country or visitor group owns the process.
-**Interaction:** Add a narrowly defined, reviewable restriction clause.
-
-## S03 — "The Monitored Commitment" (5 min)
-The participants accept the monitored transparency provisions after the safeguards are specified. Their decision is recorded as an individual or separately mandated commitment, not as membership in a national bloc.
-**PRESIDENT VALE:** We accept the audit and review process.
-**PRESIDENT LAURENT:** We reserve our position on the disclosure timetable.
+**PRESIDENT VALE:** The appeal route must remain available under every implementation phase.
+**PRESIDENT LAURENT:** Scientific review remains independent of diplomatic pressure.
+**PRESIDENT ADLER:** Every guarantee needs a measurable owner, audit, and remedy.
+**PRESIDENT LIN:** Originator consent remains essential and cannot be inferred from attendance.
 **PRESIDENT MOROZOV:** The reciprocal standard must apply to every signatory.
-**PRESIDENT RAO:** Civilian service protections must be measurable.
-**Interaction:** Record each reservation and its review date.
+**PRESIDENT RAO:** Civilian service protections must be measurable and accessible.
+**PRESIDENT SENDA:** Negative results and corrections must remain publishable.
+**PRESIDENT COSTA:** Communities need a way to challenge decisions.
+**PRESIDENT MEHR:** No country or visitor group owns the process; local researchers retain their own voice.
 
-## S04 — "Independent by Choice" (4 min)
-Sirani confirms that their civilization will remain outside the agreement while observing its implementation.
-**SIRANI:** We retain our autonomy. We may cooperate on specific matters without becoming a signatory.
-**REY:** That is respected.
-**Interaction:** Confirm the independent-autonomy clause.
-
-## S05 — "The Signatures" (6 min)
 **If `CH4_ACCORD_STATUS = adopted`:** All ten Presidents ratify and sign the four core guarantees after their reservations and implementation conditions are entered in the public record. Populate CH4_ACCORD_SIGNATORIES with all ten President IDs; leave CH4_INTERIM_SIGNATORIES empty. Visitor principles-only endorsements, if any, are recorded separately and do not sign or ratify for a country.
 
 **If `CH4_ACCORD_STATUS = provisional`:** All ten Presidents sign an interim instrument covering non-coercion, civilian protection, and independent review. Populate CH4_INTERIM_SIGNATORIES with all ten President IDs; leave CH4_ACCORD_SIGNATORIES empty. The incomplete guarantee clauses remain open, with named review owners and a fixed follow-up date; the script must not describe the full Accord as ratified.
