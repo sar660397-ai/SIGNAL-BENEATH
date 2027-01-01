@@ -103,7 +103,11 @@ bool USBMissionComponent::CommitMission(const FSBMissionRecord& Mission) const
 
 bool USBMissionComponent::StartMission(const FSBMissionRecord& Mission)
 {
-    if (Mission.MissionId.IsNone() || Mission.Objectives.IsEmpty())
+    // This component owns one active mission at a time. Do not orphan an
+    // active mission record by silently replacing it with another mission.
+    if (ActiveMission.Status == ESBMissionStatus::Active ||
+        Mission.MissionId.IsNone() ||
+        Mission.Objectives.IsEmpty())
     {
         return false;
     }
