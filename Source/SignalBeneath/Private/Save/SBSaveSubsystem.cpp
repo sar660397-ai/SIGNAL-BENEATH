@@ -3,6 +3,11 @@
 #include "Save/SBSaveGame.h"
 #include "Kismet/GameplayStatics.h"
 
+namespace
+{
+    constexpr int32 CurrentSaveVersion = 3;
+}
+
 void USBSaveSubsystem::EnsureSaveObject()
 {
     if (!CurrentSave)
@@ -25,6 +30,12 @@ bool USBSaveSubsystem::SaveProgress(const FString& SlotName, int32 UserIndex)
         return false;
     }
 
+    CurrentSave->SaveVersion = CurrentSaveVersion;
+    if (CurrentSave->CurrentChapterId.IsNone())
+    {
+        CurrentSave->CurrentChapterId = TEXT("SAHARA");
+    }
+
     CurrentSave->LastSavedAt = FDateTime::UtcNow();
     return UGameplayStatics::SaveGameToSlot(CurrentSave, SlotName, UserIndex);
 }
@@ -36,10 +47,31 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
         return false;
     }
 
-    CurrentSave = Cast<USBSaveGame>(
+    USBSaveGame* LoadedSave = Cast<USBSaveGame>(
         UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
 
-    return CurrentSave != nullptr;
+    if (!LoadedSave || LoadedSave->SaveVersion > CurrentSaveVersion)
+    {
+        // Never overwrite a save created by a newer, incompatible build.
+        return false;
+    }
+
+    // Version 2 used the retired chapter label THE_LEAK. Preserve all other
+    // stored state and migrate only this chapter identifier to canonical SAHARA.
+    if (LoadedSave->SaveVersion <= 2 &&
+        LoadedSave->CurrentChapterId == TEXT("THE_LEAK"))
+    {
+        LoadedSave->CurrentChapterId = TEXT("SAHARA");
+    }
+
+    if (LoadedSave->CurrentChapterId.IsNone())
+    {
+        LoadedSave->CurrentChapterId = TEXT("SAHARA");
+    }
+
+    LoadedSave->SaveVersion = CurrentSaveVersion;
+    CurrentSave = LoadedSave;
+    return true;
 }
 
 void USBSaveSubsystem::SetStoryFlag(FName FlagId, int32 Value)
