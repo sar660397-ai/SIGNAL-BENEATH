@@ -157,7 +157,7 @@ The player compares two summaries and identifies the difference between "assigne
 - Keeps the inquiry procedural.
 - Juno trust unchanged; Sera cooperation improves.
 
-**Choice C — Push Juno to share her customer notes.**
+**Choice C — Push Juno to share his customer notes.**
 - Juno refuses.
 - Trust -1, and she states the boundary clearly.
 - The scene continues using public documents.
