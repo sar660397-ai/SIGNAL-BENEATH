@@ -9,7 +9,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - `Public/Characters` and `Private/Characters` — third-person player character, camera, movement, configured jump/interact bindings, component composition, and data-driven character profile schema.
 - `Public/World` — data-driven district profile schema.
 - `Public/Audio` — data-driven audio mix profile schema for output intent, bus levels, dialogue priority, dynamic range, spatialization preferences, and accessibility fallbacks.
-- `Public/Interaction` and `Private/Interaction` — interactable interface and trace-based interaction component.
+- `Public/Interaction` and `Private/Interaction` — interactable interface and trace-based interaction component. The current source scans at a 10 Hz component tick, emits focus-change events only when the target/prompt changes, and refreshes the trace at interaction time to avoid stale-target activation.
 - `Public/Dialogue` and `Private/Dialogue` — branching dialogue, choice consequences, and per-line performance metadata.
 - `Public/Missions` and `Private/Missions` — mission records, objective progression, and save-subsystem persistence hooks.
 - `Public/Save` and `Private/Save` — local save model, story flags, character relationship values, mission history, and save subsystem.
@@ -58,7 +58,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
 - The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, objective-ID validation, and configured jump input binding are source-authored but remain unverified.
+- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and atomic in-memory consequence guard, transactional mission-state updates, objective-ID validation, throttled interaction focus events, stale-target revalidation, and configured jump input binding are source-authored but remain unverified.
 
 
 ---
