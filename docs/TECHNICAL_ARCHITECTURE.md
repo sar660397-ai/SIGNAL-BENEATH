@@ -38,7 +38,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - The game must still call `SaveProgress` at an appropriate checkpoint or save point to write the in-memory model to a slot.
 - Story flags use integer values so narrative branches can store simple states or compact consequence values.
 - Character relationship values are clamped to the range -100 through 100.
-- The save schema is currently version 2. A formal migration path for future schema changes remains required.
+- The save schema is version 3. Source now includes a narrow version-2-to-version-3 migration that maps the retired THE_LEAK chapter identifier to canonical SAHARA while preserving other serialized fields. This source change has not been compiled or verified. Atomic writes, backup/recovery, corruption handling, and active mission runtime restoration remain open release requirements.
 
 ## Engineering constraints
 - Keep reusable gameplay behavior in C++; expose tuning and presentation to Blueprints.
@@ -56,9 +56,9 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Character and district C++ Data Asset schemas exist, but editor-authored instances, final models, rigs, materials, animation, voice recordings, and levels do not yet exist in the repository.
 - Dialogue metadata is authored as data, but no cinematic/animation presentation layer currently consumes emotional intent, physical action, or hold duration.
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
-- The save subsystem does not yet automatically write to disk after every state change; call `SaveProgress` at designed save points.
+- The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed.
+- No build, test, or runtime verification has been performed. The version-3 save migration is source-authored but remains unverified.
 
 
 ---
@@ -127,7 +127,7 @@ The following systems extend the existing C++/Blueprint foundation. They are des
 - Dolby Atmos is not a current feature claim; any future support requires platform path, licensing, mix, and verification.
 
 ### 15.9 Save integrity and migration
-- Current save schema is version 2. Define explicit migrations before changing persistent fields.
+- Current save schema is version 3. A narrow source migration maps legacy version-2 THE_LEAK chapter IDs to SAHARA. Future persistent-field changes still require explicit versioned migrations.
 - Add atomic checkpoint writes, backup/restore behavior, corruption handling, and a clear user-facing save status before release.
 - Restore active mission runtime state after load; this is a known gap in the current architecture.
 - Validate chapter-end state contracts before transition.
