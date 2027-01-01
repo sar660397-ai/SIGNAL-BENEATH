@@ -104,6 +104,29 @@ bool USBDialogueComponent::SelectChoice(int32 ChoiceIndex)
     return true;
 }
 
+bool USBDialogueComponent::ContinueDialogue()
+{
+    if (!bDialogueActive || !CurrentNode.Choices.IsEmpty())
+    {
+        return false;
+    }
+
+    if (CurrentNode.NextNodeId.IsNone())
+    {
+        EndDialogue();
+        return true;
+    }
+
+    FSBDialogueNode NextNode;
+    if (!IsValid(ActiveDialogue) ||
+        !ActiveDialogue->FindNode(CurrentNode.NextNodeId, NextNode))
+    {
+        return false;
+    }
+
+    return SetCurrentNode(CurrentNode.NextNodeId);
+}
+
 void USBDialogueComponent::EndDialogue()
 {
     if (!bDialogueActive)
