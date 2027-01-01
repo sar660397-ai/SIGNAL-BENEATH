@@ -1,12 +1,12 @@
 # SIGNAL BENEATH — Game Design Baseline
 
 **Studio:** HIROSEE STUDIOS  
-**Genre:** Satirical open-world sci-fi crime-adventure  
+**Genre:** Narrative-driven sci-fi mystery/adventure with educational investigation, exploration, character drama, and diplomatic conflict  
 **Platforms:** Windows PC and Android  
 **Engine target:** Unreal Engine 5
 
 ## High concept
-Across the Sahara events and their aftermath, courier Rey Calder uncovers an anomalous infrastructure mystery tied to the Anchor and the Ashen network. Evidence gradually widens into a public extraterrestrial disclosure crisis, with Vespera Bay becoming a major center of diplomatic conflict. The tone combines character drama, institutional satire, mystery, and open-world adventure. All characters, dialogue, missions, locations, props, music, and visual identity must be original or properly licensed.
+Across the Sahara events and their aftermath, courier Rey Calder uncovers an anomalous infrastructure mystery tied to the Anchor and the Ashen network. Evidence gradually widens into a public extraterrestrial disclosure crisis, with Vespera Bay becoming a major center of diplomatic conflict. The tone combines character drama, institutional satire, mystery, exploration, and diplomatic adventure. The authored mission format is the primary structure; open-world scale is not a release claim until traversal density, world simulation, and content budgets are implemented and evidenced. All characters, dialogue, missions, locations, props, music, and visual identity must be original or properly licensed.
 
 ## Main cast
 - **Rey Calder:** male courier and playable protagonist; physically capable, resourceful, observant, and a reluctant public figure. Strength is grounded and never replaces expertise.
