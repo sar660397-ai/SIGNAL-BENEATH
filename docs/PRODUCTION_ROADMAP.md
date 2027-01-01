@@ -1,5 +1,10 @@
 # Production Roadmap
 
+## Master quality standard
+
+See [AAA Quality & Production Completion Standard](AAA_QUALITY_AND_PRODUCTION_COMPLETION_STANDARD.md) for the project-wide quality definition, discipline requirements, production gates, risk register, and remaining documentation backlog. This standard is a specification, not evidence that assets or playable systems have been implemented.
+
+
 ## Production rule
 The target is a premium, cinematic game presentation on Windows PC and a deliberately optimized Android version. Every phase must produce reviewable assets and documented decisions. A written specification is not counted as a finished model, scene, animation, or playable feature.
 
