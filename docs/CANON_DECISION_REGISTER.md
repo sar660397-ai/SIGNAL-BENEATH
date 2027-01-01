@@ -9,6 +9,8 @@ The project owner selected the structure that preserves the completed ten-episod
 
 ### Canonical campaign structure
 
+The authoritative episode allocation is **10 + 10 + 15 + 25 = 60**. Chapter 1 is Episodes 1–10; Chapter 2 is 11–20; Chapter 3 is 21–35; Chapter 4 is 36–60. This supersedes any older shorthand stating 15 missions in each chapter. The allocation is a narrative plan, not a claim that all 60 missions are implemented or playable.
+
 1. **Chapter 1 — SAHARA (Tasila):** the completed ten-episode arc. It establishes the three-line symbol, the Anchor, the Ashen network, the infrastructure pattern, the rescue of Dmitri, and the unresolved extraterrestrial mystery.
 2. **Chapter 2 — THE GREEN ENGINE:** direct continuation of the Chapter 1 ending. It must consume the Chapter 1 state contract, carry forward the Anchor and Ashen consequences, and expand the energy/infrastructure mystery. It may begin in or around Tasila and widen toward the global disclosure plot; no location jump is assumed until authored.
 3. **Chapter 3 — STREET DIPLOMACY:** the story expands into public-facing human/visitor relations, competing factions, media pressure, and diplomatic conflict. Vespera Bay is retained as a major coastal setting for this phase.
