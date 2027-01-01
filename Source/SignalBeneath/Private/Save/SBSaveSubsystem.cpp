@@ -50,7 +50,7 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
     USBSaveGame* LoadedSave = Cast<USBSaveGame>(
         UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
 
-    if (!LoadedSave || LoadedSave->SaveVersion > CurrentSaveVersion)
+    if (!LoadedSave || LoadedSave->SaveVersion < 2 || LoadedSave->SaveVersion > CurrentSaveVersion)
     {
         // Never overwrite a save created by a newer, incompatible build.
         return false;
@@ -176,4 +176,78 @@ void USBSaveSubsystem::RecordMission(const FSBMissionRecord& MissionRecord)
     {
         CurrentSave->MissionHistory.Add(MissionRecord);
     }
+}
+
+bool USBSaveSubsystem::CommitMissionRecord(const FSBMissionRecord& MissionRecord)
+{
+    if (MissionRecord.MissionId.IsNone() ||
+        (MissionRecord.Status != ESBMissionStatus::Active &&
+         MissionRecord.Status != ESBMissionStatus::Completed &&
+         MissionRecord.Status != ESBMissionStatus::Failed))
+    {
+        return false;
+    }
+
+    EnsureSaveObject();
+    if (!CurrentSave)
+    {
+        return false;
+    }
+
+    const int32 ExistingIndex = CurrentSave->MissionHistory.IndexOfByPredicate(
+        [&MissionRecord](const FSBMissionRecord& Existing)
+        {
+            return Existing.MissionId == MissionRecord.MissionId;
+        });
+
+    if (ExistingIndex != INDEX_NONE)
+    {
+        CurrentSave->MissionHistory[ExistingIndex] = MissionRecord;
+    }
+    else
+    {
+        CurrentSave->MissionHistory.Add(MissionRecord);
+    }
+
+    CurrentSave->CurrentMissionId = MissionRecord.MissionId;
+    return true;
+}
+
+bool USBSaveSubsystem::CommitDialogueChoice(
+    FName StoryFlagId,
+    int32 StoryFlagValue,
+    FName CharacterId,
+    int32 RelationshipDelta)
+{
+    if (StoryFlagId.IsNone() &&
+        (CharacterId.IsNone() || RelationshipDelta == 0))
+    {
+        return false;
+    }
+
+    if (RelationshipDelta != 0 && CharacterId.IsNone())
+    {
+        return false;
+    }
+
+    EnsureSaveObject();
+    if (!CurrentSave)
+    {
+        return false;
+    }
+
+    // Validate all inputs before applying either consequence, so a dialogue
+    // choice is committed as one in-memory operation rather than half-applied.
+    if (!StoryFlagId.IsNone())
+    {
+        CurrentSave->StoryFlags.FindOrAdd(StoryFlagId) = StoryFlagValue;
+    }
+
+    if (!CharacterId.IsNone() && RelationshipDelta != 0)
+    {
+        int32& Relationship = CurrentSave->CharacterRelationships.FindOrAdd(CharacterId);
+        Relationship = FMath::Clamp(Relationship + RelationshipDelta, -100, 100);
+    }
+
+    return true;
 }
