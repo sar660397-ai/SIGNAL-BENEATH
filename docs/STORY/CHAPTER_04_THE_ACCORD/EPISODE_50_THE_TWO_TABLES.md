@@ -14,7 +14,7 @@ The official ten-country summit is a separate process represented only by the te
 
 ## State contract
 **Reads:** `CH4_NETWORKS_DISTINCT`, `CH4_INVITATION_A`, `CH4_INVITATION_B`, `CH4_MEMBERSHIP_REVEAL`.  
-**Writes:** `CH4_OPEN_EXCHANGE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_NETWORK_MEMBERSHIP_DISCLOSURE` = `concealed | individual_verified`; `CH4_NATIONAL_ATTRIBUTION` = `prohibited`; `CH4_OPEN_EXCHANGE_VISITOR_CONTACT` = `peaceful_distinct_civilization`; `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT` = `distinct_control_oriented_civilization`; `CH4_INDEPENDENT_VISITOR_STATUS` = `none`; `CH4_FACTION_REVEAL` = `partial`. Preserve all prior state.  
+**Writes:** `CH4_OPEN_EXCHANGE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_CONTROLLED_DISCLOSURE_NETWORK_STATUS` = `confirmed_private_network`; `CH4_NETWORK_MEMBERSHIP_DISCLOSURE` = `concealed | individual_verified`; `CH4_NATIONAL_ATTRIBUTION` = `prohibited`; `CH4_OPEN_EXCHANGE_VISITOR_CONTACT` = `peaceful_distinct_civilization`; `CH4_CONTROLLED_DISCLOSURE_VISITOR_CONTACT` = `distinct_control_oriented_civilization`; `CH4_INDEPENDENT_VISITOR_STATUS` = `independent_observer_by_choice`; `CH4_FACTION_REVEAL` = `partial`. Preserve all prior state.  
 **Downstream:** Episode 51 compares the groups' actual terms and internal disagreements.
 
 ## Scene S01 — "The First Table" (5 min)
