@@ -6,7 +6,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 ## Current source layout
 - `SignalBeneath.uproject` — Unreal project descriptor.
 - `Source/SignalBeneath/` — runtime gameplay module.
-- `Public/Characters` and `Private/Characters` — third-person player character, camera, component composition, and data-driven character profile schema.
+- `Public/Characters` and `Private/Characters` — third-person player character, camera, movement, configured jump/interact bindings, component composition, and data-driven character profile schema.
 - `Public/World` — data-driven district profile schema.
 - `Public/Audio` — data-driven audio mix profile schema for output intent, bus levels, dialogue priority, dynamic range, spatialization preferences, and accessibility fallbacks.
 - `Public/Interaction` and `Private/Interaction` — interactable interface and trace-based interaction component.
@@ -58,7 +58,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
 - The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination guard, and mission objective-ID validation are source-authored but remain unverified.
+- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination guard, mission objective-ID validation, and configured jump input binding are source-authored but remain unverified.
 
 
 ---
