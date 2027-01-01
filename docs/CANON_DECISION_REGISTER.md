@@ -77,3 +77,18 @@ These are design and production-control documents. Their existence does not impl
 ## 6. Research-led mission and ratification standard
 
 All episodes use docs/MISSION_PRODUCTION_STANDARD.md and docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md as mandatory authoring references. The final Chapter 4 ratification has three distinct states: adopted, provisional, and deferred. A deferred result does not activate the Accord or an interim instrument; it preserves only previously authorized protections and carries an explicit follow-up obligation. Episode 60 must not claim full resolution or implementation when the state registry records deferred ratification.
+
+
+## 7. Chapter 4 endgame canon clarifications
+
+The Chapter 4 mystery payoff is defined in `docs/STORY/CHAPTER_4_MYSTERY_PAYOFF_REGISTER.md`.
+
+- The Ashen three-line mark is a distributed authorization model: logistics/communications, site operation, and rotating records custody. No single supreme commander is supported by the authenticated record trail.
+- Hesketh Brannock remains a logistics/communications manager, not the ultimate leader. His custody and escape flags remain separate.
+- Malachar's documented role is site operation at the Anchor. Seraphine is a distinct individual with the E10 branch-dependent Anchor-transfer role; no verified record places her in the Ashen authority model.
+- Thalen remains the gatekeeper and custodian of the fictional garden's history, associated with the Sirani legacy.
+- Dmitri remains rescued and uninjured.
+- Visitor civilizations remain distinct and autonomous; the two Chapter 4 human policy networks are not Ashen and are not national blocs.
+- Only the origin and identity of the newly detected signal remain the principal sequel hook.
+
+This is an authored fictional clarification introduced by the Chapter 4 paper-design revision. It is not a real-world claim and does not imply that the related systems have been implemented.

@@ -251,3 +251,14 @@ Whenever a state key is added, renamed, removed, or changes meaning:
 ### E50 independent-observer semantics
 
 `CH4_INDEPENDENT_VISITOR_STATUS` defaults to `declined` when no independent observer has consented. If Sirani attends in an observer capacity, it must be `independent_observer`. It must never be `none` while the scene depicts Sirani as present. This state does not imply Accord membership or network alignment.
+
+
+## 11. Chapter 4 canonical schema and endgame authority findings
+
+- The detailed typed contract is centralized in `docs/STORY/CHAPTER_04_STATE_SCHEMA.md`.
+- E39 writes `CH4_ASHEN_AUTHORITY_EVIDENCE` when three independent authorization references are found.
+- E42 writes `CH4_ASHEN_AUTHORITY_CORROBORATION` only when the three-role mapping is supported by the contract/approval provenance trail.
+- E60 writes `CH4_ASHEN_AUTHORITY_MODEL=distributed_three_role` only when both earlier evidence fields are valid. Otherwise it remains pending.
+- This finding clarifies the Ashen operational structure; it does not identify or invent a single supreme commander.
+- E59 national signatories are the ten Presidents only. Visitor principles-only endorsement remains separate.
+- E48 reads the canonical Open-Exchange keys, not the deprecated FRIENDLY aliases.

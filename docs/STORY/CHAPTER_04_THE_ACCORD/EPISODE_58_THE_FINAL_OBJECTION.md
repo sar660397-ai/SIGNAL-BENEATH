@@ -83,3 +83,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Objection-to-safeguard builder
 Keth presents the strongest concerns about civilian exposure, service disruption, exploitation, and indefinite restriction. The player maps each risk to a control, appeal route, review date, responsible owner, and remedy. All ten Presidents consider the revised instrument in fixed order. Keth may submit a monitored path or decline. The player cannot convert an invitation into acceptance.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

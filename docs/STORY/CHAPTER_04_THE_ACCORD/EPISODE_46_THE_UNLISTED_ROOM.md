@@ -82,3 +82,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Invitation provenance puzzle
 The player compares two invitation references, two custodian receipts, and public venue records. A public trust registration can be checked, but personal trustee information is out of scope. The player confirms both channels, one channel, or neither. The team does not enter or surveil either venue. Suspense comes from the difference between verified administrative facts and unknown participants or purpose.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

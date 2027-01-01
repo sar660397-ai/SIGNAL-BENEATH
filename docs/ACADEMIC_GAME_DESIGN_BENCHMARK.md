@@ -77,3 +77,17 @@ Techland (2024). *Places and their stories — Quest Design & Level Design*.
 8. **Science and history remain bounded by evidence.** Fictional events never rewrite real-world achievements or claim unsupported causal certainty.
 9. **Production status is stated honestly.** A design document is not an implemented or playable system.
 10. **Quality is evaluated through review evidence.** A research-informed script is a stronger design specification, not proof of parity with an AAA release.
+
+## 4. Additional primary research and production references
+
+| Source | Finding used | Project requirement |
+|---|---|---|
+| Cardona-Rivera et al., NC State / AAAI AIIDE (2014), *Foreseeing Meaningful Choices* — https://www.cs.uky.edu/~sgware/reading/papers/cardonarivera2014foreseeing.pdf | Meaningful agency is supported by choices that produce distinguishable situational outcomes and feedback. | Each consequential choice changes information, access, relationship, scene order, public record, or persistent state; show immediate and downstream feedback. |
+| Thue et al., University of Alberta (2010), *Player Agency and the Relevance of Decisions* — https://rise.csit.carleton.ca/pubs/ThueBulitko_ICIDS_2010.pdf | Perceived agency depends on the relevance and perceived connection between action and outcome. | State what the player knows, what remains uncertain, and what the player cannot control—especially another character's consent or a President's vote. |
+| Smith et al., UC Santa Cruz (2011), *Situating Quests* — https://users.soe.ucsc.edu/~ejw/papers/smith-situating-quests-icids-2011.pdf | Quest actions and objectives are interdependent with level geometry and NPC encounters. | Define route, spatial challenge, NPC interaction, and objective together; dialogue alone is not a playable mission. |
+| Zhang, SMU Guildhall (2026), *Best Practice: Implementing Embedded Narrative* — https://scholar.smu.edu/guildhall_leveldesign_etds/43/ | Environmental narrative should support the main story, be paced, discoverable, and invite engagement. | Optional environmental clues support a named episode question and do not block progression unless clearly signposted. |
+| Microsoft Xbox Accessibility Guideline 104 — https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-104-subtitles-captions | Spoken content and important non-speech audio need captions/subtitles, speaker identity, spatial cues, and adjustable presentation. | No critical information is audio-only; all mission-critical dialogue and sound have caption equivalents. |
+| Techland, *Places and their stories — Quest Design & Level Design* (2024) — https://techland.net/blog/places-and-their-stories-quest-design-level-design | Quest, level, and art teams coordinate and expand approved mission pitches into detailed design. | Mission packages include narrative, level, art, and production dependencies before pre-production lock. |
+| Paweł Sasko, CD Projekt Red, GDC Vault, *10 Key Quest Design Lessons from The Witcher 3 and Cyberpunk 2077* — https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons | Production lessons cover narrative structure, emotional impact, non-linear consequences, and production effectiveness. | Branches must be legible, emotionally motivated, technically bounded, and documented with state writers/readers. |
+
+These sources inform design hypotheses and production standards; they do not certify AAA parity or predict commercial success. Evaluation still requires later expert review and authorized player research.

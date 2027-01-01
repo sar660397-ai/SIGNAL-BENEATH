@@ -176,3 +176,13 @@ Rotate mission structures across episodes. Do not repeat the same hearing → do
 - Mandatory mission authoring: docs/MISSION_PRODUCTION_STANDARD.md
 
 These documents translate university research and published developer practice into authoring requirements. They are design references, not certification of implementation or parity with commercial AAA products.
+
+
+## Chapter 4 production references
+
+- Detailed episode-by-episode mission expansion: `docs/STORY/CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md`.
+- Chapter 4 mystery and character payoff: `docs/STORY/CHAPTER_4_MYSTERY_PAYOFF_REGISTER.md`.
+- Canonical Chapter 4 typed state schema: `docs/STORY/CHAPTER_04_STATE_SCHEMA.md`.
+- Art, audio, animation, cinematics, UI, accessibility, localization, and PC/Android asset plan: `docs/PRODUCTION/CHAPTER_04_ART_AUDIO_ANIMATION_PIPELINE.md`.
+
+These are paper-design documents, not proof of implementation or commercial AAA parity.

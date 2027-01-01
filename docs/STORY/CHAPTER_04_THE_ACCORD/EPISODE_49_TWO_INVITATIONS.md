@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Two invitations, two routes
 The player receives an explicit Vespera Bay-to-Ardabil travel transition, then meets a local guide at an authorized Shirvan visitor area. A sealed provenance record confirms one neutral handoff. A separate public civic record confirms the urban venue. The player maps two distinct custodians and time windows without inferring nationality or affiliation from geography. The choice to accept, defer, or clarify either invitation does not reveal its participants.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

@@ -17,7 +17,7 @@
 
 The team reaches Vespera Bay and meets Sera Holt, a public repair supervisor who explains that the harbor's service network is maintained through a patchwork of municipal crews and independent contractors. A dispute over a delayed repair request reveals that several maintenance records use the same contractor reference, but do not describe the same work.
 
-Juno is introduced on her own terms: she is a skilled mechanic with a reputation to protect and a life beyond the investigation. While Rey and Mara follow the public records, a dockworker reports seeing an unfamiliar person near an inactive service lane. A distant figure appears briefly in the crowd, but the team cannot establish who it is or why it is there.
+Juno is introduced on his own terms: he is a skilled mechanic with a reputation to protect and a life beyond the investigation. While Rey and Mara follow the public records, a dockworker reports seeing an unfamiliar person near an inactive service lane. A distant figure appears briefly in the crowd, but the team cannot establish who it is or why it is there.
 
 **Player-facing objective:** Meet the harbor repair contacts, reconcile a public maintenance record, earn Juno's trust through respectful collaboration, and decide whether the distant sighting merits a carefully limited follow-up.
 
@@ -150,16 +150,16 @@ The player compares two summaries and identifies the difference between "assigne
 **Player interaction:** Review a simplified public harbor map. The player identifies overlapping maintenance zones and marks the disputed service lane. No private customer data appears.
 
 **Choice A — Ask Juno to lead the public-record review.**
-- Respects her local expertise.
+- Respects his local expertise.
 - Juno trust +1.
 
 **Choice B — Ask Sera to clarify the contract boundary first.**
 - Keeps the inquiry procedural.
 - Juno trust unchanged; Sera cooperation improves.
 
-**Choice C — Push Juno to share her customer notes.**
+**Choice C — Push Juno to share his customer notes.**
 - Juno refuses.
-- Trust -1, and she states the boundary clearly.
+- Trust -1, and he states the boundary clearly.
 - The scene continues using public documents.
 
 **JUNO:** If you want my help, treat my work and my customers with respect. That's not negotiable.
@@ -244,7 +244,7 @@ Incorrect options imply that the light proves an unauthorized presence; those ar
 
 The player cannot pursue or identify the distant figure.
 
-**Transition:** Juno receives a message from an unknown sender using a short, prearranged phrase. She asks Rey to wait before opening it.
+**Transition:** Juno receives a message from an unknown sender using a short, prearranged phrase. He asks Rey to wait before opening it.
 
 ---
 
@@ -283,12 +283,12 @@ A final message appears: "Tomorrow. Bring the signal record. Come prepared to li
 
 ## Branch and continuity notes
 
-- Juno is an independent character with boundaries, work, and agency. She is not a disposable quest-giver.
+- Juno is an independent male character with boundaries, work, and agency. He is not a disposable quest-giver.
 - The public repair discrepancy is a records and communication issue unless later evidence establishes more.
 - Mateo's account remains anonymous and unverified. It is not linked to Vael.
 - The distant figure is unidentified in every branch.
 - The Episode 20 meeting is authorized by a local custodian; no break-in or forced access occurs.
-- If Juno trust is low, she provides only the public meeting confirmation and does not personally accompany Rey.
+- If Juno trust is low, he provides only the public meeting confirmation and does not personally accompany Rey.
 - Kenji remains remote-only.
 
 ## Production and accessibility notes

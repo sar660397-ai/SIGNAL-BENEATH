@@ -91,3 +91,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Policy matrix negotiation
 The player tests each network's proposals against two fictional cases: premature publication that could expose a source, and a restriction with no expiry date. The player adds safeguards, records dissent from both sides, and identifies clauses that genuinely overlap. A clause cannot be marked shared if the source summaries conflict. The result is a negotiable-clause count, not a moral score or forced consensus.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

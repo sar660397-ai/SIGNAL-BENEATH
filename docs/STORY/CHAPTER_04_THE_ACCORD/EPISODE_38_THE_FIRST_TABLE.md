@@ -99,3 +99,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Negotiation map
 The chamber is divided into evidence, consent, civilian safeguards, and review stations. The player links each President's stated position to its exact source and distinguishes process consensus from conclusions about the signal. Rey's testimony options include a truthful limit-of-knowledge response. The final board permits a faster process agreement or a fuller dissent record; neither path manufactures origin consensus. Every national seat is occupied by a President; experts remain in a separate advisory area.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

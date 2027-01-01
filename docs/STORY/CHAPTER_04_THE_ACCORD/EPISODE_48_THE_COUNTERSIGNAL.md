@@ -11,7 +11,7 @@
 An Controlled-Disclosure Network attempts to discredit the peaceful exchange. A public statement claims the dataset was altered and that the Open-Exchange Network seeks control of human research. The statement contains one legitimate criticism—the dataset's provenance needs further independent review—mixed with unsupported accusations. The team verifies the available metadata, acknowledges the real limitation, and rejects claims that cannot be substantiated. The Controlled-Disclosure Network's full membership remains concealed.
 
 ## State contract
-**Reads:** `CH4_FRIENDLY_EXCHANGE`, `CH4_EXCHANGE_REPLICATION`, `CH4_FRIENDLY_AIMS`.  
+**Reads:** `CH4_OPEN_EXCHANGE_STATUS`, `CH4_EXCHANGE_REPLICATION`, `CH4_OPEN_EXCHANGE_AIMS`. The legacy aliases `CH4_FRIENDLY_EXCHANGE` and `CH4_FRIENDLY_AIMS` are deprecated and must not be written.  
 **Writes:** `CH4_COUNTERCLAIM_STATUS` = `mixed_validity`; `CH4_PROVENANCE_REVIEW` = `expanded | pending`; `CH4_CONTROLLED_DISCLOSURE_IDENTITY` = `concealed`; `CH4_PUBLIC_RESPONSE` = `evidence_led`. Preserve all prior state.  
 **Downstream:** Episode 49 compares two invitation trails without revealing all participants.
 
@@ -81,3 +81,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Counterclaim evidence audit
 The player decomposes a public counterclaim into a valid provenance criticism, an allegation of tampering, and an unsupported claim about network intent. Authorized copies, timestamps, and custody notes are compared. The valid criticism is acknowledged in the public response; unsupported attribution is withheld. The player can publish a qualified correction or wait for expanded review. This is not a simplistic misinformation meter: the player must preserve the strongest valid criticism.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

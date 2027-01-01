@@ -95,3 +95,12 @@ A gate is complete only when its deliverables exist and have been reviewed. No p
 ## Research-led mission design gate
 
 Before any episode enters pre-production, review it against docs/ACADEMIC_GAME_DESIGN_BENCHMARK.md and docs/MISSION_PRODUCTION_STANDARD.md. The review must include quest/level integration, primary gameplay verb, player agency, evidence provenance, character transformation, state defaults and readers, failure/recovery, runtime accounting, accessibility, and cross-discipline dependencies. This is a paper-design gate; it does not authorize or imply tests, builds, playthroughs, profiling, or QA.
+
+
+## Chapter 4 cross-discipline production package
+
+The detailed paper-design expansion for Episodes 36–60 is in `docs/STORY/CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md`. The canonical mystery closure plan is in `docs/STORY/CHAPTER_4_MYSTERY_PAYOFF_REGISTER.md`. Use `docs/PRODUCTION/CHAPTER_04_ART_AUDIO_ANIMATION_PIPELINE.md` as the asset and performance register.
+
+Required handoffs: narrative/quest design, level design, environment and character art, animation/cinematics, voice/audio, UI/UX, accessibility, localization, and technical art. Each handoff needs an owner, dependency list, review record, and acceptance criteria. A written asset register is not a produced asset.
+
+Existing project restrictions remain: no tests, builds, playthroughs, profiling, or QA runs are initiated by this documentation change.

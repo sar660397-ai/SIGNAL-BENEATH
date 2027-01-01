@@ -15,7 +15,7 @@ The dataset reproduces one timing relationship in the older archive, but does no
 ## State contract
 **Reads:** `CH4_PRIVATE_CHANNELS`, `CH4_MEETING_IDENTITIES`, `CH4_INDEPENDENT_TESTIMONY`, `CH3_E32_SIGNAL_LAYER`.  
 **Writes:** `CH4_OPEN_EXCHANGE_STATUS` = `offered | deferred`; `CH4_EXCHANGE_REPLICATION` = `partial | failed`; `CH4_IRAN_CONTACT` = `identified_civilian_researcher`; `CH4_OTHER_HUMAN_CONTACTS` = `concealed`; `CH4_OPEN_EXCHANGE_AIMS` = `peace_science_cooperation`. Preserve prior state.  
-**Downstream:** Episode 48 introduces an opposing attempt to discredit the exchange.
+**Downstream:** Episode 48 introduces a counterclaim about the exchange; its author and affiliations remain unverified.
 
 ## S01 — "The Lodge Rules" (4 min)
 Laleh reviews local access and conservation conditions. The lodge is fictional and situated near, not on, a protected natural feature.
@@ -89,3 +89,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Sabalan research observation
 An explicit travel transition brings the team from Vespera Bay to a fictional civilian lodge in the Sabalan foothills. A local guide sets access and conservation boundaries. The player reviews Arel's consent terms, records Nima's authorized attribution, and compares a supplied interval with an archival copy using a non-operational visualization. One timing relationship is reproduced; the causal interpretation remains unresolved. Publication can be immediate with a qualification or deferred for a second independent recording.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

@@ -84,3 +84,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Neutral mediation
 At a fictional independent sanctuary, the player confirms no recruitment, no coercion, no private recording, and the right to withdraw. Arel and Keth each state one concern and offer one bounded concession. The player defines scope, reviewer, deadline, redaction, and remedy for each audit. Sirani approves only the process summary. Opening mediation creates a channel, not a settlement; a withdrawn participant is not penalized.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

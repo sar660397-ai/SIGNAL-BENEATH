@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Consent-based witness network
 Witnesses choose their own scope before any interview. The player travels through an explicit Ardabil/Sabalan/Shirvan transition with authorized local guides. Sabalan archive custody and Shirvan environmental context are reviewed separately. Each witness is linked only to claims they can support. The public register shows role, consent, claim status, and review status while keeping contact details restricted. Signal cause remains unresolved.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

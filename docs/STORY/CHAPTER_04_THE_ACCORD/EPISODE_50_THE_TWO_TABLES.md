@@ -97,3 +97,11 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Anonymized table reconstruction
 Two consented meeting summaries are reconstructed in separate rooms. The player classifies policy statements under consent, independent review, staged disclosure, civilian protection, and centralized authority. Internal dissent is retained for both networks. A draft label that infers a country from accent, flag, office, or geography must be removed. Sirani's status is independent observer, not absent or aligned. Individual membership remains concealed.
+
+
+## Canonical category boundary
+
+The Open-Exchange Network and Controlled-Disclosure Network are human policy networks. Arel's and Keth's visitor-civilization relationships are separately recorded contact relationships. A visitor civilization may communicate with a network without becoming a member, being controlled by it, or representing a country. Sirani remains independent unless Sirani's own community explicitly consents to a specific relationship. No nationality, country, flag, office, accent, or location may be used to infer membership.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

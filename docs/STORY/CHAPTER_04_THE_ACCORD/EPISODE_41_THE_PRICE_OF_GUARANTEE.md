@@ -87,3 +87,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Guarantee cost model
 The player compares three fictional audit scenarios and allocates a shared review budget. A small originating community must retain access regardless of resources. A second puzzle distinguishes delay, honest error, unresolved allegation, and substantiated breach. The player connects each category to notice, independent assessment, remedy, and possible suspension. A pooled fund, reciprocal in-kind contribution, or unresolved funding model each has a visible trade-off. No option is a perfect answer.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

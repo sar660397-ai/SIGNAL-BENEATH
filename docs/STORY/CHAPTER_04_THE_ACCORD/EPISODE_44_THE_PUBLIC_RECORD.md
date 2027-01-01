@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Newsroom correction desk
 The player authenticates a cropped image, retrieves its full context, prepares two separate interviews, and assembles a correction with attribution and uncertainty. A privacy pass removes a detail that could identify a protected source. Publishing now reduces the time a misleading claim circulates but retains an explicit qualification; waiting improves attribution but delays correction. Mara's professional growth is shown through her willingness to correct her own reporting.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

@@ -91,3 +91,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Separate mandate interviews
 Vael and Sirani are interviewed separately. The player chooses non-leading questions about who authorized each envoy, what topics are in scope, and what can be withdrawn. Each participant reviews their own transcript before release. A participant may approve a limited statement, request follow-up, or decline. The two mandates remain separate. Vael accepts a narrower mandate rather than claiming authority he does not have.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

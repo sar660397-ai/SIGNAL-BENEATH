@@ -89,3 +89,6 @@ The player remains on an accessible boardwalk with Nadiya and records three visi
 
 ### Terminology correction
 Replace legacy phrases such as "friendly movement" and "opposing movement" with Open-Exchange Network and Controlled-Disclosure Network. Neither is a moral label or a country proxy.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

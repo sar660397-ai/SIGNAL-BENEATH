@@ -68,6 +68,7 @@ This document is the source of truth for character continuity. Every concept she
 ## 4. Juno Pike — harbor mechanic
 
 **Role:** Male harbor mechanic and Rey's practical contact  
+**Pronouns:** he/him  
 **Narrative function:** A grounded local who knows the harbor's routines and recognizes when the official story does not add up.  
 **Age presentation:** Late 30s.  
 **Silhouette:** Male, sturdy medium-tall working build; broad hands, strong forearms, and a grounded stance shaped by years of mechanical work.  
@@ -207,9 +208,10 @@ Sahara/Tasila is the canonical Chapter 1 setting. Vespera Bay and its cast remai
 - **Continuity:** Keth's objections must be treated seriously, including valid concerns about civilian safety and exploitation. Keth is not automatically villainous.
 
 ### Malachar and Seraphine
-- **Confirmed role:** Recurring figures connected to the Chapter 1 mystery and the wider visitor/Ashen narrative.
-- **Continuity boundary:** Their full hierarchy, motives, and relationship to the ultimate signal network remain subject to the authored evidence and reveal schedule. Neither is automatically the final leader or the sole cause of the campaign's events.
-- **Production rule:** Do not invent new authority, faction membership, or omniscient knowledge to simplify later scenes.
+- **Distinct identities:** E10 depicts Malachar and Seraphine as separate individuals in the same chamber. They are not aliases or alternate presentations of one person.
+- **Malachar:** His confirmed Chapter 1 function is site operation at the Anchor. The Chapter 4 evidence model does not make him the ultimate Ashen leader. His immediate Anchor operation ends with the E10 resolution; do not invent a later capture, death, or location.
+- **Seraphine:** Her role is the branch-dependent offer to take responsibility for the Anchor. If the Seraphine path is accepted, the transfer occurs as specified in E10; if declined, the E10 containment branch remains authoritative. No verified record places her in the Ashen three-role authority model.
+- **Production rule:** Keep their motives and personal histories bounded by evidence. Do not merge their identities, invent new authority, or use either as the principal sequel hook.
 
 ### Nima
 - **Confirmed role:** Civilian research contact whose role is private adviser in the Chapter 4 story.
@@ -242,3 +244,12 @@ All ten are fictional characters in the campaign. In every official summit and s
 - All ten Presidents are decision-makers in their official capacity; none is automatically assigned to either concealed human network.
 - A President's position is clause-specific and individual. Never present a country or population as morally uniform.
 - All decision-making dialogue among the ten Presidents is in English, with interpretation available in the public record.
+
+
+## 11. Chapter 4 endgame continuity clarification
+
+- **Ashen authority:** The three-line mark denotes three independent authorization streams—logistics/communications, site operation, and records custody. Brannock's role is logistics/communications; Malachar's documented role is site operation; records custody is a rotating institutional office. The available evidence supports a distributed three-role model, not one supreme commander.
+- **Brannock:** Remains a logistics/communications manager. His custody and escape states are separate and must be read from the Chapter 1 save. No new fate is invented.
+- **Thalen:** Remains the gatekeeper and custodian of the fictional garden's history, associated with the Sirani legacy. He is not an Ashen command node.
+- **Dmitri:** Remains rescued and uninjured at the Chapter 1 handoff.
+- **Sequel hook:** Only the newly detected signal's origin and identity remain the principal sequel mystery. Other unresolved personal details are not advertised as cliffhangers.

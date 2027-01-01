@@ -91,3 +91,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Presidential departure record
 The player records the summit's no-final-agreement outcome, then follows public observation points for ten distinct Presidential departures in the fixed order. Each departure has a different public interaction, camera composition, route, and closing line. The player classifies statements as commitment, reservation, or general comment. A separate technical channel is verified without being called a secret alliance. The unlisted invitation is authenticated, but its sender and attendees remain unknown.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

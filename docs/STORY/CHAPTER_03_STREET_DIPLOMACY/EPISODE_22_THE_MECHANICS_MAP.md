@@ -17,9 +17,9 @@
 
 Juno leads Rey through the public repair district to investigate a small but persistent gap between three maintenance maps. Each map was created for a different purpose: municipal responsibility, contractor service coverage, and emergency access. When viewed without their legends and dates, the maps appear to contradict one another. The gap has caused repeated delays because each office believes another party is responsible.
 
-The team must reconstruct the map's history and help the city publish a clearer boundary record. During the investigation, Juno reveals why she distrusts grand explanations: ordinary people often pay the price when institutions use vague language to avoid responsibility.
+The team must reconstruct the map's history and help the city publish a clearer boundary record. During the investigation, Juno reveals why he distrusts grand explanations: ordinary people often pay the price when institutions use vague language to avoid responsibility.
 
-**Player-facing objective:** Compare map layers, interview public-facing staff and workers, identify the actual service boundary, and help Juno decide how much of her professional knowledge she wants to contribute.
+**Player-facing objective:** Compare map layers, interview public-facing staff and workers, identify the actual service boundary, and help Juno decide how much of his professional knowledge she wants to contribute.
 
 ## Episode state contract
 
@@ -170,7 +170,7 @@ The player identifies that the emergency access map is not a maintenance respons
 
 All paths preserve the distinction between the three service responsibilities. The choice affects public accessibility and worker involvement.
 
-**Transition:** Juno considers whether to put her name on the advisory note.
+**Transition:** Juno considers whether to put his name on the advisory note.
 
 ---
 
@@ -194,11 +194,11 @@ All paths preserve the distinction between the three service responsibilities. T
 **JUNO:** That might work. But I want to review the wording.
 
 **Player choice:**
-- Credit Juno with a precise scope and her approval.
-- Include her input anonymously.
+- Credit Juno with a precise scope and his approval.
+- Include his input anonymously.
 - Leave her out of the public note.
 
-The choice writes `CH3_E22_JUNO_AGENCY`. No option punishes Juno or makes her a lesser character.
+The choice writes `CH3_E22_JUNO_AGENCY`. No option punishes Juno or makes him a lesser character.
 
 **JUNO:** Good. That's my decision. Let's keep moving.
 
@@ -239,7 +239,7 @@ A notification arrives: the municipal archive has opened a public index of recen
 
 ## Branch and continuity notes
 
-- Juno's contribution is voluntary and scoped. Her private customer records remain private.
+- Juno's contribution is voluntary and scoped. His private customer records remain private.
 - If the map is not fully reconciled, Episode 23 retains the uncertainty and seeks the contract source.
 - The worker accounts remain consent-labelled and do not prove legal responsibility by themselves.
 - The public update improves clarity but does not resolve every service dispute.

@@ -94,3 +94,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Four-guarantee drafting table
 All ten Presidents are shown and heard in fixed order, Iran tenth. Four drafting stations convert non-coercion, verifiable exchange, civilian protection, and shared oversight into an obligation, owner, audit measure, review date, and remedy. Parisa and Laleh can challenge scientific overstatement but cannot sign for a state. Each President records clause-specific acceptance or reservation. A clause is complete only when all required fields exist.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

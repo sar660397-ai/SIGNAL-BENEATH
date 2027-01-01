@@ -16,8 +16,8 @@ The outcome recorded in Episode 59 governs the finale. If adopted, the full Acco
 In the adopted and provisional branches, the main conflict is resolved or constrained through enforceable commitments, public records, and shared oversight—not military victory or forced unity. In the deferred branch, the immediate disclosure bottleneck is contained by the independent public record, but the wider political settlement remains pending. The final epilogue returns to the Sabalan foothills. A new signal appears, distinct from the known visitor civilizations. It does not change the adopted, provisional, or deferred result; it opens a new story.
 
 ## Episode state contract
-**Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_RATIFICATION_DEFERRED`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
-**Writes:** `CH4_ACCORD_ACTIVE` = true only if `CH4_ACCORD_STATUS = adopted`; `CH4_INTERIM_FRAMEWORK_ACTIVE` = true only if `provisional`; `CH4_FOUR_GUARANTEES_ACTIVE` = true only if `adopted`; `CH4_GUARANTEE_SCOPE` = `full | interim | none`; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended | reduced_not_ended`; `CH4_RATIFICATION_DEFERRED` = boolean; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved | contained_pending_ratification`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`. Preserve the adopted/provisional/deferred branch; never force all routes into the same full-Accord state.
+**Reads:** `CH4_ACCORD_STATUS`, `CH4_ACCORD_SIGNATORIES`, `CH4_NETWORK_REVIEW_STATUS`, `CH4_RATIFICATION_DEFERRED`, `CH4_ASHEN_AUTHORITY_EVIDENCE`, `CH4_ASHEN_AUTHORITY_CORROBORATION`, `CH4_INDEPENDENT_AUTONOMY`, `CH4_IMPLEMENTATION_PHASE`, all four guarantee flags, `CH4_REMEDY_MECHANISM`; preserve every prior campaign flag.  
+**Writes:** `CH4_ACCORD_ACTIVE` = true only if `CH4_ACCORD_STATUS = adopted`; `CH4_INTERIM_FRAMEWORK_ACTIVE` = true only if `provisional`; `CH4_FOUR_GUARANTEES_ACTIVE` = true only if `adopted`; `CH4_GUARANTEE_SCOPE` = `full | interim | none`; `CH4_PUBLIC_AUDIT_ACTIVE` = boolean; `CH4_CIVILIAN_REMEDY_ACTIVE` = boolean; `CH4_UNREVIEWED_DISCLOSURE_MONOPOLY` = `ended | reduced_not_ended`; `CH4_ASHEN_AUTHORITY_MODEL` = `distributed_three_role | pending`; `CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS` = `monitored_participant | external`; `CH4_INDEPENDENT_CIVILIZATIONS` = `autonomous`; `CH4_NEW_SIGNAL` = `detected_unclassified`; `CAMPAIGN_MAIN_CONFLICT` = `resolved | contained_pending_ratification`; `CAMPAIGN_CONTINUATION_HOOK` = `new_civilization_signal`. Preserve the adopted/provisional/deferred branch; never force all routes into the same full-Accord state.
 
 **Branch mapping:** In `adopted`, activate the full Accord and all four guarantees. In `provisional`, activate only the interim framework and its explicitly listed protections. In `deferred`, set both Accord-active flags false, set `CH4_RATIFICATION_DEFERRED = true`, preserve only public audit and civilian remedies already authorized by earlier records, set the disclosure monopoly to `reduced_not_ended`, and set the campaign conflict to `contained_pending_ratification`. In adopted and provisional branches, the verified public audit and civilian remedy are active. Map `CH4_NETWORK_REVIEW_STATUS = accepted` to `monitored_participant`; map `declined` or `pending` to `external` until acceptance is verified.
 
@@ -32,20 +32,27 @@ The independent custodian publishes the first audit summary. If `CH4_ACCORD_STAT
 
 **Interaction:** Review the audit's scope and select which statements are supported: registry integrity, access logging, and completion of the review. The player cannot mark the signal's origin as confirmed.
 
+**The Three-Line Finding:** The player compares E39's three separate authorization references with E42's corroborated role labels. The records establish a distributed Ashen authority model: logistics/communications (Brannock's documented role), site operation (Malachar's Anchor role), and records custody (a rotating custodian office). No single supreme commander is supported by the evidence. Set CH4_ASHEN_AUTHORITY_MODEL to distributed_three_role only when both earlier evidence states are valid; otherwise leave it pending and use the certified summary recovery route.
+
+**REY:** The mark was never one person's signature.
+**ELARA:** Three separate authorities. Logistics, site operation, and records custody. None could authorize the whole chain alone.
+**MARA:** Then we can close the hierarchy question without inventing a name.
+**REY:** We can close what the records establish. We do not turn the missing identity of a person into a new mystery.
+
 ## Scene S02 — "The Four Guarantees in Practice" (6 min)
 **Location:** Conference Center public chamber.
 All ten Presidents issue individual statements in the fixed order. If the Accord is adopted, the four guarantees enter full Phase One. If the status is provisional, the Presidents confirm the interim protections and publish the outstanding clauses, review owners, and follow-up date. If ratification is deferred, no new implementation pledge is announced; the Presidents' individual decisions and the next review session are published.
 
-**PRESIDENT MEHR:** Iran confirms participation through its authorized civilian and scientific representatives. Local researchers retain their rights and their voice.
 **PRESIDENT WARD:** The United States confirms reciprocal review and public reporting under the agreed safeguards.
-**PRESIDENT SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
-**PRESIDENT ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
 **PRESIDENT VALE:** The United Kingdom confirms that every restriction will have an appeal route and a review date.
 **PRESIDENT LAURENT:** France confirms the independence of scientific review and the right to publish qualified findings.
+**PRESIDENT ADLER:** Germany confirms the standards registry, audit schedule, and correction process.
 **PRESIDENT LIN:** China confirms originator consent and reciprocal safeguards.
 **PRESIDENT MOROZOV:** Russia confirms that verification standards apply equally to every signatory.
 **PRESIDENT RAO:** India confirms civilian service continuity and accessible public remedies.
+**PRESIDENT SENDA:** Japan confirms the independent reproducibility program and the right to publish negative results.
 **PRESIDENT COSTA:** Brazil confirms community participation and the right to challenge implementation.
+**PRESIDENT MEHR:** Iran confirms that local researchers retain their rights and voice through their own consent-based participation.
 **AREL:** Our peaceful community confirms participation in the agreed scientific exchange. We retain control of our own records.
 **VAEL:** My community confirms its separate mandate. I do not speak for every visitor civilization.
 
@@ -157,3 +164,11 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Accord implementation walk
 The player visits the public audit desk, civilian remedy point, and one community-selected milestone before an explicit transition to the Sabalan foothills. The audit confirms only its stated scope; it cannot certify signal origin. The adopted/provisional/deferred state from E59 is preserved without reset. Juno's return to repair work uses masculine pronouns. The ten Presidents appear in fixed order. The new signal is classified as unrecognized, not as a threat or confirmed civilization.
+
+
+## Endgame mystery closure
+
+The Anchor's immediate dam crisis is closed by the carried Chapter 1 branch. Brannock remains the logistics/communications manager and retains his exact custody/escape state. Malachar's documented role is site operation at the Anchor; no later capture, death, or location is invented. Seraphine is a distinct person from Malachar; her role follows the accepted/declined Anchor-transfer branch and no record places her in the Ashen authority model. Thalen's role is gatekeeper and custodian of the garden's history, not Ashen command. Dmitri remains rescued and uninjured. The only principal sequel mystery is the origin and identity of the newly detected signal.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

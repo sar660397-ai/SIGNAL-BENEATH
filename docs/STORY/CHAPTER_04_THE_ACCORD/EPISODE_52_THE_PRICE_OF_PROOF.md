@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Independent replication review
 The player preregisters the exact timing hypothesis, inspects raw records, identifies an under-documented normalization step, and compares two independent results. The broad claim is downgraded; a narrower interval may remain reproducible. A correction is published with method limitations. No choice can turn a failed replication into proof of origin. The setback carries forward into E53 as a real pause and schedule cost.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

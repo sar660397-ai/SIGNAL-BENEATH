@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Respect the pause
 Arel's community pauses the planned transfer. The player updates the consent record, removes the transfer from the schedule, and selects an alternative evidence route from existing public records. Nima's role changes to private adviser without requesting colleagues' identities. The player chooses how much of the pause explanation may be published. The pause remains active in every branch; progress comes from independent evidence, not pressure.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

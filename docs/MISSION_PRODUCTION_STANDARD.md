@@ -127,3 +127,17 @@ Use these labels accurately:
 - **Reviewed:** evidence from an authorized review process is recorded.
 
 A paper-design document must never be described as implemented, playable, tested, or production-complete.
+
+## 12. Runtime accounting and nested gameplay sequences
+
+- Declared runtime is the total authored player experience: scenes, traversal, interactions, dialogue, cinematics, and transitions.
+- A playable sequence embedded inside a scene is a breakdown of that scene's minutes, not extra runtime, unless explicitly labelled additive.
+- Every episode must include a runtime table whose scene totals match the declared range. Optional content must be identified as included or additive.
+- Do not count the same dialogue or interaction once as a scene and again as a playable sequence.
+- Dialogue length is estimated from recorded line count and delivery pace, not page length alone.
+
+## 13. Full scene specification
+
+Every production-facing scene defines entry state, player objective, physical route and landmarks, interaction affordance, feedback, completion condition, character objective and emotional change, exact state read/write, choice information and consequence, failure/recovery, cinematic handoff, audio/UI requirements, captions/subtitle IDs, localization notes, and art/animation/accessibility dependencies.
+
+Representative dialogue excerpts are not a final VO recording script. Final VO scripts require line IDs, complete line text, delivery notes, pronunciation, localization status, and performance approval.

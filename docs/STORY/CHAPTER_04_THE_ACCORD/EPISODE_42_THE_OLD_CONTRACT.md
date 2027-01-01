@@ -11,15 +11,15 @@
 The team traces Green Engine infrastructure contracts through public procurement records. A recurring template allowed subcontractors to reuse technical specifications without adequate independent review. Some officials acted negligently; others benefited from weak oversight; one small group knowingly concealed a failed review. The evidence does not support blaming every contractor or public servant.
 
 ## State contract
-**Reads:** `CH4_GUARANTEE_DRAFT`, `CH4_COST_SHARING`, all earlier state.  
-**Writes:** `CH4_CONTRACT_PATTERN` = `template_reuse_confirmed | partial`; `CH4_RESPONSIBILITY_MAP` = `mixed`; `CH4_DELIBERATE_OMISSION` = `documented | unproven`; `CH4_PUBLIC_RECORD_REQUEST` = boolean.  
-**Downstream:** Episode 43 tests the findings with an independent visitor community.
+**Reads:** `CH4_GUARANTEE_DRAFT`, `CH4_COST_SHARING`, `CH4_ASHEN_AUTHORITY_EVIDENCE`, all earlier state.  
+**Writes:** `CH4_CONTRACT_PATTERN` = `template_reuse_confirmed | partial`; `CH4_RESPONSIBILITY_MAP` = `mixed`; `CH4_DELIBERATE_OMISSION` = `documented | unproven`; `CH4_PUBLIC_RECORD_REQUEST` = boolean; `CH4_ASHEN_AUTHORITY_CORROBORATION` = boolean.  
+**Downstream:** Episode 43 tests the findings with an independent visitor community; E60 may confirm the distributed three-role model only if this corroboration and E39's three-record evidence are both present.
 
 ## S01 — "The Index" (4 min)
 Imani shows the public contract index.
 **IMANI:** Same template, different projects. That alone is not misconduct.
 **ELARA:** We need approval history and review notes.
-**Interaction:** Filter records by date, approving office, and review status.
+**Interaction:** Filter records by date, approving office, and review status. A cross-reference to E39's three authorization references reveals three distinct role labels in the public provenance trail: logistics/communications, site operation, and records custody. The records-custody authority is a rotating institutional office, not a named individual.
 
 ## S02 — "Three Kinds of Failure" (5 min)
 Daniel explains that a rushed approval, a conflict of interest, and a knowingly omitted review are different findings.
@@ -32,7 +32,7 @@ Daniel explains that a rushed approval, a conflict of interest, and a knowingly 
 A dated memo shows that one contractor knew an independent review had failed but submitted the older approval anyway.
 **REY:** This is stronger than a pattern. It is a documented omission.
 **ELARA:** For this contract only. Don't extend it to every project.
-**Interaction:** Attach the memo to the specific contract and mark scope limitations.
+**Interaction:** Attach the memo to the specific contract and mark scope limitations. The Anchor site's operation record maps to the site-operation stream; Brannock's documented records map only to logistics/communications. The third stream is records custody. No one record authorizes all three functions.
 
 ## S04 — "Who Benefited?" (5 min)
 The team maps payment approvals and decision rights.
@@ -45,6 +45,8 @@ Mara files a narrow request for the missing review history.
 **HALDEN:** There may be lawful redactions.
 **MARA:** Then explain them. Don't erase the record.
 **Interaction:** Choose a request that protects private employee data while seeking decision records.
+
+**State update:** Set CH4_ASHEN_AUTHORITY_CORROBORATION=true only when the three roles are separately supported by the source records; otherwise false.
 
 ## S06 — "A Reply from the Marsh" (4 min)
 A community liaison from the Swamp Outskirts asks to meet about an independent visitor presence.
@@ -85,3 +87,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Contract provenance trail
 The player visits three authorized public-record stations, aligns repeated contract clauses, and reconstructs one approval timeline. The evidence board separates institutional benefit, individual knowledge, negligence, conflict of interest, and documented omission. The player can register a narrowly scoped omission or leave intent unproven while requesting another record. Daniel's admission applies only to his own action. No branch blames an entire workforce or institution without evidence.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

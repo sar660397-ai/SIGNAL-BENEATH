@@ -12,7 +12,7 @@ The signed summit minutes reference an attachment that does not appear in the pu
 
 ## State contract
 **Reads:** `CH4_PROCESS_CONSENSUS`, `CH4_PUBLIC_MINUTES`, `CH4_INDEPENDENT_CUSTODIAN`; preserve prior flags.  
-**Writes:** `CH4_MISSING_ATTACHMENT` = `redacted_contact_list | unresolved`; `CH4_AUDIT_GAP` = `corrected | open`; `CH4_PUBLIC_EXPLANATION` = boolean; `CH4_CIVILIAN_PRIVACY` = `protected | exposed` (must never be exposed by player action).  
+**Writes:** `CH4_MISSING_ATTACHMENT` = `redacted_contact_list | unresolved`; `CH4_AUDIT_GAP` = `corrected | open`; `CH4_PUBLIC_EXPLANATION` = boolean; `CH4_CIVILIAN_PRIVACY` = `protected` only; `CH4_ASHEN_AUTHORITY_EVIDENCE` = `three_separate_records | pending`. The three-record state is set only when the preserved version history independently references three authorization streams; their roles are not yet mapped.  
 **Downstream:** Episode 40 uses the corrected record and highlights the need for multiple visitor voices.
 
 ## Scene S01 — "The Rumor" (4 min)
@@ -49,6 +49,8 @@ A second custodian reviews the version history.
 **REY:** Now we have an independent check.
 **JUNO:** And a public explanation people can understand.
 **Interaction:** Match checksum verification, custodian signature, and redaction note to their purposes.
+
+**State update:** Set CH4_ASHEN_AUTHORITY_EVIDENCE to three_separate_records only if all three independent references are visible in the certified copy; otherwise leave it pending.
 
 ## Scene S06 — "Another Voice" (4 min)
 A message arrives from a visitor representative who is not Vael. They request a separate hearing.
@@ -91,3 +93,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Missing-minutes reconstruction
 The player reconstructs the document timeline from signed minutes, public packet, attachment index, and custodian receipt. The withheld attachment is classified without displaying personal details. The player drafts a redaction note with category, privacy reason, preserved-source location, and review date. Publishing before the second custodian review is allowed only with a pending-verification label. No route exposes civilian contact details. The finding is a poorly explained redaction, not proof of a wider conspiracy.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

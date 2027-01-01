@@ -88,3 +88,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Harbor protocol walk
 The player follows public viewing points and verifies each arrival after it occurs. For every President, compare flag, nameplate, and arrival record; never use color alone. A broadcast graphic contains one documented mismatch. The player chooses immediate transparent correction or an independent second review. Every leader has a unique arrival route, receiving arrangement, camera composition, pause, and English line. The ten Presidents remain in fixed order, Iran tenth. The player does not control escorts or private security.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

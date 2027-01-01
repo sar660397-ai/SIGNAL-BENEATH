@@ -99,3 +99,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Agenda route
 The playable route connects the observer gallery, records annex, and agenda board. The player tags each submission as a request, evidence item, or decision; compares duplicate wording against source and date; then assembles four agenda tracks. Deferred issues must remain in a public docket with a return date. The final action confirms Rey's witness scope. Publishing the full agenda improves immediate transparency; narrowing it improves session focus but creates a follow-up obligation. A missed source is recoverable from a certified summary labelled secondary evidence.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.

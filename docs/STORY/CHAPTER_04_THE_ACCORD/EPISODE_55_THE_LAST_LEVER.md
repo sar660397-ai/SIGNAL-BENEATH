@@ -85,3 +85,6 @@ State writes match the campaign registry; previous chapter flags and character a
 
 ### Episode-specific mission sequence — Records bottleneck investigation
 The player reconstructs a public request timeline and maps original custody, verified copies, and discretionary release authority. Three lawful options are compared: neutral escrow, a narrower certified extract, or waiting for review. Escrow is accepted for drafting only if originator consent, data minimization, independent custody, access logs, expiry, and appeal are present. The ten Presidents—not technical advisers—authorize the formal drafting session.
+
+## Production expansion
+See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.
