@@ -1,7 +1,7 @@
 {
   "FileVersion": 3,
   "Category": "Games",
-  "Description": "SIGNAL BENEATH — a satirical open-world sci-fi crime adventure by HIROSEE STUDIOS.",
+  "Description": "SIGNAL BENEATH — a narrative-driven sci-fi mystery and adventure with educational investigation and diplomatic drama by HIROSEE STUDIOS.",
   "Modules": [
     {
       "Name": "SignalBeneath",
@@ -12,5 +12,12 @@
   "TargetPlatforms": [
     "Windows",
     "Android"
+  ],
+  "EngineAssociation": "5.5",
+  "Plugins": [
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true
+    }
   ]
 }
