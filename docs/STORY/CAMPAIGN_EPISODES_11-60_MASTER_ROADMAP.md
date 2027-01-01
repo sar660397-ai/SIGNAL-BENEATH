@@ -56,8 +56,6 @@ The story must give every major faction credible motives, internal disagreement,
 16. The two visitor movements belong to distinct civilizations. Independent visitor civilizations exist and do not belong to either movement unless they explicitly choose to participate.
 17. All ten Presidents consider the final Accord individually. The core framework is signed by all ten Presidents with each reservation and implementation condition recorded; visitor signatories participate only through their own voluntary mandates.
 18. Do not claim that any planned system, scene, cinematic, or feature is implemented or verified until there is evidence.
-16. Independent extraterrestrial civilizations exist. Not every visitor belongs to either principal movement.
-17. Do not claim that any planned system, scene, cinematic, or feature is implemented or verified until there is evidence.
 
 ## 4. Chapter 2 — THE GREEN ENGINE (Episodes 11–20)
 
