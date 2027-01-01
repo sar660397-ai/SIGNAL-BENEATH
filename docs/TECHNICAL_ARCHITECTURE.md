@@ -21,7 +21,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 2. **Character data:** `USBCharacterProfile` provides editor-authored identity, visual, costume, palette, voice-direction, and performance metadata. It is a data schema; approved character Data Asset instances and final production models still need to be authored in Unreal Editor.
 3. **Interaction:** visibility-channel trace, interactable interface, contextual prompt retrieval, and interaction dispatch.
 4. **Dialogue:** data-driven nodes, choices, next-node routing, speaker identity, line performance direction, emotional intent, physical action, post-line hold, and Blueprint event dispatch.
-5. **Choice consequences:** each dialogue choice can write a story flag and/or adjust a character relationship through `USBSaveSubsystem`. The current source validates a non-terminal next-node reference before applying persistent consequences, preventing malformed dialogue routing from committing a choice that cannot be followed. The presentation layer must still consume line performance metadata to drive facial/body animation, timing, and cinematic behavior.
+5. **Choice consequences:** each dialogue choice can write a story flag and/or adjust a character relationship through `USBSaveSubsystem`. The current source validates a non-terminal next-node reference before applying persistent consequences and refuses to advance when a required save subsystem is unavailable, preventing malformed dialogue routing or a missing persistence service from silently dropping a consequential choice. The presentation layer must still consume line performance metadata to drive facial/body animation, timing, and cinematic behavior.
 6. **Mission:** mission activation, objective completion, terminal states, update notifications, and persistence of the active mission record. The current source rejects missing or duplicate objective IDs because they are persistent keys used by objective completion.
 7. **Story state:** integer story flags and character relationship values, exposed through the save subsystem for Blueprint and gameplay use.
 8. **Persistence:** local save object for chapter, current mission, mission history, story flags, character relationships, and save timestamp.
@@ -58,7 +58,7 @@ The initial C++ runtime module is `SignalBeneath`. The project descriptor target
 - Mission state is copied into the in-memory save model, but loading a save does not yet restore the mission component's active runtime state.
 - The save subsystem does not automatically write to disk after every state change; call `SaveProgress` at designed save points. The current source migration updates the in-memory version and chapter identifier; the migrated data is persisted on the next successful SaveProgress call.
 - Initial keyboard mappings are transitional.
-- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination guard, mission objective-ID validation, and configured jump input binding are source-authored but remain unverified.
+- No build, test, or runtime verification has been performed. The version-3 save migration, dialogue destination and persistence guards, mission objective-ID validation, and configured jump input binding are source-authored but remain unverified.
 
 
 ---
