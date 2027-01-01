@@ -11,7 +11,7 @@
 
 ASBPlayerCharacter::ASBPlayerCharacter()
 {
-    PrimaryActorTick.bCanEverTick = true;
+    PrimaryActorTick.bCanEverTick = false;
     GetCapsuleComponent()->InitCapsuleSize(42.0f, 96.0f);
 
     bUseControllerRotationPitch = false;
@@ -39,15 +39,6 @@ ASBPlayerCharacter::ASBPlayerCharacter()
     InteractionComponent = CreateDefaultSubobject<USBInteractionComponent>(TEXT("InteractionComponent"));
     MissionComponent = CreateDefaultSubobject<USBMissionComponent>(TEXT("MissionComponent"));
     DialogueComponent = CreateDefaultSubobject<USBDialogueComponent>(TEXT("DialogueComponent"));
-}
-
-void ASBPlayerCharacter::Tick(float DeltaSeconds)
-{
-    Super::Tick(DeltaSeconds);
-    if (InteractionComponent)
-    {
-        InteractionComponent->ScanForInteractable();
-    }
 }
 
 void ASBPlayerCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
