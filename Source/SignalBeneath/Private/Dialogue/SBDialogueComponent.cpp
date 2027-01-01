@@ -47,6 +47,18 @@ bool USBDialogueComponent::SelectChoice(int32 ChoiceIndex)
 
     const FSBDialogueChoice SelectedChoice = CurrentNode.Choices[ChoiceIndex];
 
+    // Validate the destination before committing any persistent consequence.
+    // A malformed dialogue asset must not write a choice that cannot be followed.
+    if (!SelectedChoice.NextNodeId.IsNone())
+    {
+        FSBDialogueNode NextNode;
+        if (!IsValid(ActiveDialogue) ||
+            !ActiveDialogue->FindNode(SelectedChoice.NextNodeId, NextNode))
+        {
+            return false;
+        }
+    }
+
     if (UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr)
     {
         if (USBSaveSubsystem* SaveSubsystem = GameInstance->GetSubsystem<USBSaveSubsystem>())
