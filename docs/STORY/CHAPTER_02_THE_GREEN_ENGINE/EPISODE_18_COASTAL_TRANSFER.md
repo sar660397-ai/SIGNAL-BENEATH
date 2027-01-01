@@ -203,7 +203,7 @@ The timeline should show what is known at each stage and where the record stops.
 ## Scene S05 — "A Local Introduction"
 **Location:** Coastal town café near the passenger terminal  
 **Duration:** 4 minutes  
-**Objective:** Decide how Juno will introduce the team to her Vespera Bay contact.
+**Objective:** Decide how Juno will introduce the team to his Vespera Bay contact.
 
 **Dialogue**
 
@@ -221,7 +221,7 @@ The timeline should show what is known at each stage and where the record stops.
 
 **A. Request a short public meeting about the service contract.**
 - `CH2_E18_VESPERA_LEAD = service_contract`.
-- Juno trust increases if the player respects her boundaries.
+- Juno trust increases if the player respects his boundaries.
 
 **B. Ask only for a public repair contact.**
 - `CH2_E18_VESPERA_LEAD = repair_contact`.
@@ -229,7 +229,7 @@ The timeline should show what is known at each stage and where the record stops.
 
 **C. Do not use Juno's contact.**
 - `CH2_E18_VESPERA_LEAD = no_lead`.
-- Juno's trust remains unchanged; she is not punished for declining.
+- Juno's trust remains unchanged; he is not punished for declining.
 
 **JUNO (if A or B):** I'll send the message. If Sera says no, that's the end of it.
 
