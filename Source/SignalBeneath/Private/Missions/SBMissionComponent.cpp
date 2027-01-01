@@ -8,6 +8,88 @@ USBMissionComponent::USBMissionComponent()
     PrimaryComponentTick.bCanEverTick = false;
 }
 
+
+void USBMissionComponent::BeginPlay()
+{
+    Super::BeginPlay();
+
+    UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    USBSaveSubsystem* SaveSubsystem = GameInstance
+        ? GameInstance->GetSubsystem<USBSaveSubsystem>()
+        : nullptr;
+
+    if (SaveSubsystem)
+    {
+        SaveSubsystem->OnProgressLoaded.AddDynamic(this, &USBMissionComponent::HandleSaveProgressLoaded);
+        RestoreActiveMission();
+    }
+}
+
+void USBMissionComponent::EndPlay(const EEndPlayReason::Type EndPlayReason)
+{
+    UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    USBSaveSubsystem* SaveSubsystem = GameInstance
+        ? GameInstance->GetSubsystem<USBSaveSubsystem>()
+        : nullptr;
+
+    if (SaveSubsystem)
+    {
+        SaveSubsystem->OnProgressLoaded.RemoveDynamic(this, &USBMissionComponent::HandleSaveProgressLoaded);
+    }
+
+    Super::EndPlay(EndPlayReason);
+}
+
+void USBMissionComponent::HandleSaveProgressLoaded()
+{
+    RestoreActiveMission();
+}
+
+void USBMissionComponent::RestoreActiveMission()
+{
+    const UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
+    USBSaveSubsystem* SaveSubsystem = GameInstance
+        ? GameInstance->GetSubsystem<USBSaveSubsystem>()
+        : nullptr;
+
+    if (!SaveSubsystem)
+    {
+        return;
+    }
+
+    const USBSaveGame* SaveGame = SaveSubsystem->GetCurrentSave();
+    if (!SaveGame || SaveGame->CurrentMissionId.IsNone())
+    {
+        ActiveMission = FSBMissionRecord();
+        OnMissionUpdated.Broadcast(ActiveMission);
+        return;
+    }
+
+    FSBMissionRecord RestoredMission;
+    if (!SaveSubsystem->GetMissionRecord(SaveGame->CurrentMissionId, RestoredMission) ||
+        RestoredMission.Status != ESBMissionStatus::Active)
+    {
+        ActiveMission = FSBMissionRecord();
+        OnMissionUpdated.Broadcast(ActiveMission);
+        return;
+    }
+
+    TSet<FName> ObjectiveIds;
+    for (const FSBAObjective& Objective : RestoredMission.Objectives)
+    {
+        if (Objective.ObjectiveId.IsNone() || ObjectiveIds.Contains(Objective.ObjectiveId))
+        {
+            ActiveMission = FSBMissionRecord();
+            OnMissionUpdated.Broadcast(ActiveMission);
+            return;
+        }
+        ObjectiveIds.Add(Objective.ObjectiveId);
+    }
+
+    ActiveMission = MoveTemp(RestoredMission);
+    OnMissionUpdated.Broadcast(ActiveMission);
+}
+
 bool USBMissionComponent::CommitMission(const FSBMissionRecord& Mission) const
 {
     const UGameInstance* GameInstance = GetWorld() ? GetWorld()->GetGameInstance() : nullptr;
