@@ -78,4 +78,6 @@ public:
 
     UFUNCTION(BlueprintPure, Category="Dialogue")
     bool FindNode(FName NodeId, FSBDialogueNode& OutNode) const;
+
+    bool Validate(FName StartNodeId, FText& OutError) const;
 };
