@@ -65,3 +65,14 @@ A civilian research contact confirms that a limited exchange may take place at a
 
 ## Production notes
 Tension comes from documentary uncertainty, not stealth mechanics. Narrative design only.
+
+## Accessibility and platform requirements
+- All mandatory information in this episode must be available through readable text and visual presentation; no essential clue may rely on color, audio, or vibration alone.
+- Provide adjustable subtitle size, background opacity, line spacing, speaker identification, and a reviewable dialogue/radio log.
+- Any evidence comparison, document review, invitation trail, signal observation, or policy matrix must support keyboard navigation on PC and large touch targets, zoom/readability, and non-time-limited inspection on Android.
+- Provide clear focus/highlight states, plain-language labels, contrast-safe states, and an optional hint/recovery route that preserves the underlying story facts.
+- Support remappable PC controls, configurable Android touch layout, adjustable camera sensitivity, pause/resume at safe points, and reduced camera motion.
+- Mission-critical audio cues receive a visual/text equivalent; captions identify meaningful off-screen and environmental information.
+- Missing an optional clue, taking extra time to read, or using an accessibility option must not remove a required branch or worsen a character relationship.
+- UI text must remain localization-ready; avoid text baked into textures and leave room for text expansion and right-to-left layout where supported.
+- These are episode requirements, not evidence that the relevant UI or accessibility features are already implemented.
