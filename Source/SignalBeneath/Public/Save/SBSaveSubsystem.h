@@ -54,5 +54,7 @@ protected:
     UPROPERTY()
     TObjectPtr<USBSaveGame> CurrentSave;
 
+    bool bLoadedFromBackup = false;
+
     void EnsureSaveObject();
 };
