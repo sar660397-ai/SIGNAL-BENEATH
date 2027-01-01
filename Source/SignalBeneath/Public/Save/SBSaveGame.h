@@ -11,11 +11,13 @@ class SIGNALBENEATH_API USBSaveGame : public USaveGame
     GENERATED_BODY()
 
 public:
+    // Version 3 establishes SAHARA as the canonical opening chapter ID.
+    // Version 2 saves may contain the superseded THE_LEAK identifier.
     UPROPERTY(VisibleAnywhere, Category="Save")
-    int32 SaveVersion = 2;
+    int32 SaveVersion = 3;
 
     UPROPERTY(VisibleAnywhere, Category="Save")
-    FName CurrentChapterId = TEXT("THE_LEAK");
+    FName CurrentChapterId = TEXT("SAHARA");
 
     UPROPERTY(VisibleAnywhere, Category="Save")
     FName CurrentMissionId = NAME_None;
