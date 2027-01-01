@@ -14,6 +14,8 @@ class SIGNALBENEATH_API USBMissionComponent : public UActorComponent
 
 public:
     USBMissionComponent();
+    virtual void BeginPlay() override;
+    virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 
     UFUNCTION(BlueprintCallable, Category="Mission")
     bool StartMission(const FSBMissionRecord& Mission);
@@ -35,4 +37,9 @@ private:
     FSBMissionRecord ActiveMission;
 
     bool CommitMission(const FSBMissionRecord& Mission) const;
+
+    UFUNCTION()
+    void HandleSaveProgressLoaded();
+
+    void RestoreActiveMission();
 };
