@@ -83,7 +83,7 @@ Every status transition records commit/version, reviewer, date, evidence, and re
 | Unsupported cultural/scientific claims | High | Claim register and qualified review |
 | Accessibility deferred until release | High | Accessibility criteria in every gate |
 | Performance metadata not consumed at runtime | High | Dialogue-to-performance integration contract |
-| Save migration damages progress | Critical | Versioned migration, backup/atomic-write design |
+| Save migration or interruption damages progress | Critical | Versioned migration, validated records, one last-known-good backup/fallback; atomic replacement and interruption evidence remain release gates |
 | Low-value scope creep | Medium | Narrative/player value and budget justification |
 | Competition claims exceed evidence | Critical | Submission dossier and claim review |
 
