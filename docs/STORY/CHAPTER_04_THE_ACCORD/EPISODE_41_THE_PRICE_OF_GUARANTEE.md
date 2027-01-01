@@ -42,7 +42,7 @@ Halden warns that extensive review may delay urgent exchanges.
 **Interaction:** Draft a time-limited exception with public audit.
 
 ## Scene S05 — "The Compromise" (5 min)
-The ten Presidents accept the framework in principle, while recording reservations on implementation cost and scope.
+All ten Presidents accept the framework in principle, while recording individual reservations on implementation cost and scope. Their speaking and decision order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran.
 **MARA:** The dissent belongs beside the agreement.
 **REY:** A guarantee is meaningful only if people can see where it is contested.
 **Interaction:** Finalize a balanced draft or mark it incomplete. Both paths continue; the quality of later negotiations changes.

@@ -157,7 +157,8 @@ This document resolves the former split between episode-local state declarations
 | CH4_SECRECY_REVIEW | boolean | false | E58 → E59 | Every restriction has owner, reason, review date, and appeal. |
 | CH4_CONTROLLED_DISCLOSURE_ENTRY | enum: monitored_path, declined, pending | pending | E58 → E59, E60 | Voluntary monitored route; refusal is not proof of wrongdoing. |
 | CH4_ACCORD_STATUS | enum: adopted, provisional, deferred, pending | pending | E59 → E60 | Derived only from complete Presidential decisions and clause status. |
-| CH4_ACCORD_SIGNATORIES | array of President IDs only | [] | E59 → E60 | Contains only the ten national Presidents who ratified the core Accord. Visitor endorsement is separate. |
+| CH4_ACCORD_SIGNATORIES | array of President IDs only | [] | E59 → E60 | Contains the ten national Presidents only in the adopted branch; otherwise []. |
+| CH4_INTERIM_SIGNATORIES | array of President IDs only | [] | E59 → E60 | Contains the ten national Presidents only in the provisional branch; otherwise []. Visitor endorsement is separate from both arrays. |
 | CH4_NETWORK_REVIEW_STATUS | enum: accepted, pending, declined | pending | E59 → E60 | E58 monitored_path maps to accepted; declined maps to declined; unavailable remains pending. |
 | CH4_INDEPENDENT_AUTONOMY | boolean | true | E59 → E60 | Sirani's autonomy is not conditional on Accord outcome. |
 | CH4_IMPLEMENTATION_PHASE | enum: phase_one_full, phase_one_limited, deferred, pending | pending | E59 → E60 | Must match the ratification branch. |
@@ -173,7 +174,7 @@ This document resolves the former split between episode-local state declarations
 | CH4_UNREVIEWED_DISCLOSURE_MONOPOLY | enum: ended, reduced_not_ended | reduced_not_ended | E60 | Adopted/provisional = ended; deferred = reduced_not_ended. |
 | CH4_CONTROLLED_DISCLOSURE_PARTICIPATION_STATUS | enum: monitored_participant, external | external | E60 | Accepted maps to monitored_participant; declined/pending maps to external until verified. |
 | CH4_INDEPENDENT_CIVILIZATIONS | fixed enum: autonomous | autonomous | E60 | Visitor civilizations retain separate autonomy. |
-| CH4_NEW_SIGNAL | enum: detected_unclassified, pending | pending | E60 | New-signal status never means threat, origin, or identity confirmed. |
+| CH4_NEW_SIGNAL | enum: detected_unclassified, pending | pending | E60 | New-signal status never means threat, origin, or identity confirmed. Set detected_unclassified only when the observation threshold is met; otherwise pending.
 | CAMPAIGN_MAIN_CONFLICT | enum: resolved, contained_pending_ratification | contained_pending_ratification | E60 | Adopted/provisional = resolved; deferred = contained_pending_ratification. |
 | CAMPAIGN_CONTINUATION_HOOK | fixed enum: new_civilization_signal | new_civilization_signal | E60 | Only the new civilization's origin/identity remains the principal sequel hook. |
 
@@ -193,12 +194,12 @@ A President's vote is never inferred from a speech, adviser comment, flag, count
 
 ## 4. Ratification truth table
 
-| Condition | CH4_ACCORD_STATUS | Full Accord | Interim instrument | Guarantee scope |
+| Condition | CH4_ACCORD_STATUS | Full Accord | Interim instrument | Signatory array | Guarantee scope |
 |---|---|---:|---:|---|
-| All four guarantees complete AND all ten Presidents ratify core | adopted | true | false | full |
-| One or more guarantees incomplete AND all ten Presidents accept interim | provisional | false | true | interim |
-| All ten decisions complete, but neither unanimous core ratification nor unanimous interim acceptance | deferred | false | false | none |
-| One or more Presidential decisions missing | pending | false | false | none |
+| All four guarantees complete AND all ten Presidents ratify core | adopted | true | false | CH4_ACCORD_SIGNATORIES = ten Presidents | full |
+| One or more guarantees incomplete AND all ten Presidents accept interim | provisional | false | true | CH4_INTERIM_SIGNATORIES = ten Presidents | interim |
+| All ten decisions complete, but neither unanimous core ratification nor unanimous interim acceptance | deferred | false | false | both arrays empty | none |
+| One or more Presidential decisions missing | pending | false | false | both arrays empty | none |
 
 A deferred outcome does not activate a new instrument. Existing protections continue only under their own prior authority. Do not silently convert pending into deferred or deferred into provisional.
 

@@ -221,3 +221,19 @@ The scene durations declared in each episode are the total mission runtime. Any 
 7. **Science:** every result follows the preregistered method; a pattern does not confirm source identity.
 8. **Runtime:** scene totals include embedded gameplay; no double-counting.
 9. **Implementation boundary:** this document is paper design, not an implemented or playable mission.
+
+
+## Formal Presidential session compliance register
+
+**Immutable order:** United States — President Eleanor Ward; United Kingdom — President Adrian Vale; France — President Camille Laurent; Germany — President Markus Adler; China — President Lin Wei; Russia — President Alexei Morozov; India — President Anika Rao; Japan — President Haruto Senda; Brazil — President Marina Costa; Iran — President Darya Mehr. Iran is tenth. Turkey is excluded.
+
+| Episode | Formal status | Required national representation |
+|---|---|---|
+| E38 — The First Table | Formal summit session | All ten Presidents present or connected by secure live link; individual position records in fixed order. |
+| E41 — The Price of Guarantee | Formal negotiation session | All ten Presidents present or connected; cost, breach, and civilian-guarantee positions in fixed order. |
+| E55 — The Last Lever | Formal Presidential scheduling decision | All ten Presidents confirm the Ardabil drafting session in fixed order. If any President is unavailable, the scheduling decision remains pending. |
+| E56 — The Four Guarantees | Formal drafting session | All ten Presidents present or connected; four guarantees and reservations in fixed order. |
+| E59 — The Accord Session | Formal ratification session | All ten Presidents individually decide in fixed order. Missing decision means pending; no proxy vote. |
+| E60 — Signal Beneath | No new formal session in deferred branch | Adopted/provisional branches may present the ten Presidents' statements in fixed order. Deferred branch displays the previously recorded decisions in that order and does not stage a new meeting or imply a new pledge. |
+
+**No substitution rule:** an ambassador, minister, adviser, general, scientist, clerk, or visitor cannot occupy a national seat, cast a national vote, sign for a country, or speak on behalf of a President. Technical advisers may explain evidence in their own professional capacity only. The player never chooses a President's vote.

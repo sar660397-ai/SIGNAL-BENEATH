@@ -46,7 +46,19 @@ The Controlled-Disclosure Network wins a delay, but the proposal receives enough
 **MARA:** That distinction belongs in the public record.
 
 ## S06 — "Ardabil" (4 min)
-All ten Presidents confirm the Ardabil drafting session, with secure live-link participation available if travel is not possible. Arel's community is invited separately and may decline.
+All ten Presidents confirm the Ardabil drafting session in the fixed order, with secure live-link participation available if travel is not possible. Arel's community is invited separately and may decline.
+
+**PRESIDENTIAL CONFIRMATIONS — FIXED ORDER**
+**PRESIDENT WARD:** The United States agrees to convene the drafting session under reciprocal review.
+**PRESIDENT VALE:** The United Kingdom agrees, provided the review and appeal route is recorded.
+**PRESIDENT LAURENT:** France agrees, with scientific independence preserved.
+**PRESIDENT ADLER:** Germany agrees, with measurable access and audit standards.
+**PRESIDENT LIN:** China agrees, with originator consent and data ownership protected.
+**PRESIDENT MOROZOV:** Russia agrees, provided the same standards apply to every participant.
+**PRESIDENT RAO:** India agrees, with civilian continuity included in the draft.
+**PRESIDENT SENDA:** Japan agrees, with reproducibility and negative-result publication protected.
+**PRESIDENT COSTA:** Brazil agrees, with affected communities included in review.
+**PRESIDENT MEHR:** Iran agrees, with local researchers retaining their own voice.
 **REY:** This is the next step. Not a victory speech—a draft.
 **End card:** MOVEMENT IV COMPLETE.
 

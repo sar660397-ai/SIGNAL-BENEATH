@@ -141,3 +141,8 @@ A paper-design document must never be described as implemented, playable, tested
 Every production-facing scene defines entry state, player objective, physical route and landmarks, interaction affordance, feedback, completion condition, character objective and emotional change, exact state read/write, choice information and consequence, failure/recovery, cinematic handoff, audio/UI requirements, captions/subtitle IDs, localization notes, and art/animation/accessibility dependencies.
 
 Representative dialogue excerpts are not a final VO recording script. Final VO scripts require line IDs, complete line text, delivery notes, pronunciation, localization status, and performance approval.
+
+
+## 14. Presidential representation requirement
+
+For every formal national session, only the ten fictional Presidents may occupy national seats, make national commitments, vote, or sign. The fixed order is United States, United Kingdom, France, Germany, China, Russia, India, Japan, Brazil, Iran; Iran is tenth and Turkey is excluded. If a President cannot attend in person or through an authorized secure live link, the formal decision pauses. No minister, ambassador, adviser, general, scientist, or other official may substitute. Technical advisers speak only in their own professional capacity.

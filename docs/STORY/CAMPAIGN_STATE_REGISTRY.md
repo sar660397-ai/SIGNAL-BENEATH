@@ -262,3 +262,11 @@ Whenever a state key is added, renamed, removed, or changes meaning:
 - This finding clarifies the Ashen operational structure; it does not identify or invent a single supreme commander.
 - E59 national signatories are the ten Presidents only. Visitor principles-only endorsement remains separate.
 - E48 reads the canonical Open-Exchange keys, not the deprecated FRIENDLY aliases.
+
+
+## 12. Separate ratification signatory arrays
+
+- `CH4_ACCORD_SIGNATORIES` contains the ten Presidents only when the full Accord is adopted.
+- `CH4_INTERIM_SIGNATORIES` contains the ten Presidents only when the provisional interim instrument is accepted.
+- In pending or deferred outcomes, both arrays remain empty.
+- Visitor principles-only endorsement remains separate in `CH4_VISITOR_ENDORSEMENT`; visitors never sign for a country.
