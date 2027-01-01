@@ -22,7 +22,7 @@ Nadiya sets the observation rules.
 **Interaction:** Identify wetland functions from a field guide; no off-route movement.
 
 ## S02 — "Not Your Evidence" (5 min)
-**SIRANI:** The Open-Exchange Network says our caution proves we support secrecy. The Controlled-Disclosure Network says our independence proves their control is necessary. Both are wrong.
+**SIRANI:** The Open-Exchange Network claims our caution supports restricted disclosure. The Controlled-Disclosure Network claims our independence demonstrates the need for centralized control. Neither claim is authorized by our community.
 **REY:** What do you want recorded?
 **SIRANI:** That we decide for ourselves, and that we may refuse both.
 **Interaction:** Record the statement exactly within consent scope.
@@ -47,7 +47,7 @@ Nadiya shares a non-sensitive ecology report that helps the team distinguish nat
 **Interaction:** Compare environmental notes and signal timestamps; classify correlations as suggestive, not causal.
 
 ## S06 — "A Door, Not an Alliance" (4 min)
-Sirani offers to facilitate a neutral conversation if both principal movements accept separate consent and no preconditions.
+Sirani offers to facilitate a neutral conversation if both human policy networks accept separate consent, reciprocal participation, and no preconditions.
 **SIRANI:** I offer a room, not allegiance.
 **REY:** We'll carry that accurately.
 **End card:** EPISODE 43 COMPLETE.
@@ -88,7 +88,7 @@ State writes match the campaign registry; previous chapter flags and character a
 The player remains on an accessible boardwalk with Nadiya and records three visible habitat indicators. The field guide explains water storage, habitat value, and seasonal variation without turning the wetland into an obstacle course. Sirani authorizes one limited statement about being misrepresented by both networks. The player chooses whether to publish that attributed statement or only the environmental context. Correlation between field recording and signal timestamp is not treated as causation.
 
 ### Terminology correction
-Replace legacy phrases such as "friendly movement" and "opposing movement" with Open-Exchange Network and Controlled-Disclosure Network. Neither is a moral label or a country proxy.
+Canonical terminology: use **Open-Exchange Network** and **Controlled-Disclosure Network** for the two human policy networks. Do not use legacy labels such as “friendly movement” or “opposing movement.” These networks are not visitor civilizations, national blocs, or the Ashen network.
 
 ## Production expansion
 See [Chapter 4 Episode Production Expansion](../CHAPTER_04_EPISODE_PRODUCTION_EXPANSION.md) for the scene-by-scene player loop, choice consequences, failure recovery, character beats, and production handoffs for this episode.
