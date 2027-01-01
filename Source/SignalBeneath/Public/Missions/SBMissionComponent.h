@@ -34,5 +34,5 @@ private:
     UPROPERTY(VisibleAnywhere, Category="Mission")
     FSBMissionRecord ActiveMission;
 
-    void PersistActiveMission();
+    bool CommitMission(const FSBMissionRecord& Mission) const;
 };
