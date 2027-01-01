@@ -40,7 +40,7 @@ The project targets a premium cinematic presentation through original character 
 
 ## Repository structure
 - Source/SignalBeneath — initial runtime gameplay module
-- Config — Unreal project configuration and transitional input defaults
+- Config — shared Unreal settings, Windows/Android renderer baselines, and transitional input defaults
 - docs — design, architecture, character/world art, cinematic/voice/audio standards, story canon, state registry, asset plans, and production controls
 
 ## Development principles
