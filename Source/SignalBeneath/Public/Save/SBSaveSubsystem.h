@@ -40,6 +40,12 @@ public:
     UFUNCTION(BlueprintCallable, Category="Save")
     void RecordMission(const FSBMissionRecord& MissionRecord);
 
+    UFUNCTION(BlueprintCallable, Category="Save")
+    bool CommitMissionRecord(const FSBMissionRecord& MissionRecord);
+
+    UFUNCTION(BlueprintCallable, Category="Save")
+    bool CommitDialogueChoice(FName StoryFlagId, int32 StoryFlagValue, FName CharacterId, int32 RelationshipDelta);
+
 protected:
     UPROPERTY()
     TObjectPtr<USBSaveGame> CurrentSave;
