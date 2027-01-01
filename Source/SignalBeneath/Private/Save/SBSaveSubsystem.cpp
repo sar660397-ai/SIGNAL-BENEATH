@@ -110,24 +110,50 @@ bool USBSaveSubsystem::SaveProgress(const FString& SlotName, int32 UserIndex)
     }
 
     const FString BackupSlotName = SlotName + TEXT("_Backup");
+    const bool bPrimaryExists = UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex);
+    const bool bBackupExists = UGameplayStatics::DoesSaveGameExist(BackupSlotName, UserIndex);
 
-    // Preserve the last known-good primary before replacing it. If the old
-    // primary cannot be read/validated or the backup write fails, do not
-    // overwrite the only known recovery copy.
-    if (UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex))
+    if (bPrimaryExists)
     {
         USBSaveGame* PreviousSave = Cast<USBSaveGame>(
             UGameplayStatics::LoadGameFromSlot(SlotName, UserIndex));
 
-        if (!NormalizeAndValidateSave(PreviousSave) ||
-            !UGameplayStatics::SaveGameToSlot(PreviousSave, BackupSlotName, UserIndex))
+        if (NormalizeAndValidateSave(PreviousSave))
         {
-            return false;
+            // Preserve the last known-good primary before replacing it.
+            if (!UGameplayStatics::SaveGameToSlot(PreviousSave, BackupSlotName, UserIndex))
+            {
+                return false;
+            }
         }
+        else
+        {
+            // Only replace an invalid primary when this session explicitly
+            // recovered from a validated backup. Otherwise preserve all files.
+            USBSaveGame* ExistingBackup = bLoadedFromBackup
+                ? Cast<USBSaveGame>(UGameplayStatics::LoadGameFromSlot(BackupSlotName, UserIndex))
+                : nullptr;
+
+            if (!NormalizeAndValidateSave(ExistingBackup))
+            {
+                return false;
+            }
+        }
+    }
+    else if (bBackupExists && !bLoadedFromBackup)
+    {
+        // A backup without a primary is the only recovery copy. Do not replace
+        // it with an unrelated in-memory state.
+        return false;
     }
 
     CurrentSave->LastSavedAt = FDateTime::UtcNow();
-    return UGameplayStatics::SaveGameToSlot(CurrentSave, SlotName, UserIndex);
+    const bool bSaved = UGameplayStatics::SaveGameToSlot(CurrentSave, SlotName, UserIndex);
+    if (bSaved)
+    {
+        bLoadedFromBackup = false;
+    }
+    return bSaved;
 }
 
 bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
@@ -139,6 +165,7 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
 
     const FString BackupSlotName = SlotName + TEXT("_Backup");
     USBSaveGame* LoadedSave = nullptr;
+    bool bUsedBackup = false;
 
     if (UGameplayStatics::DoesSaveGameExist(SlotName, UserIndex))
     {
@@ -171,6 +198,7 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
         if (NormalizeAndValidateSave(BackupSave))
         {
             LoadedSave = BackupSave;
+            bUsedBackup = true;
         }
     }
 
@@ -180,6 +208,7 @@ bool USBSaveSubsystem::LoadProgress(const FString& SlotName, int32 UserIndex)
     }
 
     CurrentSave = LoadedSave;
+    bLoadedFromBackup = bUsedBackup;
     OnProgressLoaded.Broadcast();
     return true;
 }
