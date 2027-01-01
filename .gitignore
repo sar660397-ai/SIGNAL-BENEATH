@@ -40,3 +40,16 @@ Plugins/*/Intermediate/
 !Config/
 !Content/
 !Source/
+
+# Local credentials and signing material — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+secrets.json
