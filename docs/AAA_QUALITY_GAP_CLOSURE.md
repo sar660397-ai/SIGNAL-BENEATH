@@ -131,3 +131,8 @@
 ## Explicit non-claims
 
 This specification does not assert that the project currently has final AAA assets, a playable vertical slice, complete AI, final cinematics, production audio, certified spatial audio, finished Android optimization, or release readiness. Those require implementation and review evidence. No build, test, playthrough, QA, profiling, or store validation is authorized or claimed by this documentation change.
+
+
+## Project-wide evaluation and execution controls
+
+The detailed 100-criterion evaluation framework is maintained in [AAA Evaluation and Evidence Matrix](AAA_EVALUATION_AND_EVIDENCE_MATRIX.md). Workstream ownership, dependencies, critical risks, state/save rules, and completion vocabulary are maintained in [Production Execution Control](PRODUCTION_EXECUTION_CONTROL.md). These documents do not convert any planned item into an implemented or verified feature.
