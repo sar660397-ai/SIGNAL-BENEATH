@@ -1,92 +1,102 @@
 # Production Roadmap
 
 ## Production rule
-The target is a premium, cinematic game presentation on Windows PC and a deliberately optimized Android version. Every phase must produce reviewable assets and documented decisions. A written specification is not counted as a finished model, scene, animation, or playable feature.
+The target is a premium, cinematic game on Windows PC and a deliberately optimized Android version. Every phase must produce reviewable assets, source changes, and documented decisions. A written specification is not a finished model, scene, animation, or playable feature. Later phases cannot be declared complete while prerequisite gates remain open.
 
-## Phase 0 — Source foundation
+## Phase 0 — Source foundation and project integrity
 - Unreal project descriptor and runtime module.
 - Player character, third-person camera, basic movement bindings.
-- Core design, architecture, and production documentation.
-- Repository hygiene and source-only version control.
+- Core design, architecture, canon, state, and production documentation.
+- Repository hygiene, source-only version control, asset provenance, license register, and secrets hygiene.
+- Canonical campaign IDs, save-version migration contract, evidence ledger, and risk register.
+**Exit gate:** source layout and project configuration are documented; canonical chapter IDs and state ownership are consistent; unsupported completion claims are removed.
 
-## Phase 1 — Character and visual development
-- Approve the canonical character bible for Rey, Vael, Juno, Mara, and Halden.
+## Phase 1 — Visual development and asset pipeline
+- Approve canonical character bible for Rey, Vael, Juno, Mara, Halden, and recurring cast.
 - Create front, profile, three-quarter, back, and silhouette concept sheets.
-- Approve facial expression sheets, costume turnarounds, material callouts, and prop continuity.
+- Approve facial expression sheets, costume turnarounds, material callouts, scale references, and prop continuity.
 - Define voice direction, pronunciation, emotional range, and line-performance sheets.
-- Establish character topology, facial rig, body rig, skin/hair/material standards, and animation requirements.
-- Create environment mood boards and modular asset specifications for all five districts.
+- Establish topology, facial/body rig, skeleton conventions, retargeting, corrective deformation, attachment sockets, and animation requirements.
+- Create environment mood boards and modular asset specifications for Vespera Bay and real-world locations.
+- Define PBR material, texel density, naming, pivot, collision, LOD, source-file, export, and review conventions.
+- Maintain asset inventory with unique IDs, ownership, source, license, status, and target platforms.
+**Exit gate:** approved concept package and repeatable asset pipeline; concepts are not final assets.
 
-## Phase 2 — Core interaction and narrative systems
-- Enhanced Input actions and mapping contexts.
-- Player controller and interaction interface.
-- Context prompts and interaction framework.
-- Dialogue choice consequence routing to story flags and character relationships.
-- Mission state restoration and save migration.
-- Journal and evidence records.
+## Phase 2 — Core interaction and narrative runtime
+- Enhanced Input actions and mapping contexts for Windows and Android.
+- Player controller and interaction interface with focus priority, prompts, cancellation, and accessibility alternatives.
+- Dialogue presentation layer consuming speaker, line, emotion, physical action, timing, and hold metadata.
+- Choice consequence routing to typed campaign state and character relationships.
+- Mission transitions with stable IDs, prerequisites, objective states, terminal outcomes, and recovery paths.
+- Journal/evidence records with provenance, confidence, consent, and chronology.
+- Versioned save migration, atomic-write strategy, backup/recovery, slot metadata, and active mission restoration.
+**Exit gate:** typed persistent-state contract, migration table, branch matrix, evidence model, and save/restore design approved.
 
-### Phase 2 exit criteria
-- Typed persistent-state contract with explicit defaults, enum domains, and mutually exclusive branch validation.
-- Save schema migration plan and active mission restoration design.
-- Evidence provenance and journal data model.
-- Mission state read/write contracts documented for every authored branch.
+## Phase 3 — Harbor cinematic vertical slice
+- Compact Harbor blockout with final composition and readable traversal.
+- Hero props, modular container yard, repair shed, customs gate, damaged container, and pursuit route.
+- Representative final-quality Rey and Juno assets; Vael first-contact presentation.
+- Dialogue performance, facial reactions, camera coverage, soundscape, spatial audio, and gameplay handoff.
+- Readable cinematic action beat sequence with synchronized camera, performance, foley, ambience, and music.
+- Harbor first-contact mission with persistent narrative choice consequences.
+- PC and Android presentation profiles against named representative hardware.
+**Exit gate:** integrated slice demonstrates traversal, interaction, dialogue consequences, investigation, cinematic beat, save/load continuity, accessibility, and platform intent. No full-city expansion before review.
 
-## Phase 3 — Cinematic vertical slice: Harbor
-- Build a compact Harbor blockout with final composition and readable traversal.
-- Create hero props, modular container yard, repair shed, customs gate, damaged container, and pursuit route.
-- Produce Rey and Juno representative final-quality assets; Vael first-contact presentation.
-- Implement dialogue performance, facial reactions, camera coverage, soundscape, spatial audio routing, and gameplay handoff.
-- Author a short, readable cinematic action beat sequence with synchronized camera, performance, foley, ambience, and music cues.
-- Deliver the Harbor first-contact mission with persistent narrative choice consequences.
-- Define PC and Android visual/performance profiles from representative hardware.
-
-### Phase 3 exit criteria
-- A compact Harbor sequence demonstrates traversal, interaction, dialogue consequences, investigation, one authored cinematic beat, save/load continuity, and PC/Android presentation intent.
-- No full-city scope expansion until the slice is reviewed against the quality gates.
-
-## Phase 4 — Production quality pipeline
-- Character LODs, facial animation pipeline, retargeting, IK, locomotion, and cinematic animation workflow.
-- Audio bus routing, spatialization, attenuation, occlusion, reverb zones, dialogue ducking, dynamic-range presets, and headphone/stereo/supported surround mixes.
-- Dolby Atmos-compatible delivery investigation and platform/licensing verification before any Atmos support or certification claim.
-- Environment modular kits, material library, lighting presets, weather, ambience, and streaming rules.
-- Vehicle, pedestrian, crowd, traffic, and faction behavior systems.
-- A bounded living-world prototype: schedule-driven NPC routines, event reactions, and distance-based simulation tiers.
-- Evidence graph and journal presentation with provenance and confidence states.
-- Data-driven faction relationships kept separate from individual character trust.
-- Accessibility, subtitles, dialogue presentation, input remapping, and save reliability.
+## Phase 4 — Production pipeline and reusable systems
+- Character LODs, facial animation, retargeting, IK, locomotion, and cinematic workflow.
+- Audio bus routing, spatialization, attenuation, occlusion, reverb, dialogue ducking, dynamic-range presets, and headphone/stereo/supported surround mixes.
+- Dolby Atmos compatibility investigation; no support/certification claim before platform, licensing, and output-path verification.
+- Environment modular kits, materials, lighting, weather, ambience, streaming, and navigation standards.
+- Vehicle, pedestrian, crowd, traffic, and faction behavior where justified by authored missions.
+- Bounded living-world model with schedule-driven routines, event reactions, distance-based tiers, and deterministic fallbacks.
+- Evidence graph, journal, faction relationships, accessibility, subtitles, input remapping, interruption handling, and save reliability.
 - Asset provenance, licensing, naming, source control, and review gates.
+**Exit gate:** reusable systems have implementation records, authoring instructions, and bounded budgets.
 
-## Phase 5 — Full world and campaign
-- Use World Partition/HLOD selectively for the Windows PC world after map scale is approved; use a separately profiled streaming strategy for Android.
-- Add authored day/night and weather variations only where they support mission readability and narrative state.
-- Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to the approved art standard.
+## Phase 5 — Full world and campaign production
+- Use World Partition/HLOD selectively for PC after map scale approval; use separately profiled streaming for Android.
+- Add day/night and weather only where they support mission readability and narrative state.
+- Expand Downtown, Swamp Outskirts, Military Black Site, and Conference Center to approved art standard.
 - Connect districts through streaming and authored traversal routes.
-- Produce the four canonical chapters in approved production batches: Chapter 1 — Sahara (10 authored episodes); Chapter 2 — The Green Engine; Chapter 3 — Street Diplomacy; Chapter 4 — The Accord. The 60-mission ambition remains a planning target and must be reconciled with the actual chapter breakdown before production estimates are locked.
-- Maintain character, costume, prop, location, and story continuity.
-- Add story-state-dependent world changes, crowd responses, radio/PA variations, and environmental staging.
+- Produce the locked campaign allocation:
+  - Chapter 1 — SAHARA: Episodes 1–10 (10).
+  - Chapter 2 — THE GREEN ENGINE: Episodes 11–20 (10).
+  - Chapter 3 — STREET DIPLOMACY: Episodes 21–35 (15).
+  - Chapter 4 — THE ACCORD: Episodes 36–60 (25).
+  - Total: 60 authored episode targets.
+- Maintain character, costume, prop, location, travel, and story continuity.
+- Link every episode to state keys, assets, scenes, gameplay systems, accessibility, localization, and evidence.
+**Exit gate:** content is authored and integrated in batches with chapter-handoff and save-migration evidence. Scripts alone are not playable completion.
 
-## Phase 6 — Platform optimization
-- Establish named minimum, recommended, and high-end device tiers before setting numeric performance targets.
-- Separate Windows PC and Android quality profiles.
-- Set device-tier budgets for memory, texture streaming, geometry, shadows, lighting, crowds, effects, and audio.
-- Profile frame pacing, loading, input latency, thermal behavior, stability, and audio voice/memory budgets on representative devices.
-- Preserve art direction and character identity across quality tiers.
-- Do not publish performance claims until measured on target hardware.
+## Phase 6 — Platform engineering and optimization
+- Establish named minimum/recommended/high-end PC tiers and a named Android device matrix before numeric performance targets.
+- Separate PC and Android quality profiles.
+- Set per-tier budgets for frame time, memory, texture streaming, geometry, shadows, lighting, crowds, effects, audio, loading, and thermal behavior.
+- Measure frame pacing, loading, input latency, thermal behavior, stability, and audio budgets on representative devices.
+- Preserve art direction and character identity across tiers.
+**Exit gate:** approved device matrix, reproducible profiling reports, stability evidence, and documented tradeoffs.
 
-## Phase 7 — Release preparation
+## Phase 7 — Release and competition submission preparation
 - Accessibility and localization review.
 - Ratings, privacy disclosures, licensing, credits, store assets, support process, and release documentation.
 - Save migration and recovery policy.
-- Final platform certification and release candidate review.
+- Platform certification and release-candidate review.
+- Competition package: pitch, design overview, originality statement, actual-build gameplay capture, credits, accessibility statement, technical evidence, and truthful status declaration.
+**Exit gate:** critical blockers closed, evidence archived, platform/store/legal declarations accurate, and submission materials match the reviewed build.
 
 ## Production gates
+- **Gate A — Concept:** approved character sheets, district mood boards, voice references, visual target.
+- **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, collision, provenance, licenses.
+- **Gate C — Scene:** acting, cinematography, lighting, sound, gameplay transition, continuity, accessibility.
+- **Gate D — Platform:** measured PC/Android performance and stability on representative hardware.
+- **Gate E — Release:** accessibility, localization, legal/licensing, ratings, store, privacy, support, submission readiness.
 
-**Scope lock:** The current target platforms are Windows PC and Android. iOS is not in the active target scope. The canonical story order is Sahara → The Green Engine → Street Diplomacy → The Accord. Vespera Bay is a major setting in the later campaign; the first appearance of each district must be authored in sequence.
+A gate is complete only when deliverables exist and have been reviewed. Added living-world, evidence, faction, weather, and rendering systems remain planned until implementation and evidence exist.
 
-- **Gate A — Concept:** approved character sheets, district mood boards, voice references, and visual target.
-- **Gate B — Asset:** final models, rigs, materials, animations, modular environment assets, LODs, and collision.
-- **Gate C — Scene:** acting, cinematography, lighting, sound, gameplay transition, and narrative continuity.
-- **Gate D — Platform:** measured PC and Android performance and stability on representative hardware.
-- **Gate E — Release:** accessibility, localization, legal/licensing, ratings, store, and support readiness.
-
-A gate is complete only when its deliverables exist and have been reviewed. No phase is considered finished solely because its documentation is written. The added living-world, evidence, faction, weather, and rendering systems remain planned until their implementation and review evidence exist.
+## Locked scope and continuity
+- Platforms: Windows PC and Android. iOS is not active scope.
+- Story order: SAHARA → THE GREEN ENGINE → STREET DIPLOMACY → THE ACCORD.
+- Episode allocation: 10 + 10 + 15 + 25 = 60.
+- Vespera Bay district appearances follow the campaign location/travel bible.
+- Kenji Ashford remains remote-only.
+- This roadmap does not authorize or claim a build, test, playthrough, profiling, QA execution, store submission, or public release.
